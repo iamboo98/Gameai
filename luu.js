@@ -1,8 +1,8 @@
 // Đăng nhập Google và lưu tiến trình lên tài khoản. Không đăng nhập vẫn chơi được, tiến trình nằm trên máy.
-// Dùng chung dự án Firebase với app HSK nhưng lưu riêng ở gameSaves/{uid}. Các khoá dưới đây là công khai, quyền đọc ghi do Firestore Rules quyết định.
+// Dự án Firebase riêng của game (pho-han-ngu), lưu ở gameSaves/{uid}. Các khoá dưới đây là công khai, quyền đọc ghi do Firestore Rules quyết định.
 window.makeLuu = ({ key, sv, blank, ui, free, changed }) => {
-  const CFG = { apiKey: 'AIzaSyA_dv3LOZSJGPqDwlUskyB0MAlsh3WG8ic', authDomain: 'hsk-hoc-nhom.firebaseapp.com', projectId: 'hsk-hoc-nhom', messagingSenderId: '922472131002', appId: '1:922472131002:web:8219588956bdc10e8a9583' };
-  const SDK = 'https://www.gstatic.com/firebasejs/10.12.2/firebase-', DOC = `https://firestore.googleapis.com/v1/projects/${CFG.projectId}/databases/(default)/documents/gameSaves/`, MK = key + '-tk';
+  const CFG = { apiKey: 'AIzaSyAPB4AuzzHrNCnXU0ROGhqEs0BzUmiAM9k', authDomain: 'pho-han-ngu.firebaseapp.com', projectId: 'pho-han-ngu', messagingSenderId: '1004905970859', appId: '1:1004905970859:web:30be0b845d31650e614bee' };
+  const SDK = 'https://www.gstatic.com/firebasejs/10.12.2/firebase-', DOC = `https://firestore.googleapis.com/v1/projects/${CFG.projectId}/databases/(default)/documents/gameSaves/`, MK = key + '-tk2'; // '-tk' là của dự án cũ, tài khoản có mã khác
   let auth = null, me = null, meta = {}, state = 'off', frozen = false, timer = 0, busy = null, clash = null, asking = false, first;
   try { meta = JSON.parse(localStorage.getItem(MK) || '{}') } catch (e) {}
   const put = (k, v) => { try { localStorage.setItem(k, v) } catch (e) {} }, keep = o => { Object.assign(meta, o); put(MK, JSON.stringify(meta)) }, set = s => { state = s; const e = document.querySelector('.tkst'); if (e) e.textContent = TXT[s]; changed() };
@@ -62,7 +62,7 @@ window.makeLuu = ({ key, sv, blank, ui, free, changed }) => {
   first = (async () => {
     if (/claude/.test(location.hostname) || !/^https?:$/.test(location.protocol)) return; 
     try {
-      await js(SDK + 'app-compat.js'); await js(SDK + 'auth-compat.js'); auth = firebase.initializeApp(CFG, 'pho-han-ngu').auth(); auth.languageCode = 'vi'; // tên riêng: đăng xuất ở game không đụng app HSK
+      await js(SDK + 'app-compat.js'); await js(SDK + 'auth-compat.js'); auth = firebase.initializeApp(CFG, 'pho-han-ngu').auth(); auth.languageCode = 'vi';
       await new Promise(ok => auth.onAuthStateChanged(async u => { me = u; clash = null; if (u) await check(); else set('off'); changed(); ok() }));
     } catch (e) { console.warn('luu', e); changed() }
   })();
