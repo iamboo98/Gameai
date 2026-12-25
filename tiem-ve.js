@@ -46,22 +46,38 @@ const HAIR = {
   spiky: h => ['', p('M27 37q-6-18 6-22l2-6 8 4 6-6 6 6 9-3 1 7q11 5 8 20l-6-11q-17 4-34 0z', h)],
   bald: h => ['', p('M27 42q-3-7 0-12 4 2 3 10zM73 42q3-7 0-12-4 2-3 10z', h)]
 };
-// o: skin, hair, hs (kiểu tóc), top, bot, skirt, apron, glass, hat, beard, bag
+// o: skin, hair, hs (kiểu tóc), top, bot, skirt, apron, glass, hat, beard, bag. Mỗi phần là một nhóm để cử động được.
 window.veNguoi = (o, mood = 'ok') => {
-  const s = o.skin || '#f6cfae', [back, front] = HAIR[o.hs || 'short'](o.hair || '#33252b');
-  return `<svg class="ng" viewBox="0 0 100 160" aria-hidden="true">${e(50, 153, 27, 5, '#0002', 0)}${back}
-  ${o.skirt ? r(39, 126, 8, 22, 3, s) + r(53, 126, 8, 22, 3, s) : r(36, 112, 13, 36, 3, o.bot || '#3a4664') + r(51, 112, 13, 36, 3, o.bot || '#3a4664')}
-  ${p('M33 152q0-7 8-7h8v7zM67 152q0-7-8-7h-8v7z', o.shoe || '#4a3540')}
+  const s = o.skin || '#f6cfae', [back, front] = HAIR[o.hs || 'short'](o.hair || '#33252b'), bot = o.bot || '#3a4664';
+  const leg = (x, k) => `<g class="lg${k}">${o.skirt ? r(x + 2, 122, 8, 26, 3, s) : r(x, 110, 13, 38, 3, bot)}${p(k === 1 ? 'M33 152q0-7 8-7h8v7z' : 'M67 152q0-7-8-7h-8v7z', o.shoe || '#4a3540')}</g>`;
+  const g = o.glass ? `<g fill="#fff5" ${st}><circle cx="41" cy="42" r="7"/><circle cx="59" cy="42" r="7"/><path d="M48 42h4"/></g>` : '';
+  const eye = mood === 'happy' ? p('M37 43q4-6 8 0M55 43q4-6 8 0') : `<g class="ey">${e(41, 42, 2.6, 3.8, K, 0)}${e(59, 42, 2.6, 3.8, K, 0)}</g>` + (mood === 'sad' ? p('M36 36l8 2M64 36l-8 2') : '');
+  const mouth = `<g class="mo">${mood === 'happy' ? p('M41 51q9 13 18 0z', '#a8323a') : mood === 'sad' ? p('M44 57q6-5 12 0') : p('M44 53q6 5 12 0')}</g>`;
+  return `<svg class="ng m-${mood}" viewBox="0 0 100 160" aria-hidden="true">${e(50, 153, 27, 5, '#0002', 0)}${leg(36, 1)}${leg(51, 2)}<g class="bd"><g class="hd">${back}</g>
   ${o.skirt ? p('M34 104h32l7 26H27z', o.skirt) : ''}
-  ${p('M31 78q-12 6-13 32l9 2q2-14 8-20zM69 78q12 6 13 32l-9 2q-2-14-8-20z', o.top)}${c(22.5, 113, 5, s)}${c(77.5, 113, 5, s)}
-  ${p('M44 62h12v12H44z', s)}${p('M31 80q2-9 13-10 6 6 12 0 11 1 13 10l-1 36H32z', o.top)}
+  <g class="al">${p('M31 78q-12 6-13 32l9 2q2-14 8-20z', o.top)}${c(22.5, 113, 5, s)}</g>${p('M44 62h12v12H44z', s)}
+  ${p('M31 80q2-9 13-10 6 6 12 0 11 1 13 10l-1 36H32z', o.top)}
   ${o.apron ? p('M38 86h24v31H38zM40 86l3-15M60 86l-3-15', '#b3202a') + `<text x="50" y="107" font-size="13" font-weight="700" fill="#ffe3a3" text-anchor="middle">店</text>` : ''}
-  ${o.bag ? p('M36 72l27 40', 'none') + r(58, 106, 18, 15, 4, o.bag) : ''}
-  ${c(26, 42, 5, s)}${c(74, 42, 5, s)}${p('M27 38q0-25 23-25t23 25q0 28-23 28T27 38z', s)}
-  ${e(35, 50, 4.500, 3, '#ee8f7f88', 0)}${e(65, 50, 4.500, 3, '#ee8f7f88', 0)}
-  ${mood === 'happy' ? p('M37 42q4-5 8 0M55 42q4-5 8 0') + p('M42 52q8 10 16 0z', '#a8323a') : mood === 'sad' ? e(41, 42, 2.500, 3.500, K, 0) + e(59, 42, 2.500, 3.500, K, 0) + p('M36 36l8 2M64 36l-8 2M44 57q6-5 12 0') : e(41, 42, 2.500, 3.800, K, 0) + e(59, 42, 2.500, 3.800, K, 0) + p('M44 53q6 5 12 0')}
-  ${o.beard ? p('M40 51q5-4 10 0 5-4 10 0-4 5-10 2-6 3-10-2z', '#6b5a58') : ''}${front}
-  ${o.glass ? `<g fill="#fff5" ${st}><circle cx="41" cy="42" r="7"/><circle cx="59" cy="42" r="7"/><path d="M48 42h4"/></g>` : ''}
-  ${o.hat ? p('M26 27q2-21 24-21t24 21q-24-7-48 0z', o.hat) + p('M24 28q26-9 52 0l-2 5q-24-7-48 0z', o.hat) : ''}</svg>`;
+  ${o.bag ? p('M36 72l27 40', 'none') + r(58, 106, 18, 15, 4, o.bag) : ''}<g class="ar">${p('M69 78q12 6 13 32l-9 2q-2-14-8-20z', o.top)}${c(77.5, 113, 5, s)}</g>
+  <g class="hd">${c(26, 42, 5, s)}${c(74, 42, 5, s)}${p('M27 38q0-25 23-25t23 25q0 28-23 28T27 38z', s)}${e(35, 50, 4.5, 3, '#ee8f7f88', 0)}${e(65, 50, 4.5, 3, '#ee8f7f88', 0)}${eye}${mouth}
+  ${o.beard ? p('M40 51q5-4 10 0 5-4 10 0-4 5-10 2-6 3-10-2z', '#6b5a58') : ''}${front}${g}
+  ${o.hat ? p('M26 27q2-21 24-21t24 21q-24-7-48 0z', o.hat) + p('M24 28q26-9 52 0l-2 5q-24-7-48 0z', o.hat) : ''}</g></g></svg>`;
 };
+window.veCun = () => `<svg class="cun" viewBox="0 0 100 80" aria-hidden="true">${e(50, 75, 34, 4, '#0002', 0)}<g class="du">${p('M17 42q-14-5-9-19 9 1 14 13', '#fff')}</g>
+  <g class="lg1">${r(27, 55, 9, 19, 4, '#fff')}</g><g class="lg2">${r(37, 55, 9, 19, 4, '#e8dccb')}</g><g class="lg1">${r(57, 55, 9, 19, 4, '#e8dccb')}</g><g class="lg2">${r(66, 55, 9, 19, 4, '#fff')}</g>
+  ${p('M16 48q0-13 16-13h34q12 2 11 16 0 13-14 13H30q-14 0-14-16z', '#fff')}${p('M30 35q12-3 20 1-1 14-12 14-10-2-8-15z', '#6b4a3a')}${p('M62 52q8 5 15-2l-1 6q-7 5-14 1z', '#b3202a')}${c(69, 59, 3.6, '#ffc24a')}
+  <g class="hd">${p('M55 28q0-19 19-19t19 18q3 3 3 9 0 12-14 13H70q-15-2-15-21z', '#fff')}${p('M73 9q-18 0-18 19 2 8 8 8 13-2 10-27z', '#6b4a3a')}${p('M59 13q-12 0-11 18 8 3 12-5zM88 13q11 2 9 18-7 2-10-6z', '#4f352a')}
+  <g class="ey">${e(70, 28, 2.6, 3.4, K, 0)}${e(86, 28, 2.6, 3.4, K, 0)}</g>${e(80, 35, 4, 3, K, 0)}${p('M73 41q4 4 7-1 3 5 7 1')}<g class="mo">${p('M77 43q3 9 6 0z', '#ef7a85')}</g></g></svg>`;
+window.veKhi = () => `<svg class="khi" viewBox="0 0 90 90" aria-hidden="true">${e(46, 86, 24, 4, '#0002', 0)}${p('M22 62Q4 62 7 44q3-9 10-4', 'none', 'style="stroke-width:6"')}<g class="lg1">${r(32, 66, 10, 20, 5, '#8a5a3a')}</g><g class="lg2">${r(50, 66, 10, 20, 5, '#8a5a3a')}</g>${e(46, 60, 18, 17, '#8a5a3a')}${e(48, 62, 10, 11, '#ecc79c')}
+  <g class="ar">${p('M58 52q16-2 20-16l6 4q-5 20-24 22z', '#8a5a3a')}</g>${c(24, 26, 8, '#ecc79c')}${c(72, 26, 8, '#ecc79c')}${c(48, 26, 22, '#8a5a3a')}${p('M32 26q0-11 8-11t8 5q0-5 8-5t8 11q2 19-16 20-18-1-16-20z', '#ecc79c')}${e(41, 25, 2.5, 3.5, K, 0)}${e(55, 25, 2.5, 3.5, K, 0)}${p('M39 35q9 8 18 0z', '#a8323a')}</svg>`;
+window.veLiXi = () => `<svg viewBox="0 0 60 76" aria-hidden="true">${r(5, 4, 50, 68, 7, '#d8342f')}${p('M5 12q25 26 50 0', '#b3202a')}${c(30, 28, 10, '#ffc24a')}<text x="30" y="33" font-size="13" font-weight="700" text-anchor="middle" fill="#7c1219">福</text></svg>`;
+// đồ trang trí: [chữ, pinyin, nghĩa, giá, lớp css, hình]
+const bulb = (x, y, f) => p(`M${x} ${y}v5`) + e(x, y + 10, 4, 5.5, f);
+window.TRANGTRI = [
+  ['彩灯', 'cǎidēng', 'đèn dây', 60, 'cd', `<svg viewBox="0 0 300 40" preserveAspectRatio="none">${p('M2 4q37 18 74 6t74 4 74-4 74-6', 'none')}${[20, 55, 90, 125, 160, 195, 230, 265].map((x, i) => `<g class="b${i % 4}">${bulb(x, 10 + (i % 3) * 1.5, ['#ef5a55', '#f7d047', '#4d8fcf', '#5fa052'][i % 4])}</g>`).join('')}</svg>`],
+  ['灯笼', 'dēnglong', 'đèn lồng', 80, 'dl', `<svg viewBox="0 0 50 90">${p('M25 0v16')}${r(16, 16, 18, 6, 2, '#ffc24a')}${e(25, 40, 21, 20, '#d8342f')}${p('M25 20q-13 20 0 40M25 20q13 20 0 40')}${r(16, 58, 18, 6, 2, '#ffc24a')}${p('M25 64v20M20 64v14M30 64v14', 'none', 'style="stroke:#c98a1e"')}</svg>`],
+  ['花瓶', 'huāpíng', 'bình hoa', 100, 'hp', `<svg viewBox="0 0 60 100">${p('M30 60V28M30 60L15 30M30 60l16-28')}${[[30, 20, '#ef5a55'], [14, 27, '#f7d047'], [47, 28, '#f4a3b5']].map(a => c(a[0], a[1], 9, a[2]) + c(a[0], a[1], 3, '#fff8ec')).join('')}${p('M20 54h20l-2 8q11 8 9 20-1 14-10 14H23q-9 0-10-14-2-12 9-20z', '#4d8fcf')}${p('M15 78q15 7 30 0')}</svg>`],
+  ['地毯', 'dìtǎn', 'tấm thảm', 150, 'dt', `<svg viewBox="0 0 300 60" preserveAspectRatio="none">${e(150, 30, 146, 27, '#b3202a')}<ellipse cx="150" cy="30" rx="128" ry="20" fill="none" stroke="#ffc24a" stroke-width="5"/><ellipse cx="150" cy="30" rx="70" ry="10" fill="#e07a5a" stroke="#ffc24a" stroke-width="3"/></svg>`],
+  ['鱼缸', 'yúgāng', 'bể cá', 250, 'yg', `<svg viewBox="0 0 100 80">${r(4, 10, 92, 62, 8, '#bfe6f2')}<path d="M7 26h86v38q0 5-5 5H12q-5 0-5-5z" fill="#6fbfe0"/><path d="M7 60q20-6 43 0t43 0v4q0 5-5 5H12q-5 0-5-5z" fill="#ecc79c"/>${p('M80 66q-6-12 0-20 5-8 0-14', 'none', 'style="stroke:#3f8f4a;stroke-width:4"')}<g class="ca">${p('M30 44q10-11 20 0-10 11-20 0zM31 44l-9-7v14z', '#f08a2c')}${c(43, 42, 1.6, K, 0)}</g><g class="ca2">${p('M56 56q7-7 14 0-7 7-14 0zM57 56l-7-5v10z', '#f7d047')}${c(65, 55, 1.3, K, 0)}</g></svg>`]
+];
 }
