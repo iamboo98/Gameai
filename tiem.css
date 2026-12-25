@@ -195,3 +195,11 @@
 #tiem .cao .sf>div{grid-template-columns:repeat(2,minmax(0,1fr));min-height:400px;gap:8px}#tiem .cao .sf .g{height:128px}#tiem .cao .tw{transform:translateX(-50%) scale(1.55);transform-origin:50% 0;top:10px}#tiem .cao .sf .g .lb{font-size:20px;line-height:27px}#tiem .cao .shs{left:16px;right:16px}
 #tiem .cao .wl:after{content:"欢迎光临";position:absolute;left:50%;top:118px;transform:translateX(-50%);font:700 46px/1.5 var(--zh);letter-spacing:12px;padding:2px 24px 2px 36px;color:#ffe19a;background:#a5202b;border-radius:12px;box-shadow:0 0 0 7px #e8b04a,0 10px 22px #4a173350}
 #tiem .cao .ban .ch{height:200px;bottom:172px}#tiem .cao .ban .me.bh{bottom:46px;height:170px}
+/* nhân viên */
+#tiem .op.c3{grid-template-columns:repeat(3,minmax(0,1fr))}
+#tiem .nvs{display:grid;grid-template-columns:210px minmax(0,1fr);gap:16px;align-items:center}#tiem .nvt{display:grid;justify-items:center;gap:6px;padding:8px 6px;border-radius:18px;background:radial-gradient(circle at 50% 38%,#fff,#ffe6b4)}#tiem .nvh{height:150px;padding:0}#tiem .nvh svg{height:100%;display:block;overflow:visible}#tiem .nvt .say{width:100%;text-align:center;padding:5px 8px}#tiem .nvt .say .zh{font-size:17px}#tiem .nvt .say .py,#tiem .nvt .say .vi{font-size:13px}
+#tiem .nvc{flex-direction:row;justify-content:flex-start;gap:7px;position:relative;min-height:66px;padding:4px 7px;text-align:left}#tiem .nvc .zh{display:block;font-size:19px}#tiem .nvc small{display:block;line-height:1.2}#tiem .nvf{width:50px;height:56px;flex:none;overflow:hidden;border-radius:12px;background:#ffe9c4}#tiem .nvf svg{width:74px;margin:0 0 0 -12px;display:block}#tiem .nvc em{position:absolute;right:5px;top:-8px;font-style:normal;font-size:12px;font-weight:700;color:#fff;background:var(--gn);border-radius:8px;padding:0 7px}
+#tiem .nvd{margin:10px 0 0!important;line-height:1.4;min-height:42px}
+#tiem .nvd0{position:absolute;right:16%;bottom:1%;height:39%;pointer-events:none}#tiem .nvd0 svg{height:100%;display:block}
+#tiem .ban .nv{bottom:56px;height:138px;z-index:2}#tiem .cao .ban .nv{bottom:62px;height:158px}
+#tiem .sf .g.goi{outline:4px solid #22b583;outline-offset:1px;background:#e5f8ef;animation:goi .5s infinite alternate;z-index:3}@keyframes goi{to{transform:scale(1.07)}}
