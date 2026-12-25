@@ -26,8 +26,8 @@ window.STORY = [
      {zh:'我不是老师。',py:'Wǒ bú shì lǎoshī.',vi:'Em không phải là giáo viên.',why:'Cô nhờ em đi mua hoa quả, câu này lạc đề rồi.'}]}],
   words:[['老师','lǎoshī','thầy, cô giáo'],['请问','qǐngwèn','xin hỏi'],['名字','míngzi','tên'],['认识','rènshi','quen, làm quen'],['高兴','gāoxìng','vui'],['生日','shēngrì','sinh nhật'],['现在','xiànzài','bây giờ'],['半','bàn','một nửa, rưỡi'],['再见','zàijiàn','tạm biệt']]},
 
-{ id:'fruit', npc:'fruit', place:'水果店', placePy:'shuǐguǒdiàn', placeVi:'Cửa hàng hoa quả', lv:'HSK 1 · bài 10',
-  title:'Mua táo và mặc cả', goal:'Đến cửa hàng hoa quả, mua táo cho bữa tiệc.', clock:'上午十点半', phase:1, gift:'苹果',
+{ id:'fruit', npc:'fruit', place:'超市', placePy:'chāoshì', placeVi:'Siêu thị, quầy hoa quả', lv:'HSK 1 · bài 10',
+  title:'Mua táo và mặc cả', goal:'Đến quầy hoa quả trong siêu thị, mua táo cho bữa tiệc.', clock:'上午十点半', phase:1, gift:'苹果',
   steps:[
    {t:'say',zh:'您好！您想买什么水果？',py:'Nín hǎo! Nín xiǎng mǎi shénme shuǐguǒ?',vi:'Chào bạn! Bạn muốn mua quả gì?'},
    {t:'choose',ask:'Hỏi mua táo và hỏi giá.',opts:[
@@ -45,8 +45,8 @@ window.STORY = [
    {t:'say',zh:'谢谢！我们的苹果非常好吃。再见！',py:'Xièxie! Wǒmen de píngguǒ fēicháng hǎochī. Zàijiàn!',vi:'Cảm ơn! Táo nhà tôi ngon lắm. Tạm biệt!'}],
   words:[['水果','shuǐguǒ','hoa quả'],['苹果','píngguǒ','táo'],['多少','duōshao','bao nhiêu'],['钱','qián','tiền'],['块','kuài','đồng, tệ'],['斤','jīn','cân (0,5 kg)'],['贵','guì','đắt'],['便宜','piányi','rẻ'],['一点儿','yìdiǎnr','một chút']]},
 
-{ id:'food', npc:'waiter', place:'饭馆', placePy:'fànguǎn', placeVi:'Quán ăn', lv:'HSK 1 · bài 13, HSK 2 · bài 5, 10',
-  title:'Gọi món trong quán', goal:'Trưa rồi! Vào quán ăn gọi sủi cảo và trà.', clock:'中午十二点', phase:2,
+{ id:'food', npc:'waiter', place:'饭馆', placePy:'fànguǎn', placeVi:'Siêu thị, quầy ăn', lv:'HSK 1 · bài 13, HSK 2 · bài 5, 10',
+  title:'Gọi món trong quán', goal:'Trưa rồi! Vào quầy ăn trong siêu thị gọi sủi cảo và trà.', clock:'中午十二点', phase:2,
   steps:[
    {t:'say',zh:'您好，请坐！您想吃什么？',py:'Nín hǎo, qǐng zuò! Nín xiǎng chī shénme?',vi:'Chào bạn, mời ngồi! Bạn muốn ăn gì?'},
    {t:'choose',ask:'Gọi món sủi cảo.',opts:[
@@ -64,8 +64,8 @@ window.STORY = [
    {t:'pay',zh:'饺子二十块，茶八块。',py:'Jiǎozi èrshí kuài, chá bā kuài.',vi:'Sủi cảo 20 tệ, trà 8 tệ.',sum:28}],
   words:[['饭馆','fànguǎn','quán ăn'],['服务员','fúwùyuán','nhân viên phục vụ'],['饺子','jiǎozi','sủi cảo'],['喝','hē','uống'],['茶','chá','trà'],['咖啡','kāfēi','cà phê'],['还是','háishi','hay là'],['等','děng','đợi'],['一会儿','yíhuìr','một lát'],['好吃','hǎochī','ngon']]},
 
-{ id:'cloth', npc:'seller', place:'商店', placePy:'shāngdiàn', placeVi:'Cửa hàng quần áo', lv:'HSK 1 · bài 10, HSK 2 · bài 4, 8, 11',
-  title:'Chọn quà màu đỏ', goal:'Đến cửa hàng quần áo, chọn quà cho Tiểu Tuyết.', clock:'下午两点半', phase:3, gift:'衣服',
+{ id:'cloth', npc:'seller', place:'商店', placePy:'shāngdiàn', placeVi:'Siêu thị, quầy quần áo', lv:'HSK 1 · bài 10, HSK 2 · bài 4, 8, 11',
+  title:'Chọn quà màu đỏ', goal:'Đến quầy quần áo trong siêu thị, chọn quà cho Tiểu Tuyết.', clock:'下午两点半', phase:3, gift:'衣服',
   steps:[
    {t:'say',zh:'欢迎！您想买什么？',py:'Huānyíng! Nín xiǎng mǎi shénme?',vi:'Chào mừng! Bạn muốn mua gì?'},
    {t:'choose',ask:'Nói bạn muốn mua quần áo tặng sinh nhật.',opts:[

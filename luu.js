@@ -42,7 +42,7 @@ window.makeLuu = ({ key, sv, blank, ui, free, changed }) => {
     if (other || !played(sv) || meta.uid && !dirty()) { if (!free()) { clash = { data, rev, c, auto: 1 }; return set('ok') } return use(data, rev) }
     clash = { data, rev, c }; set('ask'); L.idle();
   }
-  const sum = o => `Ngày ${(o.days || 0) + 1} · ${o.money} 元 · ${Object.keys(o.own || {}).length} tiệm · ${Object.keys(o.words || {}).length} từ`;
+  const sum = o => `Ngày ${(o.days || 0) + 1} · ${o.money} 元 · ${o.own ? Object.keys(o.own).length + ' tiệm' : 'chặng ' + (o.mo || 1)} · ${Object.keys(o.words || {}).length} từ`;
   function ask(k) {
     if (k.auto && !dirty()) return use(k.data, k.rev); asking = true;
     ui('存档', 'Chọn tiến trình', `<p>Tài khoản này đã có tiến trình khác với trên máy. Bạn muốn chơi tiếp bản nào?</p>`, [['a', `<b>Bản trên tài khoản</b><br><small>${sum(k.c)}</small>`, 1], ['b', `<b>Bản trên máy này</b><br><small>${sum(sv)}</small>`]], a => { asking = false; clash = null; if (a === 'a') return use(k.data, k.rev); if (a !== 'b') return set('ask'), clash = k; put(key + '-bak', k.data); keep({ uid: me.uid, rev: k.rev, dirty: true }); push() });

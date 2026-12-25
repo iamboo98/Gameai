@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Ông chủ phố Hán ngữ</title>
-<meta name="claude:search" content="Game 2D trên một con phố nhiều cửa hàng để học tiếng Trung cho người Việt. Người chơi làm chủ cửa hàng: có vốn, nhập hàng, đặt giá, nghe khách gọi hàng bằng tiếng Trung, tính tiền, thối tiền, đủ uy tín thì mở khoá cửa hàng mới, tất cả có 16 loại. Có nhiệm vụ hằng ngày và 7 tình huống hội thoại HSK 1, HSK 2. Shopkeeper tycoon, street of shops, Chinese learning game.">
+<meta name="claude:search" content="Game 2D làm chủ siêu thị để học tiếng Trung cho người Việt. Người chơi làm chủ siêu thị: có vốn, nhập hàng, đặt giá, nghe khách gọi hàng bằng tiếng Trung, tính tiền, xem lãi lỗ; 96 món hàng mở bán theo lộ trình học 12 chặng. Có nhiệm vụ hằng ngày và 7 tình huống hội thoại HSK 1, HSK 2. Shopkeeper tycoon, supermarket, Chinese learning game.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <link rel="manifest" href="manifest.webmanifest">
 <meta name="theme-color" content="#4a2136">
@@ -88,7 +88,7 @@ h1{font:800 clamp(34px,8vw,64px)/1 var(--dep);margin:0 0 4px;text-wrap:balance}#
 body{--troi:linear-gradient(#5fbde6,#a8e0ec 42%,#ffe9c9 78%);--nh:#0000}
 body[data-gio=rang]{--troi:linear-gradient(#6f7fc4,#f0a6b4 42%,#ffd2a0 72%,#ffecc4);--nh:#ff9a7a1c}body[data-gio=trua]{--troi:linear-gradient(#3fa6e2,#8fd6f2 48%,#e4f6f2 80%)}body[data-gio=chieu]{--troi:linear-gradient(#58b0e0,#b4dfe6 44%,#ffe6b8 80%)}body[data-gio=xe]{--troi:linear-gradient(#6aa3d6,#f3d9a8 50%,#ffc987 82%);--nh:#ffa03c1c}body[data-gio=hoang]{--troi:linear-gradient(#5d55a8,#e87f8e 40%,#ffb070 72%,#ffd99a);--nh:#8a2f6a33}body[data-gio=toi]{--troi:linear-gradient(#141a48,#33357a 45%,#7a4f92 78%,#b06a90);--nh:#151a5273}body[data-gio=khuya]{--troi:linear-gradient(#080d2c,#1a2256 50%,#3a3a78 82%);--nh:#0a104688}
 .dem #nen svg{filter:brightness(.42) saturate(.8)}.dem #start .dat{filter:brightness(.6)}
-/* lớp áo chung với màn hình tiệm */
+/* lớp áo chung với màn hình siêu thị */
 .go{font-family:var(--dep);font-size:18px;border-radius:16px;background:linear-gradient(#22b583,#0f8a63);box-shadow:inset 0 2px 0 #7fe3bd,inset 0 -4px 0 #0a6549,0 4px 10px #0a654955}.sm{border-radius:14px;box-shadow:inset 0 -3px 0 #4a173318}
 .dim{background:radial-gradient(ellipse at 50% 40%,#5d234899,#32112ce0)}.card,#talk{background:linear-gradient(#fffdf8,#fff3df);box-shadow:0 0 0 3px #e8b04a,0 0 0 8px #a5202b,0 0 0 10px #e8b04a,0 18px 44px #32112c99}.card{border-radius:26px;max-width:600px}.card h2{font-family:var(--dep);font-size:28px}#talk{border-top:0}
 /* cảnh nói chuyện: nhà, nhân vật và bạn, luôn nằm trên khung chữ */
@@ -111,7 +111,7 @@ body[data-gio=rang]{--troi:linear-gradient(#6f7fc4,#f0a6b4 42%,#ffd2a0 72%,#ffec
   <div class="pick" id="pick"></div>
   <div class="ten"><p class="big zh">老板，您好！</p>
   <h1>Ông chủ phố Hán ngữ</h1>
-  <p class="gt0">Bạn có 500 元 vốn và một cửa hàng hoa quả. Ra chợ học tên hàng, bán cho khách bằng tiếng Trung, đủ uy tín thì mở khoá tiệm mới. Cả phố có 16 loại cửa hàng.</p>
+  <p class="gt0">Bạn có 500 元 vốn và một siêu thị. Ra chợ học tên hàng, bán cho khách bằng tiếng Trung. Học xong từng chặng thì mở bán khu hàng mới, tất cả 12 chặng với 96 món.</p>
   <div class="act"><button class="go" id="play">Bắt đầu</button><button class="sm" id="edit" hidden>Sửa nhân vật</button><button class="sm" id="blv" hidden></button><button class="sm" id="acc" hidden></button><button class="sm" id="fresh" hidden>Chơi lại từ đầu</button></div>
   <p id="voice"></p></div></div>
 <div id="modal" class="scr dim" hidden><div class="card" id="card" role="dialog" aria-modal="true"></div></div>
@@ -128,16 +128,15 @@ body[data-gio=rang]{--troi:linear-gradient(#6f7fc4,#f0a6b4 42%,#ffd2a0 72%,#ffec
 {
 const $ = s => document.querySelector(s), S = window.STORY, P = window.PEOPLE;
 const KEY = 'pho-han-ngu-v1';
-let sv = { hero: 'f', done: 0, stars: {}, finds: [], py: true, vi: true, money: 500, own: { fruit: 1 }, sh: {}, rep: 20, days: 0, daily: null, streak: 0, lastDay: '', words: {} };
+let sv = { hero: 'f', done: 0, stars: {}, finds: [], py: true, vi: true, money: 500, kho: null, mo: 1, mox: [], rep: 20, days: 0, daily: null, streak: 0, lastDay: '', words: {} };
 const blank = JSON.parse(JSON.stringify(sv)); let luu = null;
 try { Object.assign(sv, JSON.parse(localStorage.getItem(KEY) || '{}')) } catch (e) {}
+gopTiem(sv); // tiến trình của bản nhiều tiệm
 // tên, game đổi gì, dành cho ai, câu mẫu
 const LVS = [['Mới bắt đầu', 'Khách nói chậm và chờ lâu, có phiên âm, từ mới có sẵn nghĩa.', 'Chưa học hoặc mới học vài từ', '我要苹果。'], ['HSK 1', 'Khách nói vừa phải, có phiên âm, muốn xem nghĩa thì bấm.', 'Đọc hiểu được câu này', '我想买两斤苹果。'], ['HSK 2', 'Khách nói tốc độ thường, câu dài hơn, phiên âm được ẩn.', 'Đọc hiểu được câu này', '还有苹果吗？给我来两斤吧。']];
 const setLv = n => { sv.lv = n; sv.py = sv.vi = n < 2; save() };
 delete sv.staff; delete sv.pos; delete sv.tod; // của các bản cũ
 if (sv.daily) sv.daily.q.forEach(q => { if (q.k === 'ride') Object.assign(q, { k: 'walk', s: 'Đi qua 12 ngôi nhà trên phố', need: 12, got: Math.min(q.got, 11) + (q.got >= q.need ? 1 : 0) }) });
-const SH = window.SHOPS, BIZ = Object.keys(SH).sort((a, b) => SH[a].rep - SH[b].rep);
-const shop = id => sv.sh[id] || (sv.sh[id] = { stock: SH[id].items.map(() => 0), price: SH[id].items.map(i => i[6]) });
 const save = () => { if (luu && luu.frozen) return; try { localStorage.setItem(KEY, JSON.stringify(sv)) } catch (e) {} luu && luu.touch() };
 const wait = ms => new Promise(r => setTimeout(r, ms));
 const mix = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]] } return a };
@@ -216,10 +215,10 @@ async function run(i) {
   const q = S[i], p = begin(q), n = { npc: q.npc, p }, c = { miss: 0 };
   try {
     for (let k = 0; k < q.steps.length; k++) { $('#bar i').style.width = k / q.steps.length * 100 + '%'; await doStep(JSON.parse(fill(JSON.stringify(q.steps[k]))), n, c) }
-  } catch (e) { if (e.message !== 'quit') console.error(e); end(); return boss(sv.cur, q.id) }
+  } catch (e) { if (e.message !== 'quit') console.error(e); end(); return boss(q.id) }
   const miss = c.miss, st = miss < 2 ? 3 : miss < 4 ? 2 : 1, first = i === sv.done; sv.stars[q.id] = Math.max(st, sv.stars[q.id] || 0); if (first) { sv.done++; sv.money += 50 } track('story'); save(); end(); fx.win();
   const star = f => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.6 7 .8-5.200 4.900 1.400 7.100L12 17.900 5.800 21.400l1.400-7.100L2 9.400l7-.8z" fill="${f ? '#f5a81c' : '#e8d8bd'}"/></svg>`;
-  modal(`<h2>${q.final && first ? 'Bữa tiệc thành công!' : 'Xong: ' + q.title}</h2><div id="stars" role="img" aria-label="${st} trên 3 sao">${[1, 2, 3].map(k => star(k <= st)).join('')}</div><p style="margin:0">${first ? 'Thưởng 50 元 vốn. ' : ''}${miss ? 'Bạn sai hoặc dùng gợi ý ' + miss + ' lần.' : 'Không sai câu nào.'} ${q.final && first ? 'Bạn đã nói tiếng Trung suốt cả ngày. Chúc mừng bạn!' : ''} Bấm vào từ để nghe lại.</p>${words(q.words)}<div class="act"><button class="go" data-x>${first && !fin() ? 'Đi tiếp' : 'Về phố'}</button><button class="sm" data-a="re">Luyện lại</button></div>`, () => run(i), () => { boss(sv.cur, q.id); if (q.final && first) tiem.V.confetti(160) });
+  modal(`<h2>${q.final && first ? 'Bữa tiệc thành công!' : 'Xong: ' + q.title}</h2><div id="stars" role="img" aria-label="${st} trên 3 sao">${[1, 2, 3].map(k => star(k <= st)).join('')}</div><p style="margin:0">${first ? 'Thưởng 50 元 vốn. ' : ''}${miss ? 'Bạn sai hoặc dùng gợi ý ' + miss + ' lần.' : 'Không sai câu nào.'} ${q.final && first ? 'Bạn đã nói tiếng Trung suốt cả ngày. Chúc mừng bạn!' : ''} Bấm vào từ để nghe lại.</p>${words(q.words)}<div class="act"><button class="go" data-x>${first && !fin() ? 'Đi tiếp' : 'Về phố'}</button><button class="sm" data-a="re">Luyện lại</button></div>`, () => run(i), () => { boss(q.id); if (q.final && first) tiem.V.confetti(160) });
 }
 const words = w => '<div class="words">' + w.map(([z, y, v]) => `<button data-say="${txt(z)}"><span class="zh">${txt(z)}</span><span class="py">${txt(y)}</span><span class="vi">${txt(v)}</span></button>`).join('') + '</div>';
 function modal(h, act, close, inner) {
@@ -231,27 +230,27 @@ let tt; function toast(s) { if (inTiem()) return tiem.toast(s, 1); const e = $('
 
 /* ---- nhiệm vụ hằng ngày: theo ngày thật, đổi lúc nửa đêm ---- */
 const dstr = (o = 0) => { const d = new Date(); d.setDate(d.getDate() + o); return d.getFullYear() + '-' + (d.getMonth() + 1) + '-' + d.getDate() };
-const DQ = [[['serve', 'Phục vụ {} khách', 5, 40], ['perfect', 'Phục vụ {} khách không sai lỗi nào', 3, 50], ['listen', 'Nghe đúng đơn của {} khách ngay lần đầu', 4, 50]], [['profit', 'Bán hàng lãi {} 元', 60, 50], ['stock', 'Nhập hàng {} lần', 3, 40], ['sold', 'Bán được {} món hàng', 12, 45]], [['build', 'Trả lời đúng {} câu ngay lần đầu, ở chợ hoặc khi nói chuyện', 3, 40], ['story', 'Luyện {} tình huống với nhân vật', 1, 50], ['walk', 'Đi qua {} ngôi nhà trên phố', 12, 35], ['visit', 'Ghé thăm {} nơi khác nhau trên phố', 4, 35]]];
+const DQ = [[['serve', 'Phục vụ {} khách', 5, 40], ['perfect', 'Phục vụ {} khách không sai lỗi nào', 3, 50], ['listen', 'Nghe đúng đơn của {} khách ngay lần đầu', 4, 50]], [['profit', 'Bán hàng lãi {} 元', 60, 50], ['stock', 'Nhập hàng {} lần', 3, 40], ['sold', 'Bán được {} món hàng', 12, 45]], [['build', 'Trả lời đúng {} câu ngay lần đầu, ở chợ hoặc khi nói chuyện', 3, 40], ['story', 'Luyện {} tình huống với nhân vật', 1, 50], ['walk', 'Đi qua {} ngôi nhà trên phố', 8, 35], ['visit', 'Ghé thăm {} nơi khác nhau trên phố', 3, 35]]];
 function dailyNow() { const d = dstr(); if (sv.daily && sv.daily.d === d) return; let h = 0; for (const c of d) h = (h * 31 + c.charCodeAt(0)) >>> 0; sv.daily = { d, vis: [], q: DQ.map((g, i) => { const [k, s, need, pay] = g[(h >>> (i * 5)) % g.length]; return { k, s: s.replace('{}', need), need, pay, got: 0 } }) }; if (sv.lastDay !== dstr(-1) && sv.lastDay !== d) sv.streak = 0; save() }
 function track(k, n = 1) { dailyNow(); const q = sv.daily.q.find(q => q.k === k); if (!q || q.got >= q.need) return; q.got = Math.min(q.need, q.got + n); if (q.got < q.need) return; sv.money += q.pay; let m = 'Xong nhiệm vụ: ' + q.s + '. Thưởng ' + q.pay + ' 元'; if (sv.daily.q.every(q => q.got >= q.need)) { sv.streak++; sv.lastDay = sv.daily.d; const b = 50 + Math.min(50, sv.streak * 10); sv.money += b; m = 'Xong cả 3 nhiệm vụ hôm nay! Thưởng thêm ' + b + ' 元. Chuỗi ' + sv.streak + ' ngày.' } fx.win(); toast(m); save() }
 /* ---- kinh doanh: màn hình ông chủ nằm ở tiem.js ---- */
-const tiem = makeTiem({ LVS, setLv, sv, SH, BIZ, P, shop, save, speak, note, fx, track, mix, txt, hero, voice: () => vs.length > 0, luu: () => luu, daily: () => { dailyNow(); return { q: sv.daily.q, streak: sv.streak } },
+const tiem = makeTiem({ LVS, setLv, sv, P, save, speak, note, fx, track, mix, txt, hero, voice: () => vs.length > 0, luu: () => luu, daily: () => { dailyNow(); return { q: sv.daily.q, streak: sv.streak } },
   now: id => !fin() && cur().id === id, noi: () => S.map((q, i) => ({ id: q.id, npc: q.npc, place: q.place, title: q.title, goal: q.goal, lv: q.lv, mo: i <= sv.done, xong: i < sv.done, now: i === sv.done, sao: sv.stars[q.id] || 1 })),
   di(n, noi) { dailyNow(); track('walk', n); const a = sv.daily.vis = sv.daily.vis || []; if (!a.includes(noi)) { a.push(noi); track('visit') } },
   vat(f) { const nw = !sv.finds.includes(f[0]); if (nw) { sv.finds.push(f[0]); save(); fx.ok() } speak(f[1], hero().g, .8); tiem.dlg('生词', nw ? 'Từ mới trên phố' : 'Từ đã tìm thấy', `<div class="tq"><span class="cir">${veMon(f[1])}</span><div class="say"><div class="zh">${txt(f[1])}</div><div class="py">${txt(f[2])}</div><div class="vi">${txt(f[3])}</div></div></div><div class="say vd"><div class="zh">${txt(f[4])}</div><div class="py">${txt(f[5])}</div><div class="vi">${txt(f[6])}</div></div><p class="hn">Đã tìm ${sv.finds.length}/${FINDS.length} đồ vật trên phố.</p><div class="ac"><button class="btn" data-b="s">Nghe câu</button><button class="btn g" data-b="ok">Đóng</button></div>`, { s: () => speak(f[4], hero().g, .8), ok: () => { fx.tap(); tiem.undlg() } }) },
   done(id) { if (synth) synth.cancel(); if (id) run(S.findIndex(q => q.id === id)); else menu() } });
-const boss = (id, noi) => { mode = 'shop'; $('#modal').hidden = $('#start').hidden = true; tiem.open(id, noi) };
+const boss = noi => { mode = 'shop'; $('#modal').hidden = $('#start').hidden = true; tiem.open(noi) };
 $('#bpy').onclick = () => { sv.py = !sv.py; save(); hienChu() }; $('#bvi').onclick = () => { sv.vi = !sv.vi; save(); hienChu() };
 
 /* ---- bắt đầu ---- */
-new ResizeObserver(() => $('#start').style.setProperty('--th', $('.ten').offsetHeight + 'px')).observe($('.ten')); $('#nen').innerHTML = veXa(); $('#nha').innerHTML = veTiem({ zh: '水果店', name: 'Tiệm hoa quả', wall: '#fbe3b8', roof: '#e2604a', goods: ['苹果', '香蕉', '西瓜', '葡萄', '橙子', '梨', '草莓', '果汁'] }); $('#cho').innerHTML = veCun();
+new ResizeObserver(() => $('#start').style.setProperty('--th', $('.ten').offsetHeight + 'px')).observe($('.ten')); $('#nen').innerHTML = veXa(); $('#nha').innerHTML = veSieuThi({ name: 'Siêu thị của bạn', wall: KHO.wall, goods: ['苹果', '香蕉', '西瓜', '面包', '牛奶', '蛋糕', '书', '衣服', '小熊', '足球', '椅子', '电脑'] }); $('#cho').innerHTML = veCun();
 function menu() {
   mode = 'menu'; $('#start').hidden = false;
   $('#pick').innerHTML = `<button aria-pressed="true" aria-label="${sv.ten ? 'Sửa nhân vật' : 'Tạo nhân vật'}">${veNguoi(tiem.ME(), sv.ten ? 'happy' : 'ok')}<span class="tn0">${sv.ten ? `<span class="zh">${txt(sv.tzh)}</span><small>${txt(sv.ten)}</small>` : '<small>Tên bạn?</small>'}</span></button>`; $('#pick button').onclick = () => tao(menu);
   $('#play').textContent = !sv.ten ? 'Tạo nhân vật' : sv.done || sv.days ? 'Chơi tiếp' : 'Bắt đầu'; $('#edit').hidden = !sv.ten; $('#blv').hidden = sv.lv == null; if (sv.lv != null) $('#blv').textContent = 'Trình độ: ' + LVS[sv.lv][0]; $('#fresh').hidden = !sv.done && !sv.days;
 }
 /* ---- trình độ ---- */
-const vao = () => !sv.ten ? tao(vao) : sv.lv == null ? trinhDo(vao) : (fx.ok(), boss(sv.cur || 'fruit'));
+const vao = () => !sv.ten ? tao(vao) : sv.lv == null ? trinhDo(vao) : (fx.ok(), boss());
 function trinhDo(xong) {
   const cu = mode, co = sv.lv != null; modal(`<h2>Bạn biết tiếng Trung tới đâu?</h2><p>Khách sẽ nói theo trình độ của bạn. Đổi lại lúc nào cũng được.</p><div class="td">${LVS.map((q, i) => `<button class="tdb" data-k="${i}" aria-pressed="${sv.lv === i}"><b>${q[0]}</b><span>${q[2]}</span><span class="zh">${q[3]}</span><small>${q[1]}</small></button>`).join('')}</div>${co ? '<div class="act"><button class="sm" data-x>Đóng</button></div>' : ''}`, null, () => { mode = cu; if (cu === 'menu') menu() }, k => { setLv(+k); fx.ok(); $('#modal').hidden = true; mode = cu; speak(LVS[k][3], hero().g, [.68, .85, 1][k]); xong && xong() });
 }
@@ -270,7 +269,7 @@ function tao(xong) {
     if (m = /^o(\d+)_(\d+)$/.exec(k)) { const [key, , a] = tiem.OUT[m[1]], o = a[m[2]]; n.me[key] = Array.isArray(o) ? o[0] : o; return dang() }
     if (k === 'ok') {
       if (!am.length) { $('#tloi').textContent = 'Bạn chưa nhập tên.'; $('#ten').focus(); return }
-      const nm0 = ['Tiệm của A Lan', 'Tiệm của A Nam', 'Tiệm của ' + (sv.ten || '')], t = am.map(x => x.v).join(' '); if (!sv.nm || nm0.includes(sv.nm)) sv.nm = 'Tiệm của ' + t;
+      const nm0 = ['Siêu thị của A Lan', 'Siêu thị của A Nam', 'Siêu thị của ' + (sv.ten || '')], t = am.map(x => x.v).join(' '); if (!sv.nm || nm0.includes(sv.nm)) sv.nm = 'Siêu thị của ' + t;
       Object.assign(sv, { hero: n.hero, me: n.me, ten: t, tzh: g.zh, tpy: g.py, tch: am.map((_, i) => n.ch[i] || 0) }); save(); fx.win(); $('#modal').hidden = true; mode = cu; speak(`你好！我叫${g.zh}。`, n.hero, .85); xong && xong();
     }
   });
@@ -284,10 +283,10 @@ luu = makeLuu({ key: KEY, sv, blank, free: () => inTiem() ? tiem.free() : mode =
     modal(`<h2>${vi}</h2>${h}<div class="act">${bs.map(([k, t, g]) => `<button class="${g ? 'go' : 'sm'}" data-a="${k}">${t}</button>`).join('')}</div>`, k => cb(k));
   } });
 $('#acc').onclick = () => luu.open(); $('#edit').onclick = () => tao(menu); $('#blv').onclick = () => trinhDo(menu);
-$('#play').onclick = async () => { const b = $('#play'); if (b.disabled) return; if (luu.linked) { const t = b.textContent; b.disabled = true; b.textContent = 'Đang tải tiến trình…'; await luu.ready(5000); b.disabled = false; b.textContent = t; luu.idle(); if (luu.frozen || !$('#modal').hidden) return } vao() }; $('#fresh').onclick = () => modal('<h2>Chơi lại từ đầu?</h2><p>Vốn, cửa hàng, sao và sổ từ sẽ bị xoá' + (luu.user ? ', cả trên tài khoản' : '') + '.</p><div class="act"><button class="go" data-a="y">Xoá và chơi lại</button><button class="sm" data-x>Giữ lại</button></div>', () => { const h = sv.hero; try { localStorage.removeItem(KEY) } catch (e) {} Object.assign(sv, { hero: h, done: 0, stars: {}, finds: [], money: 500, own: { fruit: 1 }, sh: {}, rep: 20, days: 0, daily: null, streak: 0, lastDay: '', words: {}, lv: null, nm: 'Tiệm của ' + (sv.ten || 'bạn'), tut: {}, deco: {}, petD: 0, xp: null, star: 3, cur: '', reg: {}, guard: 0 }); save(); fx.ok(); vao() });
+$('#play').onclick = async () => { const b = $('#play'); if (b.disabled) return; if (luu.linked) { const t = b.textContent; b.disabled = true; b.textContent = 'Đang tải tiến trình…'; await luu.ready(5000); b.disabled = false; b.textContent = t; luu.idle(); if (luu.frozen || !$('#modal').hidden) return } vao() }; $('#fresh').onclick = () => modal('<h2>Chơi lại từ đầu?</h2><p>Vốn, lộ trình, kho hàng, sao và sổ từ sẽ bị xoá' + (luu.user ? ', cả trên tài khoản' : '') + '.</p><div class="act"><button class="go" data-a="y">Xoá và chơi lại</button><button class="sm" data-x>Giữ lại</button></div>', () => { const h = sv.hero; try { localStorage.removeItem(KEY) } catch (e) {} Object.assign(sv, { hero: h, done: 0, stars: {}, finds: [], money: 500, kho: null, mo: 1, mox: [], goi: null, rep: 20, days: 0, daily: null, streak: 0, lastDay: '', words: {}, lv: null, nm: 'Siêu thị của ' + (sv.ten || 'bạn'), tut: {}, deco: {}, petD: 0, xp: null, star: 3, cur: '', reg: {}, guard: 0 }); save(); fx.ok(); vao() });
 (async () => {
   try {
-    try { await Promise.race([Promise.all([document.fonts.load('700 40px "Noto Serif SC"', '老板您好学校水果店'), document.fonts.load('600 20px "Be Vietnam Pro"', 'ườ')]), wait(1500)]) } catch (e) {}
+    try { await Promise.race([Promise.all([document.fonts.load('700 40px "Noto Serif SC"', '老板您好学校超市'), document.fonts.load('600 20px "Be Vietnam Pro"', 'ườ')]), wait(1500)]) } catch (e) {}
     hienChu(); menu(); $('#load').remove();
     if ('serviceWorker' in navigator && location.protocol === 'https:' && !/claude/.test(location.hostname)) navigator.serviceWorker.register('sw.js').catch(() => {});
     window.GAME = { sv, luu, tiem, track, run, menu, get mode() { return mode } };
