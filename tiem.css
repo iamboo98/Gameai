@@ -124,3 +124,5 @@ button.t-pill{min-height:42px;box-shadow:0 3px 0 var(--ik)}button.t-pill:active{
 @media(prefers-reduced-motion:reduce){#tiem *{animation:none!important;transition:none!important}}
 .t-bk[hidden]{display:none}#tiem[data-v=ban] .t-in .act{position:sticky;bottom:-2px;background:var(--paper);padding:4px 0;z-index:2}
 #tiem[data-v=ban] .t-db{left:auto;right:3%;border-radius:16px 16px 4px 16px}
+.t-cn div{min-width:62px}.t-cn div .zh{white-space:nowrap}
+@media(max-width:480px){.t-cn{gap:7px;padding:6px 8px}.t-cn svg{width:70px}#tiem .t-cn .go{padding:0 9px}#tiem .t-cn .sm{padding:0 9px}}
