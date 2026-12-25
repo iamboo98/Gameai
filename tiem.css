@@ -107,7 +107,7 @@
 .walk .al{animation:am .3s infinite alternate}.walk .ar{animation:am .3s infinite alternate-reverse}@keyframes am{from{transform:rotate(-24deg)}to{transform:rotate(24deg)}}
 .walk>.ng,.walk>.cun{animation:hop .15s infinite alternate ease-out}@keyframes hop{to{transform:translateY(-4px)}}
 .lt>.cun{scale:-1 1}
-.wave .ar{animation:wv .3s 4 alternate}@keyframes wv{from{transform:rotate(-125deg)}to{transform:rotate(-155deg)}}
+.wave .ar{animation:wv .3s 4 alternate}@keyframes wv{from{transform:rotate(-112deg)}to{transform:rotate(-142deg)}}
 .jump>svg{animation:jp .55s ease-out}@keyframes jp{0%,100%{transform:none}15%{transform:scale(1.08,.9)}50%{transform:translateY(-17%) scale(.96,1.05)}85%{transform:scale(1.05,.95)}}
 .jump .al{transform:rotate(130deg)}.jump .ar{transform:rotate(-130deg)}.jump .al,.jump .ar{transition:transform .12s}
 .ng .hd{transform-origin:50% 90%}.no .hd{animation:no .16s 4 alternate}@keyframes no{from{transform:translateX(-4px) rotate(-4deg)}to{transform:translateX(4px) rotate(4deg)}}
@@ -205,3 +205,10 @@
 .dem #tiem .pt{width:6px;height:6px;border-radius:50%;background:#ffef9a;box-shadow:0 0 9px 3px #ffe66a99}
 #tiem .ban .cam:after{content:"";position:absolute;inset:0;pointer-events:none;background:var(--nh);opacity:.42}.dem #tiem .mkf{filter:brightness(.62)}
 #tiem .gi{font-style:normal}
+/* phố dài: tiệm khoá theo uy tín, nút luyện nói, đồ vật có từ mới, bản đồ */
+#tiem .hs.mo .nha{filter:none}#tiem .hs.mo:after{content:"";position:absolute;inset:8% 4% 2%;border-radius:20px;box-shadow:0 0 34px 12px #ffd34dcc;animation:mo0 1s infinite alternate;pointer-events:none;z-index:-1}@keyframes mo0{from{opacity:.35}}
+#tiem .noi{position:absolute;left:50%;top:-6px;transform:translateX(-50%);min-height:44px;padding:0 18px;border-radius:99px;background:linear-gradient(#9a7be0,#6d4cc0);color:#fff;font:700 16px var(--dep);box-shadow:0 0 0 3px #fff,0 5px 12px #32112c66;white-space:nowrap;z-index:3;animation:nh0 .8s infinite alternate ease-in-out}#tiem .noi .zh{font-size:19px}@keyframes nh0{to{translate:0 -6px}}
+#tiem .vat{position:absolute;bottom:calc(var(--gd) - 14px);transform:translateX(-50%);width:52px;height:52px;padding:4px;z-index:2}#tiem .vat .ic{width:44px;height:44px;filter:drop-shadow(0 4px 2px #4a173340)}#tiem .vat.moi{border-radius:50%;background:#fff9;box-shadow:0 0 0 3px #ffc24a,0 0 16px 5px #ffd76a;animation:nh0 .8s infinite alternate ease-in-out}
+#tiem .bd .opt{min-height:112px;padding:6px 4px;gap:1px}#tiem .bd .ic{width:38px;height:38px}#tiem .bd em{font-style:normal;font-size:13px;font-weight:700;color:#6b4a86}#tiem .bd .cua{background:#e5f8ef;border-color:#22b583}#tiem .bd .cua em{color:var(--gn)}#tiem .bd .kh0{background:#efe8ec;border-color:#dccfd8;box-shadow:none}#tiem .bd .kh0 .ic{filter:grayscale(.8);opacity:.7}#tiem .bd .kh0 em{color:#80586a}#tiem .bd .mo{background:#fff1c2;border-color:#f0a52c}#tiem .bd .mo em{color:#b04c06}#tiem .bd [aria-current]{outline:3px solid #f2701d;outline-offset:-1px}
+#tiem .av0 .ng{height:58px;display:block}#tiem .vd{margin:10px 0 6px;text-align:center}
+#tiem .sel svg,#tiem .av0 svg,#tiem .av svg,.ng{overflow:visible}
