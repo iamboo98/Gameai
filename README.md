@@ -7,6 +7,8 @@ Game 3D thành phố mở để học tiếng Trung (HSK 1, HSK 2) cho người 
 - `shops.js`: cửa hàng, hàng hoá, giá
 - `story.js`: 7 tình huống hội thoại và từ vựng
 - `world.js`: thành phố, nhân vật, ánh sáng (three.js)
+- `gio.js`: trời, ánh sáng và âm thanh theo giờ thật trên máy
+- `ten.js`: đổi tên người Việt sang chữ Hán theo âm Hán Việt, dùng khi tạo nhân vật
 - `luu.js`: đăng nhập Google, lưu tiến trình lên tài khoản (Firestore, `gameSaves/{uid}`)
 - `manifest.webmanifest`, `sw.js`: để cài lên điện thoại như một app
 

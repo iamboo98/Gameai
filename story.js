@@ -151,10 +151,6 @@ window.PEOPLE = {
   driver:{zh:'司机',py:'sījī',vi:'Bác tài taxi',g:'m',hello:['你好！','Nǐ hǎo!','Chào bạn!']},
   xue:{zh:'小雪',py:'Xiǎoxuě',vi:'Lưu Tiểu Tuyết',g:'f',hello:['你好！','Nǐ hǎo!','Em chào anh chị!']}
 };
-window.HEROES = {
-  f:{zh:'阿兰',py:'Ā Lán',vi:'A Lan',g:'f'},
-  m:{zh:'阿南',py:'Ā Nán',vi:'A Nam',g:'m'}
-};
 // Đồ vật để khám phá trên phố: [id, chữ, pinyin, nghĩa, câu ví dụ, pinyin câu, nghĩa câu]
 window.FINDS = [
   ['cat','猫','māo','con mèo','椅子下有一只小猫。','Yǐzi xià yǒu yì zhī xiǎo māo.','Dưới ghế có một con mèo nhỏ.'],

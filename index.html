@@ -21,7 +21,7 @@ button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;touch-
 .zh{font-family:var(--zh);font-weight:700}
 .py{color:var(--red);font-size:14px;line-height:1.35}
 .vi{color:var(--mut);font-size:14px;line-height:1.4}
-body.nopy .py,body.novi .vi.tr{display:none}
+body.nopy .py:not(#tiem .py,#card .py),body.novi .vi.tr:not(#tiem .vi,#card .vi){display:none}
 /* HUD */
 #hud{position:fixed;top:calc(12px + var(--st));left:calc(12px + var(--sl));right:calc(12px + var(--sr));display:flex;gap:10px;align-items:flex-start;pointer-events:none}
 #quest{pointer-events:auto;background:var(--paper);border-radius:14px;padding:10px 14px;max-width:330px;text-align:left;box-shadow:0 6px 20px #0004}
@@ -71,7 +71,7 @@ body.nopy .py,body.novi .vi.tr{display:none}
 #map{width:100%;border-radius:14px;background:#a9c38a;display:block;margin:10px 0}.chips{display:flex;flex-wrap:wrap;gap:7px}.chips button{background:#fff;border:2px solid var(--soft);border-radius:11px;min-height:46px;padding:3px 11px;text-align:left;line-height:1.25;font-size:13px}.chips [aria-pressed=true]{border-color:var(--red);background:#fbe3dc}.chips .zh{font-size:18px}
 /* màn hình */
 .scr{position:fixed;inset:0;overflow-y:auto;display:grid;padding:calc(20px + var(--st)) 16px calc(20px + var(--sb));z-index:5}
-#start{background:linear-gradient(#7a68b8,#ee8f93 34%,#ffc98a 60%,#ffe3ae);overflow:hidden auto;grid-template:minmax(0,1fr) auto/100%;padding:0;--dd:16%}
+#start{background:var(--troi);overflow:hidden auto;grid-template:minmax(0,1fr) auto/100%;padding:0;--dd:16%}
 #start .art{position:absolute;inset:0;overflow:hidden}#start .sun{position:absolute;left:62%;top:14%;width:clamp(80px,14vmin,150px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,#fff6cf,#ffb65c);box-shadow:0 0 80px 40px #ffcf7a99}
 #nen svg{position:absolute;left:0;bottom:var(--dd);width:100%;height:46%}#start .dat{position:absolute;inset:auto 0 0;height:var(--dd);background:repeating-linear-gradient(100deg,#0000 0 90px,#4a17331a 90px 92px),linear-gradient(#f7dfc4,#dcae94);box-shadow:inset 0 4px 0 #fff3df}
 #nha,#cho,#start .pick{position:absolute}#nha svg,#cho svg{width:100%;height:auto;display:block;overflow:visible}
@@ -99,6 +99,18 @@ h1{font:800 clamp(34px,8vw,64px)/1 var(--dep);margin:0 0 4px;text-wrap:balance}#
 @media(min-width:760px){.opts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.opts .opt{margin:0}#talk{max-width:940px}}
 @media(max-width:620px){#quest{max-width:none;flex:1;padding:8px 12px}#quest span#goal{display:none}#tools{max-width:178px;gap:6px}#whov{display:none}#tools button{padding:0 8px;height:44px}#clock{display:none}#talk{max-height:62%}}
 @media(max-height:480px){#talk{max-width:none;left:38%;max-height:94%}#ask{font-size:15px}}
+/* tạo nhân vật */
+.tao{display:grid;grid-template-columns:200px minmax(0,1fr);gap:18px;align-items:start}.tp{position:sticky;top:0;border-radius:20px;background:radial-gradient(circle at 50% 38%,#fff,#ffe3ad);padding:12px 8px;text-align:center;z-index:1}#thinh svg{height:190px;display:block;margin:auto;overflow:visible}#tsay{background:#fff;border-radius:14px;padding:6px 8px;box-shadow:0 0 0 2px #f2e0c6}#tsay span{display:block;overflow-wrap:anywhere}#tsay .zh{font-size:18px;line-height:1.35}
+#ten{display:block;width:100%;min-height:50px;border:2px solid #ecd5b6;border-radius:14px;padding:0 14px;margin:4px 0;font:600 18px "Be Vietnam Pro",sans-serif;color:var(--ink);background:#fff;-webkit-user-select:text;user-select:text}#tloi{color:var(--red);font-size:14px;margin:0 0 6px;min-height:4px}#tzh{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:5px 0;min-height:56px}.am{position:relative;min-width:56px;min-height:56px;border-radius:14px;background:#fff;box-shadow:0 0 0 2px #f2e0c6,0 3px 0 2px #f0dcbd;text-align:center;padding:2px 10px;display:inline-grid;place-content:center;color:inherit}.am .zh{font-size:25px;line-height:1.15}.am .py{font-size:13px}.am i{position:absolute;right:-6px;top:-8px;width:21px;height:21px;border-radius:50%;background:#f2701d;color:#fff;font-style:normal;font-size:13px;line-height:21px}
+#tdang .or{margin-top:12px}#tdang .or>b{display:block;margin-bottom:5px}#tdang .or>div{display:flex;flex-wrap:wrap;gap:9px}#tdang .sm{background:#fff;box-shadow:0 0 0 2px #f2e0c6}#tdang .sw{width:44px;height:44px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 2px #ecd5b6;font-weight:700;color:var(--ink)}#tdang [aria-pressed=true]{box-shadow:0 0 0 3px #17966d}#tdang .sm[aria-pressed=true]{background:#e5f8ef}
+.td{display:grid;gap:12px;margin:14px 0 6px}.tdb{display:grid;gap:2px;text-align:left;background:#fff;color:inherit;border-radius:18px;padding:12px 16px;box-shadow:0 0 0 2px #f2e0c6,0 4px 0 2px #f0dcbd}.tdb b{font:800 20px var(--dep)}.tdb .zh{font-size:21px;color:var(--red)}.tdb small{color:#80586a;font-size:14px}.tdb[aria-pressed=true]{background:#e5f8ef;box-shadow:0 0 0 3px #17966d}@media(min-width:700px){.td{grid-template-columns:repeat(3,1fr)}.tdb{align-content:start}}
+.tc0{position:sticky;bottom:-22px;margin:12px -22px -22px;padding:12px 22px 16px;background:#fff3df;border-radius:0 0 26px 26px;z-index:2}
+@media(max-width:560px){.tao{grid-template-columns:minmax(0,1fr)}.tp{position:static;display:grid;grid-template-columns:110px minmax(0,1fr);align-items:center;gap:8px;padding:8px 12px}#thinh svg{height:130px}}
+@media(max-height:480px){#thinh svg{height:130px}}
+/* trời theo giờ thật */
+body{--troi:linear-gradient(#5fbde6,#a8e0ec 42%,#ffe9c9 78%);--nh:#0000}
+body[data-gio=rang]{--troi:linear-gradient(#6f7fc4,#f0a6b4 42%,#ffd2a0 72%,#ffecc4);--nh:#ff9a7a1c}body[data-gio=trua]{--troi:linear-gradient(#3fa6e2,#8fd6f2 48%,#e4f6f2 80%)}body[data-gio=chieu]{--troi:linear-gradient(#58b0e0,#b4dfe6 44%,#ffe6b8 80%)}body[data-gio=xe]{--troi:linear-gradient(#6aa3d6,#f3d9a8 50%,#ffc987 82%);--nh:#ffa03c1c}body[data-gio=hoang]{--troi:linear-gradient(#5d55a8,#e87f8e 40%,#ffb070 72%,#ffd99a);--nh:#8a2f6a33}body[data-gio=toi]{--troi:linear-gradient(#141a48,#33357a 45%,#7a4f92 78%,#b06a90);--nh:#151a5273}body[data-gio=khuya]{--troi:linear-gradient(#080d2c,#1a2256 50%,#3a3a78 82%);--nh:#0a104688}
+.dem #nen svg{filter:brightness(.42) saturate(.8)}.dem #start .dat{filter:brightness(.6)}
 /* lớp áo chung với màn hình tiệm */
 .go{font-family:var(--dep);font-size:18px;border-radius:16px;background:linear-gradient(#22b583,#0f8a63);box-shadow:inset 0 2px 0 #7fe3bd,inset 0 -4px 0 #0a6549,0 4px 10px #0a654955}.sm{border-radius:14px;box-shadow:inset 0 -3px 0 #4a173318}
 .dim{background:radial-gradient(ellipse at 50% 40%,#5d234899,#32112ce0)}.card,#talk{background:linear-gradient(#fffdf8,#fff3df);box-shadow:0 0 0 3px #e8b04a,0 0 0 8px #a5202b,0 0 0 10px #e8b04a,0 18px 44px #32112c99}.card{border-radius:26px;max-width:600px}.card h2{font-family:var(--dep);font-size:28px}#talk{border-top:0}
@@ -122,11 +134,11 @@ h1{font:800 clamp(34px,8vw,64px)/1 var(--dep);margin:0 0 4px;text-wrap:balance}#
 <section id="talk" hidden aria-label="Hội thoại"><header><span id="who" class="zh"></span><span id="whov"></span><div id="bar"><i></i></div><button class="tg" id="bpy" aria-pressed="true">Pinyin</button><button class="tg" id="bvi" aria-pressed="true">Nghĩa</button><button id="quit" aria-label="Rời cuộc nói chuyện">×</button></header><div id="line" aria-live="polite"></div><div id="ans"></div></section>
 <div id="start" class="scr" hidden>
   <div class="art" aria-hidden="true"><i class="sun"></i><div id="nen"></div><div class="dat"></div><div id="nha"></div><div id="cho"></div></div>
-  <div class="pick" id="pick" role="group" aria-label="Chọn nhân vật"></div>
+  <div class="pick" id="pick"></div>
   <div class="ten"><p class="big zh">老板，您好！</p>
   <h1>Ông chủ phố Hán ngữ</h1>
   <p class="gt0">Bạn có 500 元 vốn và một cửa hàng hoa quả. Ra chợ học tên hàng, bán cho khách bằng tiếng Trung, đủ uy tín thì mở thêm tiệm.</p>
-  <div class="act"><button class="go" id="play">Bắt đầu</button><button class="sm" id="acc" hidden></button><button class="sm" id="fresh" hidden>Chơi lại từ đầu</button></div>
+  <div class="act"><button class="go" id="play">Bắt đầu</button><button class="sm" id="edit" hidden>Sửa nhân vật</button><button class="sm" id="blv" hidden></button><button class="sm" id="acc" hidden></button><button class="sm" id="fresh" hidden>Chơi lại từ đầu</button></div>
   <p id="voice"></p></div></div>
 <div id="modal" class="scr dim" hidden><div class="card" id="card" role="dialog" aria-modal="true"></div></div>
 <div id="fade" class="zh"></div>
@@ -134,23 +146,29 @@ h1{font:800 clamp(34px,8vw,64px)/1 var(--dep);margin:0 0 4px;text-wrap:balance}#
 <script src="story.js"></script>
 <script src="shops.js"></script>
 <script src="world.js"></script>
+<script src="ten.js"></script>
+<script src="gio.js"></script>
 <script src="tiem-ve.js"></script>
 <script src="tiem-vui.js"></script>
 <script src="tiem.js"></script>
 <script src="luu.js"></script>
 <script>
 {
-const $ = s => document.querySelector(s), S = window.STORY, P = window.PEOPLE, H = window.HEROES;
+const $ = s => document.querySelector(s), S = window.STORY, P = window.PEOPLE;
 const KEY = 'pho-han-ngu-v1';
 let sv = { hero: 'f', done: 0, stars: {}, finds: [], py: true, vi: true, money: 500, own: { fruit: 1 }, sh: {}, rep: 20, days: 0, tod: 0, daily: null, streak: 0, lastDay: '', words: {} };
 const blank = JSON.parse(JSON.stringify(sv)); let luu = null;
 try { Object.assign(sv, JSON.parse(localStorage.getItem(KEY) || '{}')) } catch (e) {}
+// tên, game đổi gì, dành cho ai, câu mẫu
+const LVS = [['Mới bắt đầu', 'Khách nói chậm và chờ lâu, có phiên âm, từ mới có sẵn nghĩa.', 'Chưa học hoặc mới học vài từ', '我要苹果。'], ['HSK 1', 'Khách nói vừa phải, có phiên âm, muốn xem nghĩa thì bấm.', 'Đọc hiểu được câu này', '我想买两斤苹果。'], ['HSK 2', 'Khách nói tốc độ thường, câu dài hơn, phiên âm được ẩn.', 'Đọc hiểu được câu này', '还有苹果吗？给我来两斤吧。']];
+const setLv = n => { sv.lv = n; sv.py = sv.vi = n < 2; save() };
+delete sv.staff; // bản thử có chọn nhân viên đã bỏ
 const SH = window.SHOPS, BIZ = Object.keys(SH).filter(k => SH[k].items);
 const shop = id => sv.sh[id] || (sv.sh[id] = { stock: SH[id].items.map(() => 0), price: SH[id].items.map(i => i[6]) });
 const save = () => { if (luu && luu.frozen) return; try { localStorage.setItem(KEY, JSON.stringify(sv)) } catch (e) {} luu && luu.touch() };
 const wait = ms => new Promise(r => setTimeout(r, ms));
 const mix = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]] } return a };
-const hero = () => H[sv.hero], fill = s => s.replace(/\{n\}/g, hero().zh).replace(/\{N\}/g, hero().py).replace(/\{V\}/g, hero().vi);
+const hero = () => ({ zh: sv.tzh || '我', py: sv.tpy || 'Wǒ', vi: sv.ten || 'Bạn', g: sv.hero }), fill = s => s.replace(/\{n\}/g, () => hero().zh).replace(/\{N\}/g, () => hero().py).replace(/\{V\}/g, () => hero().vi);
 
 /* ---- âm thanh ---- */
 let ax; const note = (f, t = 0, d = .14, v = .12, w = 'sine') => { try { ax = ax || new (window.AudioContext || webkitAudioContext)(); if (ax.state === 'suspended') ax.resume(); const o = ax.createOscillator(), g = ax.createGain(), n = ax.currentTime + t; o.type = w; o.frequency.value = f; g.gain.setValueAtTime(0, n); g.gain.linearRampToValueAtTime(v, n + .01); g.gain.exponentialRampToValueAtTime(.0001, n + d); o.connect(g).connect(ax.destination); o.start(n); o.stop(n + d) } catch (e) {} };
@@ -168,9 +186,10 @@ function speak(zh, g = 'f', rate = .88, who) {
 let W, me, yaw = 0, pitch = .3, mode = 'menu', near = null, quitTalk = null;
 const heroLook = { f: { f: 1, top: '#e9b23c', pants: '#2f4a73', style: 'long', bag: '#b3323a', shoe: '#f1ede4' }, m: { top: '#3c78a8', pants: '#3a3d45', bag: '#c98a2d', shoe: '#f1ede4' } };
 const START = [-27, -6.6];
+let tiec = 0; const troi = () => force ?? (Date.now() - tiec < 120000 ? 6 : gio().pha); // vừa xong tiệc sinh nhật thì giữ trời tối thêm 2 phút
 let room = null, wp = null, riding = false, force = null;
 const inPos = id => [W.rooms[id].x, 503.1];
-const look3 = () => { const a = { ...heroLook[sv.hero] }, m = sv.me; if (m) { for (const k of ['skin', 'hair', 'top', 'glass']) if (m[k]) a[k] = m[k]; if (m.hs) a.style = { long: 'long', bob: 'long', bun: 'bun', tails: 'tails' }[m.hs]; if (m.hat) a.cap = m.hat } return a };
+const look3 = () => { const a = { ...heroLook[sv.hero] }, m = sv.me; if (m) { for (const k of ['skin', 'hair', 'top', 'glass']) if (m[k]) a[k] = m[k]; if (m.hs) a.style = { long: 'long', bob: 'long', bun: 'bun', tails: 'tails' }[m.hs]; if (m.hat) a.cap = m.hat; if (m.skirt) a.skirt = m.skirt } return a };
 function setHero() { const old = me; me = W.person(look3()); if (old) { me.g.position.copy(old.g.position); me.g.rotation.copy(old.g.rotation); W.scene.remove(old.g) } else { const s = Array.isArray(sv.pos) && !W.collide(sv.pos[0], sv.pos[1]) ? sv.pos : START; me.g.position.set(s[0], .12, s[1]) } ride(false) }
 const cur = () => S[Math.min(sv.done, S.length - 1)], fin = () => sv.done >= S.length;
 function goalId() { return wp || (sv.days ? (fin() ? null : cur().id) : 'fruit') }
@@ -185,9 +204,9 @@ function hud() {
   else if (!sv.days) { a = 'Mở cửa hàng hoa quả của bạn'; b = 'Vào 水果店, đi chợ nhập hàng rồi mở cửa bán.' }
   else if (fin()) { a = 'Ngày bán thứ ' + (sv.days + 1); b = 'Nhập hàng, bán hàng, mua thêm cửa hàng.' }
   else { a = 'Tình huống ' + (sv.done + 1) + '/7: ' + q.title; b = q.goal + ' Hoặc tiếp tục buôn bán.' }
-  $('#qt').textContent = a; $('#goal').textContent = b; $('#clock').textContent = S[sv.tod].clock; $('#cash').textContent = sv.money + ' 元'; dailyNow(); $('#bday').textContent = 'Hôm nay ' + sv.daily.q.filter(q => q.got >= q.need).length + '/3'; $('#bbike').hidden = !!room; $('#bbike').textContent = riding ? 'Xuống xe' : 'Xe đạp';
+  $('#qt').textContent = a; $('#goal').textContent = b; { const g = gio(); $('#clock').textContent = g.zh; $('#clock').title = g.py + ' · ' + g.so } $('#cash').textContent = sv.money + ' 元'; dailyNow(); $('#bday').textContent = 'Hôm nay ' + sv.daily.q.filter(q => q.got >= q.need).length + '/3'; $('#bbike').hidden = !!room; $('#bbike').textContent = riding ? 'Xuống xe' : 'Xe đạp';
   document.body.classList.toggle('nopy', !sv.py); document.body.classList.toggle('novi', !sv.vi); $('#bpy').setAttribute('aria-pressed', sv.py); $('#bvi').setAttribute('aria-pressed', sv.vi);
-  W.phase(room ? 7 : force ?? sv.tod); W.mark(target()); W.party(fin() && sv.tod === 6 && !room); W.guests.forEach(g => g.g.visible = sv.done >= 6);
+  W.phase(room ? 7 : troi()); W.mark(target()); W.party(fin() && troi() === 6 && !room); W.guests.forEach(g => g.g.visible = sv.done >= 6);
 }
 const showPlay = on => { for (const s of ['#hud', '#joy', '#keys']) $(s).hidden = !on; if (!on) { $('#act').hidden = true; $('#compass').style.display = 'none' } };
 
@@ -205,7 +224,8 @@ addEventListener('keyup', e => { const k = kn(e); if (k) K[k] = 0 }); addEventLi
   j.onpointerdown = e => { joy.id = e.pointerId; j.setPointerCapture(e.pointerId); mv(e) }; j.onpointermove = e => e.pointerId === joy.id && mv(e); j.onpointerup = j.onpointercancel = up;
   let d = null; const c = $('#cv'); c.onpointerdown = e => { d = [e.pointerId, e.clientX, e.clientY]; c.setPointerCapture(e.pointerId) }; c.onpointermove = e => { if (!d || d[0] !== e.pointerId || mode !== 'walk') return; yaw -= (e.clientX - d[1]) * .006; pitch = Math.max(-.2, Math.min(.75, pitch + (e.clientY - d[2]) * .004)); d[1] = e.clientX; d[2] = e.clientY }; c.onpointerup = c.onpointercancel = () => d = null }
 
-let clockT = 0, todT = 0, talkWith = null, last = 0, stepT = 0; const camP = new THREE.Vector3(0, 3, 8), camL = new THREE.Vector3(); let snap = true;
+let phut = ''; setInterval(() => { if (W && mode === 'walk' && phut !== gio().so) { phut = gio().so; hud() } }, 5000);
+let clockT = 0, talkWith = null, last = 0, stepT = 0; const camP = new THREE.Vector3(0, 3, 8), camL = new THREE.Vector3(); let snap = true;
 function frame(now) {
   requestAnimationFrame(frame); const dt = Math.min(.05, (now - last) / 1000 || .016); last = now; if (mode !== 'shop' && mode !== 'menu') update(dt);
 }
@@ -220,7 +240,7 @@ function update(dt) {
       const ox = p.x, oz = p.z; if (!hit(nx, p.z)) p.x = nx; if (!hit(p.x, nz)) p.z = nz;
       const want = Math.atan2(dx, dz); let df = want - me.g.rotation.y; df = Math.atan2(Math.sin(df), Math.cos(df)); me.g.rotation.y += df * Math.min(1, dt * 11); stepT += Math.hypot(p.x - ox, p.z - oz); if (stepT > 1.5) { if (riding) track('ride', Math.round(stepT)); else fx.step(); stepT = 0 }
     }
-    scan(); clockT += dt; if (clockT > 5) { clockT = 0; todT += 5; if (!room) sv.pos = [p.x, p.z]; if (todT > 170) { todT = 0; sv.tod = (sv.tod + 1) % 7; hud() } save() }
+    scan(); clockT += dt; if (clockT > 5) { clockT = 0; if (!room) sv.pos = [p.x, p.z]; save() }
   }
   if (mode === 'walk' || mode === 'menu') p.y += (W.ground(p.x, p.z) - p.y) * Math.min(1, dt * 14);
   me.tick(dt, sp); if (riding) { W.bike.position.copy(p); W.bike.rotation.y = me.g.rotation.y; W.wheels.forEach(w => w.rotation.x += sp * dt / .33) }
@@ -310,7 +330,7 @@ async function run(i, p) {
   try {
     for (let k = 0; k < q.steps.length; k++) { $('#bar i').style.width = k / q.steps.length * 100 + '%'; await doStep(JSON.parse(fill(JSON.stringify(q.steps[k]))), n, c) }
   } catch (e) { if (e.message !== 'quit') console.error(e); force = null; return end() }
-  force = null; const miss = c.miss, st = miss < 2 ? 3 : miss < 4 ? 2 : 1, first = i === sv.done; sv.stars[q.id] = Math.max(st, sv.stars[q.id] || 0); if (first) { sv.done++; sv.money += 50; if (q.final) { sv.tod = 6; todT = 0 } } track('story'); save(); end(); fx.win(); me.wave = p.wave = 2.5;
+  force = null; const miss = c.miss, st = miss < 2 ? 3 : miss < 4 ? 2 : 1, first = i === sv.done; sv.stars[q.id] = Math.max(st, sv.stars[q.id] || 0); if (first) { sv.done++; sv.money += 50; if (q.final) tiec = Date.now() } track('story'); save(); end(); fx.win(); me.wave = p.wave = 2.5;
   const star = f => `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3 6.6 7 .8-5.200 4.900 1.400 7.100L12 17.900 5.800 21.400l1.400-7.100L2 9.400l7-.8z" fill="${f ? '#f5a81c' : '#e8d8bd'}"/></svg>`;
   modal(`<h2>${q.final && first ? 'Bữa tiệc thành công!' : 'Xong: ' + q.title}</h2><div id="stars" role="img" aria-label="${st} trên 3 sao">${[1, 2, 3].map(k => star(k <= st)).join('')}</div><p style="margin:0">${first ? 'Thưởng 50 元 vốn. ' : ''}${miss ? 'Bạn sai hoặc dùng gợi ý ' + miss + ' lần.' : 'Không sai câu nào.'} ${q.final && first ? 'Bạn đã nói tiếng Trung suốt cả ngày. Xem pháo hoa nhé!' : ''} Bấm vào từ để nghe lại.</p>${words(q.words)}<div class="act"><button class="go" data-x>${first && !fin() ? 'Đi tiếp' : 'Đóng'}</button><button class="sm" data-a="re">Luyện lại</button></div>`, a => a === 're' && run(i, p), () => { if (q.travel && first) travel('home'); if (q.final) { me.g.position.set(139, 0, 1.5); me.g.rotation.y = Math.PI; yaw = 0; pitch = -.18; snap = true } });
 }
@@ -319,7 +339,7 @@ function modal(h, act, close, inner) {
   mode = 'modal'; $('#modal').hidden = false; $('#act').hidden = true; const c = $('#card'); c.innerHTML = h; $('#modal').scrollTop = 0; for (const k in K) K[k] = 0;
   c.onclick = e => { const b = e.target.closest('button'); if (!b) return; if (b.dataset.say) return speak(b.dataset.say, hero().g); if (b.dataset.k) return inner(b.dataset.k, b); if (b.dataset.x == null && !b.dataset.a) return; $('#modal').hidden = true; mode = 'walk'; near = null; if (b.dataset.a) act(b.dataset.a); else close && close() }; c.querySelector('.go,[data-x]')?.focus({ preventScroll: true });
 }
-async function fadeTo(text, f) { mode = 'ride'; ride(false); showPlay(false); const e = $('#fade'); e.textContent = text; e.style.opacity = 1; await wait(520); f(); snap = true; near = null; hud(); W.phase(room ? 7 : sv.tod, 1); await wait(260); e.style.opacity = 0; mode = 'walk'; showPlay(true) }
+async function fadeTo(text, f) { mode = 'ride'; ride(false); showPlay(false); const e = $('#fade'); e.textContent = text; e.style.opacity = 1; await wait(520); f(); snap = true; near = null; hud(); W.phase(room ? 7 : troi(), 1); await wait(260); e.style.opacity = 0; mode = 'walk'; showPlay(true) }
 const put = (x, z, r) => { me.g.position.set(x, .12, z); me.g.rotation.y = r; yaw = r + Math.PI; pitch = .3 };
 const enter = id => fadeTo(SH[id].zh, () => { room = id; if (wp === id) wp = null; const [x, z] = inPos(id); put(x, z, Math.PI); if (W.goods[id]) W.goods[id](sv.own[id] ? shop(id).stock : SH[id].items.map(() => 99)); note(1320, 0, .2, .07); note(1050, .13, .3, .07); sv.daily.vis = sv.daily.vis || []; if (!sv.daily.vis.includes(id)) { sv.daily.vis.push(id); track('visit') } }).then(() => { if (sv.own[id] && room === id) boss(id) });
 const outside = id => { room = null; const d = W.doors[id]; put(d.x, d.z - d.side * 1.4, d.side < 0 ? 0 : Math.PI) };
@@ -345,7 +365,7 @@ function mapUI(sel = wp) {
 $('#bmap').onclick = () => mapUI(); $('#bbike').onclick = () => { ride(!riding); $('#bbike').blur() };
 
 /* ---- kinh doanh: màn hình ông chủ nằm ở tiem.js ---- */
-const tiem = makeTiem({ sv, SH, BIZ, P, shop, save, speak, note, fx, track, mix, txt, hero, voice: () => vs.length > 0, need: k => !!(sv.daily && sv.daily.q.some(q => q.k === k && q.got < q.need)), story: id => { const i = S.findIndex(q => q.id === id); return i >= 0 && i <= sv.done ? S[i].title : '' }, look: () => setHero(), room: () => room, luu: () => luu, daily: () => { dailyNow(); return { q: sv.daily.q, streak: sv.streak } }, bought: id => W.goods[id](shop(id).stock), now: id => sv.done < S.length && S[sv.done].id === id, nextDay() { sv.tod = (sv.tod + 1) % 7; todT = 0 },
+const tiem = makeTiem({ LVS, setLv, sv, SH, BIZ, P, shop, save, speak, note, fx, track, mix, txt, hero, voice: () => vs.length > 0, need: k => !!(sv.daily && sv.daily.q.some(q => q.k === k && q.got < q.need)), story: id => { const i = S.findIndex(q => q.id === id); return i >= 0 && i <= sv.done ? S[i].title : '' }, look: () => setHero(), room: () => room, luu: () => luu, daily: () => { dailyNow(); return { q: sv.daily.q, streak: sv.streak } }, bought: id => W.goods[id](shop(id).stock), now: id => sv.done < S.length && S[sv.done].id === id, nextDay() { sv.tod = (sv.tod + 1) % 7; todT = 0 },
   done(id, story) { if (synth) synth.cancel(); W.goods[id](shop(id).stock); if (!story) { outside(id); fadeTo('', () => {}); return } mode = 'walk'; showPlay(true); hud(); run(S.findIndex(q => q.id === id), W.npc[SH[id].npc]) } });
 const boss = id => { mode = 'shop'; showPlay(false); $('#modal').hidden = true; tiem.open(id) };
 function showFind(f) { const nw = !sv.finds.includes(f[0]); if (nw) { sv.finds.push(f[0]); save(); fx.ok() } speak(f[1], hero().g); modal(`<h2>${nw ? 'Từ mới trên phố' : 'Bạn đã tìm thấy từ này'}</h2>${words([[f[1], f[2], f[3]]])}<div class="py">${txt(f[5])}</div><div class="zh" style="font-size:23px">${txt(f[4])}</div><div class="vi">${txt(f[6])}</div><p>Đã tìm ${sv.finds.length}/${FINDS.length} đồ vật.</p><div class="act"><button class="go" data-x>Đóng</button><button class="sm" data-say="${txt(f[4])}">Nghe câu</button></div>`) }
@@ -355,7 +375,37 @@ $('#bpy').onclick = () => { sv.py = !sv.py; save(); hud() }; $('#bvi').onclick =
 
 /* ---- bắt đầu ---- */
 new ResizeObserver(() => $('#start').style.setProperty('--th', $('.ten').offsetHeight + 'px')).observe($('.ten')); $('#nen').innerHTML = veXa(); $('#nha').innerHTML = veTiem({ zh: '水果店', name: 'Tiệm hoa quả', wall: '#fbe3b8', roof: '#e2604a', goods: ['苹果', '香蕉', '西瓜', '葡萄', '橙子', '梨', '草莓', '果汁'] }); $('#cho').innerHTML = veCun();
-function menu() { mode = 'menu'; showPlay(false); $('#start').hidden = false; const d = () => { $('#pick').innerHTML = ['f', 'm'].map(k => `<button data-h="${k}" aria-pressed="${sv.hero === k}">${veNguoi({ ...(k === 'f' ? { hs: 'long', top: '#f0a92e', skirt: '#c8384a' } : { hs: 'short', top: '#3f8fe0' }), ...(sv.hero === k ? sv.me : null) }, sv.hero === k ? 'happy' : 'ok')}<span class="tn0"><span class="zh">${H[k].zh}</span><small>${H[k].vi}</small></span></button>`).join(''); $('#pick').querySelectorAll('button').forEach(b => b.onclick = () => { sv.hero = b.dataset.h; save(); setHero(); fx.tap(); d(); $(`[data-h=${sv.hero}]`).focus() }) }; d(); $('#play').textContent = sv.done || sv.days ? 'Chơi tiếp' : 'Bắt đầu'; $('#fresh').hidden = !sv.done && !sv.days }
+function menu() {
+  mode = 'menu'; showPlay(false); $('#start').hidden = false;
+  $('#pick').innerHTML = `<button aria-pressed="true" aria-label="${sv.ten ? 'Sửa nhân vật' : 'Tạo nhân vật'}">${veNguoi(tiem.ME(), sv.ten ? 'happy' : 'ok')}<span class="tn0">${sv.ten ? `<span class="zh">${txt(sv.tzh)}</span><small>${txt(sv.ten)}</small>` : '<small>Tên bạn?</small>'}</span></button>`; $('#pick button').onclick = () => tao(menu);
+  $('#play').textContent = !sv.ten ? 'Tạo nhân vật' : sv.done || sv.days ? 'Chơi tiếp' : 'Bắt đầu'; $('#edit').hidden = !sv.ten; $('#blv').hidden = sv.lv == null; if (sv.lv != null) $('#blv').textContent = 'Trình độ: ' + LVS[sv.lv][0]; $('#fresh').hidden = !sv.done && !sv.days;
+}
+/* ---- trình độ ---- */
+const vao = () => !sv.ten ? tao(vao) : sv.lv == null ? trinhDo(vao) : (go(), boss(sv.cur || 'fruit'));
+function trinhDo(xong) {
+  const cu = mode, co = sv.lv != null; modal(`<h2>Bạn biết tiếng Trung tới đâu?</h2><p>Khách sẽ nói theo trình độ của bạn. Đổi lại lúc nào cũng được.</p><div class="td">${LVS.map((q, i) => `<button class="tdb" data-k="${i}" aria-pressed="${sv.lv === i}"><b>${q[0]}</b><span>${q[2]}</span><span class="zh">${q[3]}</span><small>${q[1]}</small></button>`).join('')}</div>${co ? '<div class="act"><button class="sm" data-x>Đóng</button></div>' : ''}`, null, () => { mode = cu; if (cu === 'menu') menu() }, k => { setLv(+k); fx.ok(); $('#modal').hidden = true; mode = cu; speak(LVS[k][3], hero().g, [.68, .85, 1][k]); xong && xong() });
+}
+/* ---- tạo nhân vật: tên, tên tiếng Trung, giọng, dáng vẻ ---- */
+function tao(xong) {
+  let n = { hero: sv.hero, me: { ...tiem.ME() }, ten: sv.ten || (luu && luu.user && luu.user.displayName || '').slice(0, 24), ch: (sv.tch || []).slice() }, am = [], g; delete n.me.apron;
+  const doiTen = () => { am = tenTrung(n.ten); g = ghepTen(am, n.ch) }, chip = () => { doiTen(); $('#tzh').innerHTML = am.length ? am.map((x, i) => x.a.length ? `<button class="am" data-k="c${i}" ${x.a.length > 1 ? '' : 'disabled'} aria-label="${txt(x.v)}: ${x.a[(n.ch[i] || 0) % x.a.length][0]}${x.a.length > 1 ? ', chạm để đổi chữ' : ''}"><span class="zh">${x.a[(n.ch[i] || 0) % x.a.length][0]}</span><span class="py">${x.a[(n.ch[i] || 0) % x.a.length][1]}</span>${x.a.length > 1 ? '<i>⇄</i>' : ''}</button>` : `<span class="am"><b>${txt(x.v)}</b></span>`).join('') + '<button class="sm" data-k="nghe">Nghe</button>' : '<span class="vi">Gõ tên, game sẽ tự đổi sang tiếng Trung.</span>'; $('#tch').textContent = am.some(x => x.a.length > 1) ? 'Chữ có dấu ⇄ thì chạm để đổi sang chữ khác.' : ''; $('#tsay').innerHTML = am.length ? `<span class="zh">你好！我叫${txt(g.zh)}。</span><span class="py">Nǐ hǎo! Wǒ jiào ${txt(g.py)}.</span>` : '<span class="zh">你好！</span><span class="py">Nǐ hǎo!</span>' };
+  const dang = () => { $('#thinh').innerHTML = veNguoi(n.me, 'happy'); $('#tdang').innerHTML = `<div class="or"><b>Giọng nói</b><div>${[['f', 'Nữ'], ['m', 'Nam']].map(([k, t]) => `<button class="sm" data-k="g${k}" aria-pressed="${n.hero === k}">${t}</button>`).join('')}</div></div>` + tiem.OUT.map(([key, l, a], r) => `<div class="or"><b>${l}</b><div>${a.map((o, i) => { const val = Array.isArray(o) ? o[0] : o, on = tiem.oOn(n.me, key, val); return Array.isArray(o) ? `<button class="sm" data-k="o${r}_${i}" aria-pressed="${on}">${o[1]}</button>` : `<button class="sw" data-k="o${r}_${i}" aria-pressed="${on}" aria-label="${l} ${i + 1}" style="background:${o || '#fff'}">${o ? '' : '×'}</button>` }).join('')}</div></div>`).join('') };
+  const cu = mode;
+  modal(`<h2>${sv.ten ? 'Sửa nhân vật' : 'Tạo nhân vật của bạn'}</h2><div class="tao"><div class="tp"><div id="thinh"></div><div id="tsay"></div></div><div class="tf"><label for="ten"><b>Tên bạn</b></label><input id="ten" maxlength="24" autocomplete="off" autocapitalize="words" spellcheck="false" placeholder="Ví dụ: Nguyễn An"><p id="tloi" class="hn" role="alert"></p><b>Tên tiếng Trung</b><div id="tzh"></div><small id="tch" class="vi"></small><div id="tdang"></div></div></div><div class="act tc0"><button class="go" data-k="ok">${sv.ten ? 'Lưu' : sv.lv == null ? 'Tiếp tục' : 'Xong, vào chơi'}</button><button class="sm" data-k="rd">Ngẫu nhiên</button><button class="sm" data-x>${sv.ten ? 'Huỷ' : 'Để sau'}</button></div>`, null, () => { mode = cu; if (cu === 'menu') menu() }, k => {
+    let m; fx.tap();
+    if (k === 'nghe') return speak(`你好！我叫${g.zh}。`, n.hero, .85);
+    if (k === 'rd') { tiem.OUT.forEach(([key, , a]) => { const o = a[Math.floor(Math.random() * a.length)]; n.me[key] = Array.isArray(o) ? o[0] : o }); return dang() }
+    if (k[0] === 'g') { n.hero = k[1]; dang(); return speak('你好！', n.hero) }
+    if (m = /^c(\d+)$/.exec(k)) { for (let i = 0; i < am.length; i++) n.ch[i] = n.ch[i] || 0; n.ch[m[1]] = (n.ch[m[1]] + 1) % am[m[1]].a.length; chip(); return speak(g.zh, n.hero, .8) }
+    if (m = /^o(\d+)_(\d+)$/.exec(k)) { const [key, , a] = tiem.OUT[m[1]], o = a[m[2]]; n.me[key] = Array.isArray(o) ? o[0] : o; return dang() }
+    if (k === 'ok') {
+      if (!am.length) { $('#tloi').textContent = 'Bạn chưa nhập tên.'; $('#ten').focus(); return }
+      const nm0 = ['Tiệm của A Lan', 'Tiệm của A Nam', 'Tiệm của ' + (sv.ten || '')], t = am.map(x => x.v).join(' '); if (!sv.nm || nm0.includes(sv.nm)) sv.nm = 'Tiệm của ' + t;
+      Object.assign(sv, { hero: n.hero, me: n.me, ten: t, tzh: g.zh, tpy: g.py, tch: am.map((_, i) => n.ch[i] || 0) }); save(); setHero(); fx.win(); $('#modal').hidden = true; mode = cu; speak(`你好！我叫${g.zh}。`, n.hero, .85); xong && xong();
+    }
+  });
+  const e = $('#ten'); e.value = n.ten; e.oninput = () => { n.ten = e.value; n.ch = []; $('#tloi').textContent = ''; chip() }; e.onkeydown = v => { v.stopPropagation(); if (v.key === 'Enter') e.blur() }; chip(); dang();
+}
 const go = () => { $('#start').hidden = true; mode = 'walk'; yaw = me.g.rotation.y + Math.PI; showPlay(true); hud(); fx.ok() };
 const inTiem = () => !tiem.root.hidden;
 luu = makeLuu({ key: KEY, sv, blank, free: () => inTiem() ? tiem.free() : (mode === 'menu' || mode === 'walk') && $('#modal').hidden && $('#load') === null,
@@ -364,12 +414,12 @@ luu = makeLuu({ key: KEY, sv, blank, free: () => inTiem() ? tiem.free() : (mode 
     if (inTiem()) return tiem.dlg(zh, vi, h + `<div class="ac">${bs.map(([k, t, g]) => `<button class="btn${g ? ' g' : ''}" data-b="${k}"><span>${t}</span></button>`).join('')}</div>`, Object.fromEntries(bs.map(([k]) => [k, () => { tiem.undlg(); cb(k) }])));
     const m = mode === 'menu'; modal(`<h2>${vi}</h2>${h}<div class="act">${bs.map(([k, t, g]) => `<button class="${g ? 'go' : 'sm'}" data-a="${k}">${t}</button>`).join('')}</div>`, k => { if (m) mode = 'menu'; cb(k) });
   } });
-$('#acc').onclick = () => luu.open();
-$('#play').onclick = async () => { const b = $('#play'); if (b.disabled) return; if (luu.linked) { const t = b.textContent; b.disabled = true; b.textContent = 'Đang tải tiến trình…'; await luu.ready(5000); b.disabled = false; b.textContent = t; luu.idle(); if (luu.frozen || !$('#modal').hidden) return } go(); boss(sv.cur || 'fruit') }; $('#fresh').onclick = () => modal('<h2>Chơi lại từ đầu?</h2><p>Vốn, cửa hàng, sao và sổ từ sẽ bị xoá' + (luu.user ? ', cả trên tài khoản' : '') + '.</p><div class="act"><button class="go" data-a="y">Xoá và chơi lại</button><button class="sm" data-x>Giữ lại</button></div>', () => { const h = sv.hero; try { localStorage.removeItem(KEY) } catch (e) {} Object.assign(sv, { hero: h, done: 0, stars: {}, finds: [], money: 500, own: { fruit: 1 }, sh: {}, rep: 20, days: 0, tod: 0, daily: null, streak: 0, lastDay: '', words: {}, me: null, tut: {}, deco: {}, staff: {}, petD: 0, pos: null, xp: null, star: 3, nm: '', cur: '', reg: {}, guard: 0 }); room = wp = null; save(); put(START[0], START[1], 1.9); snap = true; hud(); W.phase(0, 1); go(); boss('fruit') }, () => mode = 'menu');
+$('#acc').onclick = () => luu.open(); $('#edit').onclick = () => tao(menu); $('#blv').onclick = () => trinhDo(menu);
+$('#play').onclick = async () => { const b = $('#play'); if (b.disabled) return; if (luu.linked) { const t = b.textContent; b.disabled = true; b.textContent = 'Đang tải tiến trình…'; await luu.ready(5000); b.disabled = false; b.textContent = t; luu.idle(); if (luu.frozen || !$('#modal').hidden) return } vao() }; $('#fresh').onclick = () => modal('<h2>Chơi lại từ đầu?</h2><p>Vốn, cửa hàng, sao và sổ từ sẽ bị xoá' + (luu.user ? ', cả trên tài khoản' : '') + '.</p><div class="act"><button class="go" data-a="y">Xoá và chơi lại</button><button class="sm" data-x>Giữ lại</button></div>', () => { const h = sv.hero; try { localStorage.removeItem(KEY) } catch (e) {} Object.assign(sv, { hero: h, done: 0, stars: {}, finds: [], money: 500, own: { fruit: 1 }, sh: {}, rep: 20, days: 0, tod: 0, daily: null, streak: 0, lastDay: '', words: {}, lv: null, nm: 'Tiệm của ' + (sv.ten || 'bạn'), tut: {}, deco: {}, petD: 0, pos: null, xp: null, star: 3, cur: '', reg: {}, guard: 0 }); room = wp = null; save(); put(START[0], START[1], 1.9); snap = true; hud(); W.phase(0, 1); go(); boss('fruit') }, () => mode = 'menu');
 (async () => {
   try {
     if (!window.THREE) throw new Error('three'); try { await Promise.race([Promise.all([document.fonts.load('700 40px "Noto Serif SC"', '学校水果店饭馆商医院书咖啡超市小雪家车站出租花蛋糕口药你好中文，！'), document.fonts.load('600 20px "Be Vietnam Pro"', 'ườ')]), wait(3500)]) } catch (e) {}
-    await wait(30); W = makeWorld($('#cv')); setHero(); me.g.rotation.y = 1.9; W.phase(sv.tod, 1); hud(); menu(); requestAnimationFrame(frame); $('#load').remove();
+    await wait(30); W = makeWorld($('#cv')); setHero(); me.g.rotation.y = 1.9; W.phase(troi(), 1); hud(); menu(); requestAnimationFrame(frame); $('#load').remove();
     if ('serviceWorker' in navigator && location.protocol === 'https:' && !/claude/.test(location.hostname)) navigator.serviceWorker.register('sw.js').catch(() => {});
     window.GAME = { sv, W, luu, update, enter, leave, tiem, ride, travel, track, get room() { return room }, get me() { return me }, get mode() { return mode }, run: i => { const id = S[i].id; if (SH[id]) { room = id; put(...inPos(id), Math.PI) } return run(i, W.npc[S[i].npc]) } };
   } catch (e) { console.error(e); $('#loadt').textContent = 'Không mở được cảnh 3D. Hãy kiểm tra mạng, bật tăng tốc phần cứng (WebGL) trong trình duyệt rồi tải lại trang.' }

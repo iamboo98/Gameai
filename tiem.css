@@ -153,10 +153,10 @@
 #tiem .ri,#tiem .wc{border-width:2px;border-color:#f2e0c6;border-radius:15px;box-shadow:0 2px 7px #4a173310}
 #tiem .pm{border:0;background:linear-gradient(#ffdc6e,#ffb931);box-shadow:inset 0 2px 0 #fff3c0,inset 0 -3px 0 #d98a13}
 /* phố */
-#tiem .sky{background:linear-gradient(#5fbde6,#a8e0ec 42%,#ffe9c9 78%)}#tiem .sky.chieu{background:linear-gradient(#7a68b8,#ee8f93 40%,#ffc98a 72%,#ffe3ae)}
+#tiem .sky{background:var(--troi)}
 #tiem .sun{width:74px;height:74px;top:14%;background:radial-gradient(circle,#fffbe6 30%,#ffe07a);box-shadow:0 0 46px 22px #ffe9a077}#tiem .chieu .sun{top:36%;background:radial-gradient(circle,#fff6cf,#ffb65c);box-shadow:0 0 70px 34px #ffcf7a88}
 #tiem .xa{position:absolute;left:0;width:100%;bottom:calc(var(--gd,64px) - 4px);height:210px}
-#tiem .cl{background:linear-gradient(#fff,#ffffffb0);opacity:.9}#tiem .chieu .cl{opacity:.6}
+#tiem .cl{background:linear-gradient(#fff,#ffffffb0);opacity:.9}
 #tiem .hill{height:70px;background:radial-gradient(ellipse 100px 58px at 50% 100%,#6fae6b 98%,#0000) 0 100%/170px 70px repeat-x,radial-gradient(ellipse 120px 66px at 50% 100%,#8cc27a 98%,#0000) 85px 100%/230px 70px repeat-x}
 #tiem .walk0{border:0;background:linear-gradient(#0000 0 26px,#4a17331a 26px 28px,#0000 28px),repeating-linear-gradient(100deg,#0000 0 74px,#4a17331a 74px 76px),linear-gradient(#f7dfc4,#e2bb9d);box-shadow:inset 0 3px 0 #fff3df}
 #tiem .road{border:0;background:repeating-linear-gradient(90deg,#ffe9b8 0 44px,#0000 44px 92px) 0 62%/92px 4px repeat-x,linear-gradient(#c79a86 0 6px,#6f5468 6px,#54394f)}
@@ -195,11 +195,13 @@
 #tiem .cao .sf>div{grid-template-columns:repeat(2,minmax(0,1fr));min-height:400px;gap:8px}#tiem .cao .sf .g{height:128px}#tiem .cao .tw{transform:translateX(-50%) scale(1.55);transform-origin:50% 0;top:10px}#tiem .cao .sf .g .lb{font-size:20px;line-height:27px}#tiem .cao .shs{left:16px;right:16px}
 #tiem .cao .wl:after{content:"欢迎光临";position:absolute;left:50%;top:118px;transform:translateX(-50%);font:700 46px/1.5 var(--zh);letter-spacing:12px;padding:2px 24px 2px 36px;color:#ffe19a;background:#a5202b;border-radius:12px;box-shadow:0 0 0 7px #e8b04a,0 10px 22px #4a173350}
 #tiem .cao .ban .ch{height:200px;bottom:172px}#tiem .cao .ban .me.bh{bottom:46px;height:170px}
-/* nhân viên */
-#tiem .op.c3{grid-template-columns:repeat(3,minmax(0,1fr))}
-#tiem .nvs{display:grid;grid-template-columns:210px minmax(0,1fr);gap:16px;align-items:center}#tiem .nvt{display:grid;justify-items:center;gap:6px;padding:8px 6px;border-radius:18px;background:radial-gradient(circle at 50% 38%,#fff,#ffe6b4)}#tiem .nvh{height:150px;padding:0}#tiem .nvh svg{height:100%;display:block;overflow:visible}#tiem .nvt .say{width:100%;text-align:center;padding:5px 8px}#tiem .nvt .say .zh{font-size:17px}#tiem .nvt .say .py,#tiem .nvt .say .vi{font-size:13px}
-#tiem .nvc{flex-direction:row;justify-content:flex-start;gap:7px;position:relative;min-height:66px;padding:4px 7px;text-align:left}#tiem .nvc .zh{display:block;font-size:19px}#tiem .nvc small{display:block;line-height:1.2}#tiem .nvf{width:50px;height:56px;flex:none;overflow:hidden;border-radius:12px;background:#ffe9c4}#tiem .nvf svg{width:74px;margin:0 0 0 -12px;display:block}#tiem .nvc em{position:absolute;right:5px;top:-8px;font-style:normal;font-size:12px;font-weight:700;color:#fff;background:var(--gn);border-radius:8px;padding:0 7px}
-#tiem .nvd{margin:10px 0 0!important;line-height:1.4;min-height:42px}
-#tiem .nvd0{position:absolute;right:16%;bottom:1%;height:39%;pointer-events:none}#tiem .nvd0 svg{height:100%;display:block}
-#tiem .ban .nv{bottom:56px;height:138px;z-index:2}#tiem .cao .ban .nv{bottom:62px;height:158px}
-#tiem .sf .g.goi{outline:4px solid #22b583;outline-offset:1px;background:#e5f8ef;animation:goi .5s infinite alternate;z-index:3}@keyframes goi{to{transform:scale(1.07)}}
+/* giờ thật: mặt trời, trăng, sao, bóng tối và đèn */
+#tiem .sky .sun{right:auto;left:var(--sx);top:var(--sy);transition:left 2s,top 2s}[data-gio=hoang] #tiem .sun,[data-gio=rang] #tiem .sun{background:#ff9a5a;box-shadow:0 0 50px 22px #ff9a5a77}
+.dem #tiem .sun{width:44px;height:44px;background:radial-gradient(circle at 66% 38%,#fffbe6 0 40%,#efe3b8);box-shadow:0 0 34px 12px #fff3c455}
+.dem #tiem .sky:before{content:"";position:absolute;inset:0 0 40%;background:radial-gradient(circle,#fff 0 1px,#0000 1.8px) 0 0/97px 71px,radial-gradient(circle,#ffeebb 0 1px,#0000 1.6px) 40px 28px/143px 89px,radial-gradient(circle,#fff9 0 .8px,#0000 1.5px) 15px 50px/61px 53px;animation:sao 5s infinite alternate}@keyframes sao{to{opacity:.55}}
+.dem #tiem .cl{opacity:.16}.dem #tiem .xa{filter:brightness(.4) saturate(.8)}[data-gio=hoang] #tiem .cl{opacity:.6}
+#tiem .nh{position:absolute;inset:0;pointer-events:none;background:linear-gradient(#0000,var(--nh) 38%)}
+#tiem .gl{display:none}.dem #tiem .gl,[data-gio=hoang] #tiem .gl{display:block;position:absolute;bottom:var(--gd);aspect-ratio:400/340;transform:translateX(-50%);pointer-events:none;z-index:1;background:radial-gradient(circle at 20% 43%,#ffc86099,#ffb04000 13%),radial-gradient(circle at 80% 43%,#ffc86099,#ffb04000 13%),radial-gradient(ellipse 15% 17% at 26.700% 67%,#ffdc8a8c 40%,#ffb04000),radial-gradient(ellipse 15% 17% at 73.300% 67%,#ffdc8a8c 40%,#ffb04000),radial-gradient(ellipse 42% 9% at 50% 97%,#ffc0606b,#ffb04000)}
+.dem #tiem .pt{width:6px;height:6px;border-radius:50%;background:#ffef9a;box-shadow:0 0 9px 3px #ffe66a99}
+#tiem .ban .cam:after{content:"";position:absolute;inset:0;pointer-events:none;background:var(--nh);opacity:.42}.dem #tiem .mkf{filter:brightness(.62)}
+#tiem .gi{font-style:normal}

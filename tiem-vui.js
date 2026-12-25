@@ -25,5 +25,8 @@ window.makeVui = (root, sv, pt) => {
   V.play = () => { if (sv.mus === false || timer) return; try { if (!ax) { ax = new (window.AudioContext || webkitAudioContext)(); out = ax.createGain(); out.gain.value = .07; out.connect(ax.destination) } if (ax.state === 'suspended') ax.resume(); at = 0; vol(.07); timer = setInterval(beat, 180); beat() } catch (e) {} };
   V.stop = () => { clearInterval(timer); timer = 0; if (ax) vol(0, .05) };
   let dk; V.duck = ms => { if (!ax || !timer) return; vol(.018, .05); clearTimeout(dk); dk = setTimeout(() => timer && vol(.07, .3), ms) };
+  /* tiếng nền theo giờ thật: ban ngày chim hót, ban đêm dế kêu */
+  const keu = (f0, f1, t, d, g) => { const o = ax.createOscillator(), a = ax.createGain(); o.frequency.setValueAtTime(f0, t); o.frequency.exponentialRampToValueAtTime(f1, t + d); a.gain.setValueAtTime(0, t); a.gain.linearRampToValueAtTime(g, t + d * .2); a.gain.exponentialRampToValueAtTime(.0001, t + d); o.connect(a).connect(out); o.start(t); o.stop(t + d + .02) };
+  setInterval(() => { if (!timer || !ax || document.hidden || Math.random() < .35) return; const t = ax.currentTime + .05; if (gio().dem) for (let i = 0; i < 9; i++) keu(4300, 4250, t + i * .055 + Math.floor(i / 3) * .16, .04, .16); else { const f = 2300 + rnd(900); for (let i = 0; i < 2 + rnd(3); i++) keu(f, f * (i % 2 ? .8 : 1.3), t + i * .16, .11, .2) } }, 3500);
   V.calm = calm; return V;
 };
