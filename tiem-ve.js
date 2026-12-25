@@ -1,6 +1,6 @@
 // Hình vẽ 2D của màn hình cửa hàng: món hàng và nhân vật, tự vẽ bằng SVG.
 {
-const K = '#2d2233', st = `stroke="${K}" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"`;
+const K = '#2d2233', st = `stroke="${K}" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"`;
 const p = (d, f = 'none', x = '') => `<path d="${d}" fill="${f}" ${st} ${x}/>`, c = (x, y, r, f, s = 1) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${f}" ${s ? st : ''}/>`;
 const e = (x, y, a, b, f, s = 1) => `<ellipse cx="${x}" cy="${y}" rx="${a}" ry="${b}" fill="${f}" ${s ? st : ''}/>`, r = (x, y, w, h, q, f, s = 1) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${q}" fill="${f}" ${s ? st : ''}/>`;
 const shine = d => `<path d="${d}" fill="none" stroke="#fff" stroke-opacity=".75" stroke-width="3" stroke-linecap="round"/>`;
@@ -33,6 +33,27 @@ const ICON = {
   椅子: p('M16 6h30v26H16z', '#c98a52') + p('M24 6v26M38 6v26') + p('M12 32h40v8H12z', '#a86a38') + p('M16 40v18M48 40v18'),
   衣服: p('M22 9q10 8 20 0l16 10-7 13-7-4v29H20V28l-7 4-7-13z', '#d8342f') + p('M22 9q10 12 20 0', '#fff'),
   裤子: p('M16 8h32l5 49H38l-6-30-6 30H11z', '#3f5f94') + p('M16 16h32M32 16v11'),
+  橙子: c(32, 36, 21, '#f39a2b') + p('M32 16q0-5 3-9') + p('M35 13q8-7 14-2-5 8-14 2', '#5fa052') + shine('M18 33q1-8 8-11') + [[36, 44], [42, 36], [30, 48]].map(a => c(a[0], a[1], 1.2, '#a85c10', 0)).join(''),
+  梨: p('M32 14c7 0 8 7 9 14 2 6 9 9 9 18 0 9-8 13-18 13s-18-4-18-13c0-9 7-12 9-18 1-7 2-14 9-14z', '#cfd84a') + p('M32 14q0-5 4-9') + p('M35 10q8-6 13-1-6 7-13 1', '#5fa052') + shine('M21 44q0-6 5-9'),
+  草莓: p('M32 58C18 50 10 36 13 25c3-8 13-8 19-5 6-3 16-3 19 5 3 11-5 25-19 33z', '#e0403f') + p('M32 22q-10 4-15-4 8-6 15-2 7-4 15 2-5 8-15 4z', '#5fa052') + p('M32 16V8') + [[23, 32], [33, 31], [42, 33], [28, 41], [38, 42], [33, 50]].map(a => e(a[0], a[1], 1.4, 2.2, '#ffe08a', 0)).join(''),
+  果汁: p('M36 14l4-10h8', 'none') + p('M16 16h32v38q0 4-4 4H20q-4 0-4-4z', '#f7b23b') + r(16, 14, 32, 9, 2, '#5fa052') + c(32, 40, 10, '#f39a2b') + p('M32 30v20M22 40h20', 'none', 'stroke-opacity=".4"'),
+  巧克力: `<g transform="rotate(-8 32 32)">${r(12, 8, 40, 48, 4, '#6b3f26')}${p('M12 32h40v24H12z', '#c8383a')}${p('M25 8v24M39 8v24M12 20h40', 'none', 'stroke-opacity=".5"')}${r(20, 39, 24, 9, 3, '#ffe3a3')}</g>`,
+  饼干: c(32, 32, 24, '#dca35c') + [[22, 24], [38, 20], [44, 34], [30, 35], [22, 42], [38, 46]].map(a => c(a[0], a[1], 3.2, '#5b3521', 0)).join('') + shine('M13 28q3-9 10-13'),
+  冰淇淋: p('M19 32l13 28 13-28z', '#dfa45a') + p('M24 42l14 0M22 36l14 12M42 36L28 48', 'none', 'stroke-opacity=".45"') + p('M14 32q-3-10 6-12 1-12 12-12t12 12q9 2 6 12-4 5-9 1-4 5-9 1-5 4-9-1-5 3-9-1z', '#f8b9c9') + c(32, 8, 4, '#d8342f'),
+  糖: p('M20 32L6 20q-4 12 0 24zM44 32l14-12q4 12 0 24z', '#f7d047') + c(32, 32, 14, '#ef7a9a') + p('M24 24q8 8 0 16M34 20q8 12 0 24', 'none', 'style="stroke:#fff"'),
+  花瓶: [[32, 12, '#ef5a55'], [18, 19, '#f7d047'], [46, 19, '#f4a3b5']].map(a => p(`M32 38L${a[0]} ${a[1]}`) + c(a[0], a[1], 7, a[2]) + c(a[0], a[1], 2.4, '#fff', 0)).join('') + p('M25 34h14l-2 6q9 5 7 13-1 7-8 7h-8q-7 0-8-7-2-8 7-13z', '#4d8fcf') + p('M21 50q11 5 22 0'),
+  雨伞: p('M32 8v42q0 8 7 8t7-7', 'none') + p('M4 34Q8 10 32 9q24 1 28 25-5-5-9 0-5-6-10 0-4-6-9 0-5-6-9 0-5-6-10 0-4-5-9 0z', '#7a4aa0') + p('M23 34q0-16 9-25 9 9 9 25', 'none', 'stroke-opacity=".5"'),
+  帽子: p('M12 40q0-26 20-26t20 26z', '#3f8f4a') + p('M12 40q20-8 40 0 10 2 9 8-28-6-58 0 0-6 9-8z', '#2f6f3a') + c(32, 13, 3.5, '#f7d047'),
+  绿茶: p('M26 6h12v8q8 5 8 14v25q0 5-5 5H23q-5 0-5-5V28q0-9 8-14z', '#bcd96a') + r(18, 32, 28, 15, 0, '#3f8f4a') + r(25, 4, 14, 7, 2, '#fff') + `<text x="32" y="44" font-size="11" font-weight="700" fill="#fff" text-anchor="middle">茶</text>`,
+  铅笔: `<g transform="rotate(42 32 32)">${r(25, 10, 14, 34, 0, '#f7c531')}${p('M25 44h14l-7 15z', '#f6d9a5')}${p('M30 54h4l-2 5z', K)}${r(25, 3, 14, 8, 3, '#ef7a9a')}${p('M30 11v33M34 11v33', 'none', 'stroke-opacity=".35"')}</g>`,
+  地图: p('M6 14l17-6 18 6 17-6v42l-17 6-18-6-17 6z', '#fff3d6') + p('M23 8v42M41 14v42') + p('M10 40q8-12 18-6t20-14', 'none', 'style="stroke:#d8342f;stroke-dasharray:4 5"') + c(48, 20, 4, '#d8342f'),
+  报纸: r(8, 10, 42, 46, 3, '#f7f3ea') + p('M50 20h6v32q0 4-4 4h-6', '#e4ddcd') + r(14, 16, 30, 8, 1, '#5a5f6b') + p('M14 31h12M14 38h12M14 45h12M32 31h12M32 38h12M32 45h12'),
+  面条: p('M40 22L58 4M46 24L62 10') + p('M14 30q4-9 9-1 5-9 9 0 5-9 9 0 5-9 9 1z', '#f6d98a') + p('M6 30h52q0 24-18 27H24Q6 54 6 30z', '#d8342f') + p('M14 40q18 8 36 0', 'none', 'style="stroke:#ffe3a3"'),
+  米饭: p('M12 32q2-20 20-20t20 20z', '#fff') + [[24, 24], [33, 19], [40, 26], [31, 28]].map(a => p(`M${a[0]} ${a[1]}l3 1`, 'none', 'stroke-opacity=".4"')).join('') + p('M6 32h52q0 22-18 25H24Q6 54 6 32z', '#4d8fcf'),
+  米: p('M16 16q16 5 32 0 8 20 4 36-20 8-40 0-4-16 4-36z', '#f4ead2') + p('M18 16q-2-8 3-9l5 4 6-4 6 4 5-4q5 1 3 9-14 4-28 0z', '#e0cfa8') + c(32, 38, 10, '#d8342f') + `<text x="32" y="43" font-size="13" font-weight="700" fill="#fff" text-anchor="middle">米</text>`,
+  牙刷: `<g transform="rotate(38 32 32)">${r(28, 2, 9, 60, 4.5, '#4d8fcf')}${p('M28 6h-9v19h9z', '#fff')}${p('M20 12h8M20 18h8')}</g>`,
+  毛巾: r(12, 8, 40, 48, 4, '#74b9b0') + p('M12 42h40M12 48h40', 'none', 'style="stroke:#fff"') + p('M12 8h40v10H12z', '#9ad3cb') + p('M16 56v5M24 56v5M32 56v5M40 56v5M48 56v5'),
+  鞋子: p('M6 24q8 6 16-2l14 12q6 5 18 6 6 2 5 10H6z', '#d8342f') + p('M5 48h55v7q0 2-3 2H8q-3 0-3-2z', '#fff') + p('M24 25l-5 5M30 30l-5 5M36 34l-5 5', 'none', 'style="stroke:#fff"'),
   手表: p('M24 4h16l2 16H22zM22 44h20l-2 16H24z', '#8a5a34') + c(32, 32, 16, '#e9c25d') + c(32, 32, 11, '#fff') + p('M32 25v7l5 4')
 };
 window.veMon = zh => `<svg class="ic" viewBox="0 0 64 64" aria-hidden="true">${ICON[zh] || c(32, 32, 20, '#ccc')}</svg>`;
@@ -47,22 +68,39 @@ const HAIR = {
   bald: h => ['', p('M27 42q-3-7 0-12 4 2 3 10zM73 42q3-7 0-12-4 2-3 10z', h)]
 };
 // o: skin, hair, hs (kiểu tóc), top, bot, skirt, apron, glass, hat, beard, bag. Mỗi phần là một nhóm để cử động được.
+const TO = 'translate(50 68) scale(1.36) translate(-50 -68)';
 window.veNguoi = (o, mood = 'ok') => {
   const s = o.skin || '#f6cfae', [back, front] = HAIR[o.hs || 'short'](o.hair || '#33252b'), bot = o.bot || '#3a4664';
   const leg = (x, k) => `<g class="lg${k}">${o.skirt ? r(x + 2, 122, 8, 26, 3, s) : r(x, 110, 13, 38, 3, bot)}${p(k === 1 ? 'M33 152q0-7 8-7h8v7z' : 'M67 152q0-7-8-7h-8v7z', o.shoe || '#4a3540')}</g>`;
   const g = o.glass ? `<g fill="#fff5" ${st}><circle cx="41" cy="42" r="7"/><circle cx="59" cy="42" r="7"/><path d="M48 42h4"/></g>` : '';
   const eye = mood === 'happy' ? p('M37 43q4-6 8 0M55 43q4-6 8 0') : `<g class="ey">${e(41, 42, 2.6, 3.8, K, 0)}${e(59, 42, 2.6, 3.8, K, 0)}</g>` + (mood === 'sad' ? p('M36 36l8 2M64 36l-8 2') : '');
   const mouth = `<g class="mo">${mood === 'happy' ? p('M41 51q9 13 18 0z', '#a8323a') : mood === 'sad' ? p('M44 57q6-5 12 0') : p('M44 53q6 5 12 0')}</g>`;
-  return `<svg class="ng m-${mood}" viewBox="0 0 100 160" aria-hidden="true">${e(50, 153, 27, 5, '#0002', 0)}${leg(36, 1)}${leg(51, 2)}<g class="bd"><g class="hd">${back}</g>
+  return `<svg class="ng m-${mood}" viewBox="0 -14 100 172" aria-hidden="true">${e(50, 153, 27, 5, '#0002', 0)}${leg(36, 1)}${leg(51, 2)}<g class="bd"><g transform="${TO}"><g class="hd">${back}</g></g>
   ${o.skirt ? p('M34 104h32l7 26H27z', o.skirt) : ''}
   <g class="al">${p('M31 78q-12 6-13 32l9 2q2-14 8-20z', o.top)}${c(22.5, 113, 5, s)}</g>${p('M44 62h12v12H44z', s)}
   ${p('M31 80q2-9 13-10 6 6 12 0 11 1 13 10l-1 36H32z', o.top)}
   ${o.apron ? p('M38 86h24v31H38zM40 86l3-15M60 86l-3-15', '#b3202a') + `<text x="50" y="107" font-size="13" font-weight="700" fill="#ffe3a3" text-anchor="middle">店</text>` : ''}
   ${o.bag ? p('M36 72l27 40', 'none') + r(58, 106, 18, 15, 4, o.bag) : ''}<g class="ar">${p('M69 78q12 6 13 32l-9 2q-2-14-8-20z', o.top)}${c(77.5, 113, 5, s)}</g>
-  <g class="hd">${c(26, 42, 5, s)}${c(74, 42, 5, s)}${p('M27 38q0-25 23-25t23 25q0 28-23 28T27 38z', s)}${e(35, 50, 4.5, 3, '#ee8f7f88', 0)}${e(65, 50, 4.5, 3, '#ee8f7f88', 0)}${eye}${mouth}
+  <g transform="${TO}"><g class="hd">${c(26, 42, 5, s)}${c(74, 42, 5, s)}${p('M27 38q0-25 23-25t23 25q0 28-23 28T27 38z', s)}${e(35, 50, 4.5, 3, '#ee8f7f88', 0)}${e(65, 50, 4.5, 3, '#ee8f7f88', 0)}${eye}${mouth}
   ${o.beard ? p('M40 51q5-4 10 0 5-4 10 0-4 5-10 2-6 3-10-2z', '#6b5a58') : ''}${front}${g}
-  ${o.hat ? p('M26 27q2-21 24-21t24 21q-24-7-48 0z', o.hat) + p('M24 28q26-9 52 0l-2 5q-24-7-48 0z', o.hat) : ''}</g></g></svg>`;
+  ${o.hat ? p('M26 27q2-21 24-21t24 21q-24-7-48 0z', o.hat) + p('M24 28q26-9 52 0l-2 5q-24-7-48 0z', o.hat) : ''}</g></g></g></svg>`;
 };
+/* ---- phố ---- */
+const mon = (zh, x, y, w) => `<svg x="${x}" y="${y}" width="${w}" height="${w}" viewBox="0 0 64 64">${ICON[zh] || ''}</svg>`, chu = (t, x, y, z, f, w = '') => `<text x="${x}" y="${y}" font-size="${z}" font-weight="700" fill="${f}" text-anchor="middle" ${w}>${t}</text>`;
+const den = (x, y) => `<g class="lt0">${p(`M${x} ${y}v9`)}${r(x - 7, y + 9, 14, 5, 2, '#ffc24a')}${e(x, y + 27, 15, 14, '#d8342f')}${p(`M${x} ${y + 13}q-8 14 0 28M${x} ${y + 13}q8 14 0 28`, 'none', 'stroke-opacity=".45"')}${r(x - 7, y + 40, 14, 5, 2, '#ffc24a')}${p(`M${x} ${y + 45}v11`, 'none', 'style="stroke:#c98a1e"')}</g>`;
+// o: zh, name, wall, roof, goods, lock, side (chữ ở cửa)
+window.veTiem = o => `<svg class="nha" viewBox="0 0 400 340" aria-hidden="true">${r(46, 116, 308, 206, 0, o.wall)}${p('M46 250h308', 'none', 'stroke-opacity=".25"')}
+  ${[66, 254].map((x, k) => r(x, 190, 80, 78, 4, '#bfe6f2') + p(`M${x} 230h80`) + (o.goods || []).slice(k * 4, k * 4 + 4).map((g, i) => mon(g, x + 6 + (i % 2) * 36, 194 + (i > 1 ? 39 : 0), 32)).join('') + p(`M${x + 8} 196l-2 12`, 'none', 'style="stroke:#fff"')).join('')}
+  ${r(160, 184, 80, 138, 4, '#8a4f2c')}${r(168, 192, 64, 78, 3, o.lock ? '#6b5a58' : '#ffe9b8')}${p('M200 192v130')}${o.lock ? r(186, 226, 28, 24, 5, '#ffc24a') + p('M191 226v-7q0-9 9-9t9 9v7', 'none') : r(172, 214, 56, 25, 5, '#d8342f') + chu('营业中', 200, 232, 15, '#fff')}${c(192, 284, 3, '#ffc24a')}${c(208, 284, 3, '#ffc24a')}
+  ${r(32, 108, 20, 216, 3, '#c22f2b')}${r(348, 108, 20, 216, 3, '#c22f2b')}${r(130, 318, 140, 14, 3, '#cbb393')}
+  ${p('M4 116Q34 108 58 52h284q24 56 54 64-10 10-24 6H28Q14 126 4 116z', o.roof)}${[96, 134, 172, 228, 266, 304].map(x => p(`M${200 + (x - 200) * .86} 54L${x} 120`, 'none', 'stroke-opacity=".3"')).join('')}${r(52, 42, 296, 14, 6, o.roof)}${p('M52 46q-14 0-16-16M348 46q14 0 16-16')}
+  ${o.name ? r(112, 60, 176, 34, 8, '#fff8ec') + chu(o.name, 200, 83, o.name.length > 14 ? 15 : 18, K) : ''}${r(112, 128, 176, 46, 7, '#c22f2b')}${r(118, 134, 164, 34, 4, 'none')}${chu(o.zh, 200, 162, 28, '#ffd977', 'style="font-family:var(--zh)"')}${den(80, 122)}${den(320, 122)}</svg>`;
+window.veCho = () => `<svg class="nha" viewBox="0 0 400 340" aria-hidden="true">${r(38, 116, 14, 210, 2, '#8a4f2c')}${r(348, 116, 14, 210, 2, '#8a4f2c')}${r(110, 26, 180, 50, 8, '#c22f2b')}${r(116, 32, 168, 38, 5, 'none')}${chu('批发市场', 200, 62, 32, '#ffd977', 'style="font-family:var(--zh)"')}
+  <g class="bs"></g>${[0, 1, 2, 3, 4, 5, 6, 7].map(i => p(`M${24 + i * 44} 78h44v46q-22 20-44 0z`, i % 2 ? '#fff8ec' : '#2f8f86')).join('')}</svg>`;
+window.veQuay = (goods = []) => `<svg class="quay" viewBox="0 0 400 130" aria-hidden="true">${[[34, 0], [112, 1], [252, 2], [310, 3]].map(([x, k]) => (goods[k] ? mon(goods[k], x, 0, 38) + mon(goods[k], x + 24, 4, 36) : '') + r(x - 2, 30, 66, 26, 3, '#b9784a') + p(`M${x - 2} 43h66`)).join('')}${r(16, 54, 368, 13, 4, '#74421f')}${r(26, 66, 348, 62, 3, '#c98a52')}${p('M110 66v62M200 66v62M290 66v62', 'none', 'stroke-opacity=".3"')}</svg>`;
+window.veCay = () => `<svg class="cay" viewBox="0 0 100 150" aria-hidden="true">${r(43, 84, 14, 60, 4, '#8a5a3a')}${c(50, 42, 30, '#7fbf62')}${c(27, 64, 22, '#5fa052')}${c(73, 64, 22, '#5fa052')}${p('M20 144h60', 'none')}${[[42, 34], [62, 48], [30, 62], [72, 66], [52, 60]].map(a => c(a[0], a[1], 4, '#ef7a5a')).join('')}</svg>`;
+window.veDen = () => `<svg class="cay" viewBox="0 0 60 190" aria-hidden="true">${r(27, 60, 6, 122, 2, '#4a5b74')}${r(17, 178, 26, 8, 3, '#4a5b74')}${p('M10 26l8-12h24l8 12z', '#2f8f86')}${e(30, 42, 17, 17, '#ffd36b')}${p('M30 25q-9 17 0 34M30 25q9 17 0 34', 'none', 'stroke-opacity=".4"')}</svg>`;
+window.veTui = zh => `<svg class="tui" viewBox="0 0 60 70" aria-hidden="true">${ICON[zh] ? mon(zh, 10, 0, 40) : ''}${p('M8 26h44l-5 40H13z', '#e6b877')}${p('M8 26l6 6 6-6 6 6 6-6 6 6 6-6 6 6 2-6', '#f1cd96')}</svg>`;
 window.veCun = () => `<svg class="cun" viewBox="0 0 100 80" aria-hidden="true">${e(50, 75, 34, 4, '#0002', 0)}<g class="du">${p('M17 42q-14-5-9-19 9 1 14 13', '#fff')}</g>
   <g class="lg1">${r(27, 55, 9, 19, 4, '#fff')}</g><g class="lg2">${r(37, 55, 9, 19, 4, '#e8dccb')}</g><g class="lg1">${r(57, 55, 9, 19, 4, '#e8dccb')}</g><g class="lg2">${r(66, 55, 9, 19, 4, '#fff')}</g>
   ${p('M16 48q0-13 16-13h34q12 2 11 16 0 13-14 13H30q-14 0-14-16z', '#fff')}${p('M30 35q12-3 20 1-1 14-12 14-10-2-8-15z', '#6b4a3a')}${p('M62 52q8 5 15-2l-1 6q-7 5-14 1z', '#b3202a')}${c(69, 59, 3.6, '#ffc24a')}

@@ -29,6 +29,17 @@ window.SHOPS = {
   school: { zh:'学校', py:'xuéxiào', vi:'Trường học', npc:'wang', wall:'#e7ecd9', floor:'#b98f5c', desks:1 },
   doctor: { zh:'医院', py:'yīyuàn', vi:'Bệnh viện', npc:'doctor', wall:'#eaf3f3', floor:'#cbd8d8', bed:1 }
 };
+// Hàng nhập thêm: học xong từ thì bán được. Cùng dạng với items.
+{
+  const MORE = {}; [['橙子','chéngzi','quả cam','个','gè',2,4],['梨','lí','quả lê','个','gè',2,4],['草莓','cǎoméi','dâu tây','斤','jīn',9,15],['果汁','guǒzhī','nước hoa quả','瓶','píng',4,8],
+    ['巧克力','qiǎokèlì','sô-cô-la','盒','hé',10,17],['饼干','bǐnggān','bánh quy','包','bāo',4,8],['冰淇淋','bīngqílín','que kem','个','gè',3,6],['糖','táng','kẹo','包','bāo',3,6],
+    ['花瓶','huāpíng','bình hoa','个','gè',14,24],['雨伞','yǔsǎn','cái ô','把','bǎ',12,20],['帽子','màozi','cái mũ','个','gè',15,26],['绿茶','lǜchá','trà xanh','瓶','píng',3,6],
+    ['铅笔','qiānbǐ','bút chì','支','zhī',1,3],['地图','dìtú','bản đồ','张','zhāng',4,8],['报纸','bàozhǐ','báo','份','fèn',1,3],['面条','miàntiáo','mì','碗','wǎn',6,12],
+    ['米饭','mǐfàn','cơm','碗','wǎn',2,4],['米','mǐ','gạo','斤','jīn',3,5],['牙刷','yáshuā','bàn chải đánh răng','支','zhī',4,8],['毛巾','máojīn','khăn mặt','条','tiáo',8,14],['鞋子','xiézi','giày','双','shuāng',50,85]].forEach(x => MORE[x[0]] = x);
+  for (const k in SHOPS) (SHOPS[k].items || []).forEach(x => MORE[x[0]] = MORE[x[0]] || x);
+  const ADD = { fruit:'橙子 梨 草莓 果汁 水 牛奶 茶 鸡蛋', cake:'巧克力 饼干 冰淇淋 糖 咖啡 奶茶 果汁 包子', flower:'花瓶 雨伞 帽子 巧克力 糖 水 茶 果汁', cafe:'牛奶 果汁 冰淇淋 面包 饼干 水 绿茶 巧克力', book:'铅笔 地图 报纸 雨伞 杯子 水 咖啡 茶', food:'面条 米饭 鸡蛋 水 绿茶 果汁 面包 牛奶', super:'牛奶 鸡蛋 米 糖 牙刷 毛巾 雨伞 果汁', cloth:'帽子 鞋子 雨伞 毛巾 杯子 水 咖啡 书' };
+  for (const k in ADD) SHOPS[k].more = ADD[k].split(' ').map(z => MORE[z]);
+}
 Object.assign(window.PEOPLE, {
   baker:{zh:'小美',py:'Xiǎo Měi',vi:'Nhân viên tiệm bánh',g:'f'}, florist:{zh:'小花',py:'Xiǎo Huā',vi:'Nhân viên cửa hàng hoa',g:'f'},
   barista:{zh:'小高',py:'Xiǎo Gāo',vi:'Nhân viên quán cà phê',g:'m'}, bookman:{zh:'老李',py:'Lǎo Lǐ',vi:'Người trông hiệu sách',g:'m'},
