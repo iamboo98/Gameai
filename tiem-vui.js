@@ -13,6 +13,11 @@ window.makeVui = (root, sv, pt) => {
     praise(zh, py, more = '') { const d = bit(`<b class="zh">${zh}</b><span>${py}</span>${more ? `<em>${more}</em>` : ''}`, 'praise'); setTimeout(() => d.remove(), 1500) },
     pop(e) { e && !calm && e.animate([{ transform: 'scale(1)' }, { transform: 'scale(1.25)' }, { transform: 'scale(1)' }], { duration: 260 }) },
     shake(e) { e && !calm && e.animate([0, -7, 7, -5, 5, 0].map(x => ({ transform: `translateX(${x}px)` })), { duration: 320 }) },
+    // đi ngang: đặt chỗ mới ngay rồi trượt từ chỗ đang đứng tới, bắt đầu và dừng đều êm; chạy bằng card hình nên mượt
+    slide(e, dx, ms) { if (!e) return; if (e.tr0) e.tr0.cancel(); e.tr0 = null; if (calm || Math.abs(dx) < 1) return; e.tr0 = e.animate([{ translate: dx + 'px 0' }, { translate: '0 0' }], { duration: ms, easing: 'cubic-bezier(.33,.08,.5,.97)' }) },
+    go(e, x, ms) { if (!e) return; const o = parseFloat(e.style.left), n = e.tr0 && e.tr0.playState === 'running' ? parseFloat(getComputedStyle(e).translate) || 0 : 0; e.style.left = x + 'px'; V.slide(e, isNaN(o) ? 0 : o + n - x, ms) },
+    // số bước chẵn trong quãng đường, để tay chân về đúng tư thế đứng khi dừng
+    walk(e, ms, step = 560) { if (!e) return; e.style.setProperty('--st', ms / Math.max(1, Math.round(ms / step)) + 'ms'); V.act(e, 'walk', ms) },
     // cử động một lần: jump, wave, no, nod
     act(e, name, ms = 700) { if (!e) return; e.classList.remove(name); void e.offsetWidth; e.classList.add(name); clearTimeout(e['_' + name]); e['_' + name] = setTimeout(() => e.classList.remove(name), ms) }
   };
