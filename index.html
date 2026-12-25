@@ -94,6 +94,7 @@ h1{font-size:clamp(34px,8vw,52px);line-height:1.08;margin:0 0 6px;text-wrap:bala
 @media(max-width:620px){#quest{max-width:none;flex:1;padding:8px 12px}#quest span#goal{display:none}#tools{max-width:178px;gap:6px}#whov{display:none}#tools button{padding:0 8px;height:44px}#clock{display:none}#start{background:linear-gradient(0deg,#3a0d12f2 55%,#3a0d1266 80%,#3a0d1200);align-items:end}#talk{max-height:62%}}
 @media(max-height:480px){#talk{max-width:none;left:38%;max-height:94%}#ask{font-size:15px}}
 </style>
+<link rel="stylesheet" href="tiem.css">
 </head>
 <body>
 <canvas id="cv" aria-label="Phố 3D"></canvas>
@@ -121,11 +122,13 @@ h1{font-size:clamp(34px,8vw,52px);line-height:1.08;margin:0 0 6px;text-wrap:bala
 <script src="story.js"></script>
 <script src="shops.js"></script>
 <script src="world.js"></script>
+<script src="tiem-ve.js"></script>
+<script src="tiem.js"></script>
 <script>
 {
 const $ = s => document.querySelector(s), S = window.STORY, P = window.PEOPLE, H = window.HEROES;
 const KEY = 'pho-han-ngu-v1';
-let sv = { hero: 'f', done: 0, stars: {}, finds: [], py: true, vi: true, money: 500, own: { fruit: 1 }, sh: {}, rep: 20, days: 0, tod: 0, daily: null, streak: 0, lastDay: '' };
+let sv = { hero: 'f', done: 0, stars: {}, finds: [], py: true, vi: true, money: 500, own: { fruit: 1 }, sh: {}, rep: 20, days: 0, tod: 0, daily: null, streak: 0, lastDay: '', words: {} };
 try { Object.assign(sv, JSON.parse(localStorage.getItem(KEY) || '{}')) } catch (e) {}
 const SH = window.SHOPS, BIZ = Object.keys(SH).filter(k => SH[k].items);
 const shop = id => sv.sh[id] || (sv.sh[id] = { stock: SH[id].items.map(() => 0), price: SH[id].items.map(i => i[6]) });
@@ -163,7 +166,7 @@ function target() {
 function hud() {
   const q = cur(), id = goalId(); let a, b;
   if (wp) { a = 'Đang đi đến ' + placeName(wp); b = 'Mở Bản đồ để đổi nơi đến.' }
-  else if (!sv.days) { a = 'Mở cửa hàng hoa quả của bạn'; b = 'Vào 水果店, nói chuyện với nhân viên để nhập hàng rồi mở cửa.' }
+  else if (!sv.days) { a = 'Mở cửa hàng hoa quả của bạn'; b = 'Vào 水果店, đi chợ nhập hàng rồi mở cửa bán.' }
   else if (fin()) { a = 'Ngày bán thứ ' + (sv.days + 1); b = 'Nhập hàng, bán hàng, mua thêm cửa hàng.' }
   else { a = 'Tình huống ' + (sv.done + 1) + '/7: ' + q.title; b = q.goal + ' Hoặc tiếp tục buôn bán.' }
   $('#qt').textContent = a; $('#goal').textContent = b; $('#clock').textContent = S[sv.tod].clock; $('#cash').textContent = sv.money + ' 元'; dailyNow(); $('#bday').textContent = 'Hôm nay ' + sv.daily.q.filter(q => q.got >= q.need).length + '/3'; $('#bbike').hidden = !!room; $('#bbike').textContent = riding ? 'Xuống xe' : 'Xe đạp';
@@ -186,9 +189,9 @@ addEventListener('keyup', e => { const k = kn(e); if (k) K[k] = 0 }); addEventLi
   j.onpointerdown = e => { joy.id = e.pointerId; j.setPointerCapture(e.pointerId); mv(e) }; j.onpointermove = e => e.pointerId === joy.id && mv(e); j.onpointerup = j.onpointercancel = up;
   let d = null; const c = $('#cv'); c.onpointerdown = e => { d = [e.pointerId, e.clientX, e.clientY]; c.setPointerCapture(e.pointerId) }; c.onpointermove = e => { if (!d || d[0] !== e.pointerId || mode !== 'walk') return; yaw -= (e.clientX - d[1]) * .006; pitch = Math.max(-.2, Math.min(.75, pitch + (e.clientY - d[2]) * .004)); d[1] = e.clientX; d[2] = e.clientY }; c.onpointerup = c.onpointercancel = () => d = null }
 
-let movers = [], clockT = 0, todT = 0, talkWith = null, last = 0, stepT = 0; const camP = new THREE.Vector3(0, 3, 8), camL = new THREE.Vector3(); let snap = true;
+let clockT = 0, todT = 0, talkWith = null, last = 0, stepT = 0; const camP = new THREE.Vector3(0, 3, 8), camL = new THREE.Vector3(); let snap = true;
 function frame(now) {
-  requestAnimationFrame(frame); const dt = Math.min(.05, (now - last) / 1000 || .016); last = now; update(dt);
+  requestAnimationFrame(frame); const dt = Math.min(.05, (now - last) / 1000 || .016); last = now; if (mode !== 'shop') update(dt);
 }
 function update(dt) {
   const p = me.g.position; let sp = 0;
@@ -204,7 +207,6 @@ function update(dt) {
     scan(); clockT += dt; if (clockT > 5) { clockT = 0; todT += 5; if (!room) sv.pos = [p.x, p.z]; if (todT > 170) { todT = 0; sv.tod = (sv.tod + 1) % 7; hud() } save() }
   }
   if (mode === 'walk' || mode === 'menu') p.y += (W.ground(p.x, p.z) - p.y) * Math.min(1, dt * 14);
-  movers = movers.filter(m => { const z = m.p.g.position, s = Math.sign(m.z - z.z); z.z += s * dt * 2.9; m.p.sp = 2.9; m.p.g.rotation.y = s < 0 ? Math.PI : 0; if (Math.sign(m.z - z.z) !== s) { z.z = m.z; m.p.sp = 0; m.ok(); return false } return true });
   me.tick(dt, sp); if (riding) { W.bike.position.copy(p); W.bike.rotation.y = me.g.rotation.y; W.wheels.forEach(w => w.rotation.x += sp * dt / .33) }
   let cp, cl; const V = THREE.Vector3, port = innerWidth < innerHeight;
   if (mode === 'menu') { const a = performance.now() / 9000, s = Math.sin(a) * .25; const f = me.g.rotation.y + .35 + s; cp = new V(p.x + Math.sin(f) * 3.1, 1.6, p.z + Math.cos(f) * 3.1); const sd = port ? 0 : -1.1; cl = new V(p.x + Math.cos(f) * sd, port ? .35 : 1.1, p.z - Math.sin(f) * sd) }
@@ -238,11 +240,11 @@ async function interact() {
   if (n.npc === 'driver') return mapUI();
   if (id && SH[id].items) {
     const s = SH[id];
-    if (sv.own[id]) { const st = shop(id), left = st.stock.reduce((a, b) => a + b, 0); tip = left ? 'Trong kho còn ' + left + ' món. Uy tín ' + sv.rep + '/100.' : 'Kho đang trống. Nhập hàng trước rồi mới mở cửa được.'; h = `<button class="${left ? 'go' : 'sm'}" data-a="open" ${left ? '' : 'disabled'}>Mở cửa đón khách</button><button class="${left ? 'sm' : 'go'}" data-a="stock">Nhập hàng, đặt giá</button>`; if (sv.money < 20 && BIZ.every(k => !sv.own[k] || shop(k).stock.every(x => !x))) h += '<button class="sm" data-a="help">Vay bố mẹ 150 元</button>' }
-    else { tip = `Giá mua lại cửa hàng: ${s.buy} 元. Vốn của bạn: ${sv.money} 元. Bán ${s.items.map(x => x[2]).join(', ')}.`; h = `<button class="go" data-a="buy" ${sv.money < s.buy ? 'disabled' : ''}>Mua cửa hàng này</button>` }
+    if (sv.own[id]) return boss(id);
+    { tip = `Giá mua lại cửa hàng: ${s.buy} 元. Vốn của bạn: ${sv.money} 元. Bán ${s.items.map(x => x[2]).join(', ')}.`; h = `<button class="go" data-a="buy" ${sv.money < s.buy ? 'disabled' : ''}>Mua cửa hàng này</button>` }
   }
   if (q && i <= sv.done) h += `<button class="sm" data-a="story">Luyện nói: ${q.title}</button>`; else if (q && !SH[id]?.items) tip = 'Tình huống ở đây sẽ mở sau khi xong “' + cur().title + '”.';
-  modal(`<h2><span class="zh">${id ? SH[id].zh : P[n.npc].zh}</span> ${id ? SH[id].vi : P[n.npc].vi}</h2><p>${tip}</p><div class="act">${h}<button class="sm" data-x>Đóng</button></div>`, a => a === 'story' ? run(i, n.p) : a === 'open' ? openDay(id, n.p) : a === 'stock' ? stockUI(id, n.p) : a === 'help' ? (sv.money += 150, save(), hud(), toast('Bố mẹ cho vay thêm 150 元 vốn.')) : buyShop(id));
+  modal(`<h2><span class="zh">${id ? SH[id].zh : P[n.npc].zh}</span> ${id ? SH[id].vi : P[n.npc].vi}</h2><p>${tip}</p><div class="act">${h}<button class="sm" data-x>Đóng</button></div>`, a => a === 'story' ? run(i, n.p) : buyShop(id));
 }
 function begin(p, id) {
   ride(false);  mode = 'talk'; showPlay(false); talkWith = p; const n = p.g.position, s = Math.sin(p.home), c = Math.cos(p.home); me.g.position.set(n.x + s * 1.75, .12, n.z + c * 1.75); me.g.rotation.y = p.home + Math.PI; $('#talk').hidden = false; $('#who').textContent = P[id].zh; $('#whov').textContent = P[id].vi; $('#bar i').style.width = 0; for (const k in K) K[k] = 0; near = null; W.mark(null);
@@ -286,16 +288,6 @@ async function doStep(o, n, c) {
           $('#give').onclick = () => { if (sum === o.sum) return ok(); bad(sum < o.sum ? 'Còn thiếu tiền. Nghe lại giá nhé.' : 'Đưa thừa rồi. Bấm “Lấy lại tiền” rồi thử lại.') } });
         fx.ok(); await said(o.done || { zh: '给您钱。', py: 'Gěi nín qián.', vi: 'Tôi gửi tiền (' + o.sum + ' tệ).' });
       }
-      if (o.t === 'pick') {
-        const m0 = c.miss, it = o.items, n0 = it.map(() => 0);
-        const res = await step(ok => { const full = `<div class="py">${txt(o.py)}</div><div class="zh">${txt(o.zh)}</div>`; $('#line').innerHTML = (o.hide ? '<div id="hid" class="zh" style="letter-spacing:.15em">？？？</div>' : full) + ctl(o.hide ? '<button class="sm" id="show">Hiện chữ</button>' : ''); bindCtl(o, p, g); speak(o.zh, g, .85, p); if (o.hide) $('#show').onclick = () => { $('#hid').outerHTML = full; $('#show').remove() };
-          const draw = () => { $('#ans').innerHTML = `<p id="ask">Khách cần gì? Bấm vào hàng để lấy đúng số lượng.</p><div class="goods">${it.map((x, i) => `<button class="opt" data-i="${i}" ${o.stock[i] <= n0[i] ? 'aria-disabled="true"' : ''}><span class="zh">${txt(x[0])}</span><div class="py">${txt(x[1])}</div><div class="vi">Còn ${o.stock[i] - n0[i]}, giá ${o.price[i]} 元</div>${n0[i] ? `<span class="n">${n0[i]}</span>` : ''}</button>`).join('')}</div><div class="act"><button class="sm" id="clr">Lấy lại</button><button class="sm" id="out">Báo hết hàng</button><button class="go" id="give" style="margin-left:auto">Đưa hàng</button></div>`;
-            $('#give').disabled = !n0.some(x => x); document.querySelectorAll('.goods .opt').forEach(b => b.onclick = () => { const i = +b.dataset.i; if (n0[i] >= o.stock[i]) { fb('Trong kho hết món này rồi.'); return } n0[i]++; fx.tap(); draw() }); $('#clr').onclick = () => { n0.fill(0); draw() };
-            $('#give').onclick = () => { if (!o.out && it.every((x, i) => n0[i] === (o.want[i] || 0))) return ok('ok'); n0.fill(0); draw(); bad(o.out ? 'Không đủ hàng khách cần. Xem lại số “Còn” trong kho nhé.' : 'Khách lắc đầu: “不对。” Nghe lại tên hàng và số lượng nhé.') };
-            $('#out').onclick = () => o.out ? ok('out') : bad('Trong kho vẫn đủ hàng khách cần mà. Nghe lại nhé.') }; draw() });
-        if (c.miss === m0) track('listen'); await said(res === 'out' ? o.sold : o.ok); return res;
-      }
-      if (o.t === 'decide') return await step(ok => { document.querySelector('#next')?.remove(); $('#ans').innerHTML = `<p id="ask">${txt(o.ask)}</p><div class="opts">${o.opts.map((a, i) => `<button class="opt" data-i="${i}"><span class="zh">${txt(a.zh)}</span><div class="py">${txt(a.py)}</div><div class="vi">${txt(a.vi)}</div></button>`).join('')}</div>`; document.querySelectorAll('#ans .opt').forEach(b => b.onclick = () => ok(+b.dataset.i)) });
 }
 async function run(i, p) {
   const q = S[i], n = { npc: q.npc, p }, c = { miss: 0 }; force = q.phase; if (!room) W.phase(force); begin(p, q.npc);
@@ -313,7 +305,7 @@ function modal(h, act, close, inner) {
 }
 async function fadeTo(text, f) { mode = 'ride'; ride(false); showPlay(false); const e = $('#fade'); e.textContent = text; e.style.opacity = 1; await wait(520); f(); snap = true; near = null; hud(); W.phase(room ? 7 : sv.tod, 1); await wait(260); e.style.opacity = 0; mode = 'walk'; showPlay(true) }
 const put = (x, z, r) => { me.g.position.set(x, .12, z); me.g.rotation.y = r; yaw = r + Math.PI; pitch = .3 };
-const enter = id => fadeTo(SH[id].zh, () => { room = id; if (wp === id) wp = null; const [x, z] = inPos(id); put(x, z, Math.PI); if (W.goods[id]) W.goods[id](sv.own[id] ? shop(id).stock : SH[id].items.map(() => 99)); note(1320, 0, .2, .07); note(1050, .13, .3, .07); sv.daily.vis = sv.daily.vis || []; if (!sv.daily.vis.includes(id)) { sv.daily.vis.push(id); track('visit') } });
+const enter = id => fadeTo(SH[id].zh, () => { room = id; if (wp === id) wp = null; const [x, z] = inPos(id); put(x, z, Math.PI); if (W.goods[id]) W.goods[id](sv.own[id] ? shop(id).stock : SH[id].items.map(() => 99)); note(1320, 0, .2, .07); note(1050, .13, .3, .07); sv.daily.vis = sv.daily.vis || []; if (!sv.daily.vis.includes(id)) { sv.daily.vis.push(id); track('visit') } }).then(() => { if (sv.own[id] && room === id) boss(id) });
 const outside = id => { room = null; const d = W.doors[id]; put(d.x, d.z - d.side * 1.4, d.side < 0 ? 0 : Math.PI) };
 const leave = () => { const id = room; fadeTo('', () => outside(id)) };
 const placeName = id => id === 'home' ? '小雪家' : SH[id].zh;
@@ -336,74 +328,26 @@ function mapUI(sel = wp) {
 }
 $('#bmap').onclick = () => mapUI(); $('#bbike').onclick = () => { ride(!riding); $('#bbike').blur() };
 
-/* ---- kinh doanh ---- */
-const MV = { 斤: 'cân ', 杯: 'cốc ', 朵: 'bông ', 件: 'chiếc ', 条: '', 块: 'chiếc ', 本: 'quyển ', 支: 'cây ', 棵: '', 把: '', 个: '' };
-const cap = s => s[0].toUpperCase() + s.slice(1), rnd = n => Math.floor(Math.random() * n), yuan = n => { const [z, y] = num(n); return n === 2 ? ['两块', 'liǎng kuài'] : [z + '块', y + ' kuài'] };
-function buyShop(id) { const s = SH[id]; if (sv.money < s.buy) return; sv.money -= s.buy; sv.own[id] = 1; save(); W.goods[id](shop(id).stock); hud(); fx.win(); me.wave = 2.5; modal(`<h2>恭喜你，老板！</h2><p>${s.zh} (${s.vi}) giờ là của bạn. Tiền thuê mỗi ngày bán là ${s.rent} 元. Kho đang trống, hãy nhập hàng.</p>${words(s.items.map(x => x.slice(0, 3)))}<div class="act"><button class="go" data-a="s">Nhập hàng</button><button class="sm" data-x>Để sau</button></div>`, () => stockUI(id, W.npc[s.npc])) }
-function stockUI(id, p) {
-  const s = SH[id], st = shop(id);
-  modal(`<h2>进货 Nhập hàng</h2><p style="margin:0">Vốn: <b>${sv.money} 元</b>. Đặt giá cao hơn thị trường nhiều thì khách mặc cả hoặc bỏ đi. Ghép đúng câu đặt hàng ngay lần đầu được giảm 10%.</p>${s.items.map((x, i) => `<div class="it"><div><span class="zh">${x[0]}</span> <span class="py">${x[1]}</span><div class="vi">${x[2]}. Kho <b>${st.stock[i]}</b>, nhập ${x[5]} 元, thị trường ${x[6]} 元</div></div><div class="pr"><button data-k="-${i}" aria-label="Giảm giá bán ${x[2]}">−</button><span>${st.price[i]} 元</span><button data-k="+${i}" aria-label="Tăng giá bán ${x[2]}">+</button></div><div class="act">${[5, 10].map(n => `<button class="sm" data-a="${i},${n}" ${sv.money < x[5] * n ? 'disabled' : ''}>Nhập ${n} (${x[5] * n} 元)</button>`).join('')}</div></div>`).join('')}<div class="act"><button class="go" data-a="open" ${st.stock.some(x => x) ? '' : 'disabled'}>Mở cửa đón khách</button><button class="sm" data-x>Đóng</button></div>`,
-    a => a === 'open' ? openDay(id, p) : restock(id, p, ...a.split(',').map(Number)), null, k => { const i = +k.slice(1), d = s.items[i][6] >= 40 ? 5 : 1; st.price[i] = Math.max(1, st.price[i] + (k[0] === '+' ? d : -d)); save(); const y = $('#modal').scrollTop; stockUI(id, p); $('#modal').scrollTop = y });
-}
-async function restock(id, p, i, n) {
-  const x = SH[id].items[i], st = shop(id), [nz, ny] = num(n), c = { miss: 0 }, key = SH[id].npc, others = [['个', 'gè'], ['斤', 'jīn'], ['杯', 'bēi'], ['件', 'jiàn'], ['本', 'běn']].filter(m => m[0] !== x[3]); begin(p, key);
-  try {
-    await doStep({ t: 'say', zh: '老板，您好！您想买多少' + x[0] + '？', py: 'Lǎobǎn, nín hǎo! Nín xiǎng mǎi duōshao ' + x[1] + '?', vi: 'Chào ông chủ! Ông chủ muốn nhập bao nhiêu ' + x[2] + '?' }, { npc: key, p }, c);
-    await doStep({ t: 'build', vi: `Tôi muốn mua ${n} ${MV[x[3]]}${x[2]}.`, tiles: ['我|wǒ', '要|yào', '买|mǎi', nz + '|' + ny, x[3] + '|' + x[4], x[0] + '|' + x[1]], extra: [others[rnd(others.length)].join('|')], end: '。' }, { npc: key, p }, c);
-  } catch (e) { if (e.message !== 'quit') console.error(e); return end() }
-  const cost = c.miss ? x[5] * n : Math.ceil(x[5] * n * .9); if (cost > sv.money) return end(); sv.money -= cost; st.stock[i] += n; W.goods[id](st.stock); track('stock'); save(); end(); note(1200, 0, .08, .07); note(1600, .06, .1, .06); toast(`Đã nhập ${n} ${MV[x[3]]}${x[2]}, hết ${cost} 元${c.miss ? '' : ' (giảm 10%)'}`); stockUI(id, p);
-}
-const walkIn = (p, z) => new Promise(ok => movers.push({ p, z, ok }));
-function order(id, k) {
-  const s = SH[id], st = shop(id), inS = mix(s.items.map((_, i) => i).filter(i => st.stock[i] > 0)), none = s.items.map((_, i) => i).filter(i => !st.stock[i]), want = {}; let out = false;
-  if (k && none.length && Math.random() < .1) { want[none[rnd(none.length)]] = 1 + rnd(3); out = true } else inS.slice(0, Math.random() < .55 ? 2 : 1).forEach(i => want[i] = 1 + rnd(Math.min(st.stock[i], s.items[i][5] < 10 ? 5 : 2)));
-  const ks = Object.keys(want), a = ks.map(i => { const x = s.items[i], q = qty(want[i], x[3], x[4]); return [q[0] + x[0], q[1] + ' ' + x[1], want[i] + ' ' + MV[x[3]] + x[2]] }), [fz, fy] = [['我要', 'Wǒ yào'], ['我想买', 'Wǒ xiǎng mǎi'], ['请给我', 'Qǐng gěi wǒ']][rnd(3)], x = s.items[ks[0]];
-  return { want, out, step: { t: 'pick', hide: k > 1, items: s.items, stock: st.stock, price: st.price, want, out, zh: fz + a.map(q => q[0]).join('和') + '。', py: fy + ' ' + a.map(q => q[1]).join(' hé ') + '.', ok: { zh: '好的，请等一会儿。', py: 'Hǎo de, qǐng děng yíhuìr.', vi: 'Vâng, xin đợi một lát. (' + a.map(q => q[2]).join(' và ') + ')' }, sold: { zh: '对不起，' + x[0] + '没有了。', py: 'Duìbuqǐ, ' + x[1] + ' méiyǒu le.', vi: 'Xin lỗi, ' + x[2] + ' hết rồi.' } } };
-}
-async function serve(id, k, T) {
-  const ci = T.order[k % 6], p = W.clients[ci], n = { npc: 'c' + ci, p }, X = W.rooms[id].x, c = { miss: 0 }, s = SH[id], st = shop(id); T.cur = p;
-  p.g.position.set(X, .12, 504); p.g.visible = true; talkWith = p; $('#talk').hidden = true; await walkIn(p, 499.25); $('#talk').hidden = false; $('#who').textContent = P[n.npc].zh; $('#whov').textContent = `Khách ${k + 1}/${T.n}`; $('#bar i').style.width = k / T.n * 100 + '%';
-  const say = (zh, py, vi) => doStep({ t: 'say', zh, py, vi }, n, c);
-  if (k % 3 === 0) { await say('老板，你好！', 'Lǎobǎn, nǐ hǎo!', 'Chào ông chủ!'); await doStep({ t: 'choose', ask: 'Chào khách và hỏi khách mua gì.', opts: [{ zh: '您好！您想买什么？', py: 'Nín hǎo! Nín xiǎng mǎi shénme?', vi: 'Chào bạn! Bạn muốn mua gì?' }, ...mix([{ zh: '再见！您想买什么？', py: 'Zàijiàn! Nín xiǎng mǎi shénme?', vi: 'Tạm biệt! Bạn muốn mua gì?', why: 'Khách vừa đến mà đã 再见 (tạm biệt).' }, { zh: '您好！您想卖什么？', py: 'Nín hǎo! Nín xiǎng mài shénme?', vi: 'Chào bạn! Bạn muốn bán gì?', why: '买 mǎi (thanh 3) là mua, 卖 mài (thanh 4) là bán.' }, { zh: '您好！您是谁？', py: 'Nín hǎo! Nín shì shéi?', vi: 'Chào bạn! Bạn là ai?', why: 'Hỏi khách là ai thì hơi bất lịch sự.' }]).slice(0, 2)] }, n, c) }
-  const o = order(id, k), bye = async happy => { T.cust++; if (happy) { track('serve'); if (!c.miss) { track('perfect'); T.perfect++ } sv.rep = Math.max(0, Math.min(100, sv.rep + (c.miss === 0 ? 3 : c.miss < 3 ? 1 : -2))) } $('#talk').hidden = true; await walkIn(p, 504); p.g.visible = false; save() };
-  if (await doStep(o.step, n, c) === 'out') { T.lost++; await say('没关系，再见！', 'Méi guānxi, zàijiàn!', 'Không sao, tạm biệt!'); return bye() }
-  const ks = Object.keys(o.want); let total = ks.reduce((a, i) => a + o.want[i] * st.price[i], 0); const mk = ks.reduce((a, i) => a + o.want[i] * s.items[i][6], 0), calc = ks.map(i => o.want[i] + ' × ' + st.price[i]).join(' + ') + ' = ' + total;
-  await say('多少钱？', 'Duōshao qián?', 'Bao nhiêu tiền?');
-  const wrong = mix([total + 10, total - 10, total + 1, total - 1, total + 5, total * 2]).filter((v, i, a) => v > 0 && v !== total && a.indexOf(v) === i).slice(0, 2), op = v => { const [z, y] = yuan(v); return { zh: z + '钱。', py: cap(y) + ' qián.', vi: v + ' tệ.', why: 'là số khác. Tính lại: ' + calc + ' 元.' } };
-  await doStep({ t: 'choose', ask: 'Tính tiền rồi nói giá: ' + calc.split(' = ')[0], opts: [total, ...wrong].map(op) }, n, c);
-  if (total > mk * 1.2) {
-    await say('太贵了！便宜一点儿吧。', 'Tài guì le! Piányi yìdiǎnr ba.', 'Đắt quá! Rẻ một chút đi.'); const low = Math.max(1, Math.round(total * .85)), [lz, ly] = yuan(low), d = await doStep({ t: 'decide', ask: 'Bạn là ông chủ, bạn quyết định.', opts: [{ zh: '好吧，' + lz + '。', py: 'Hǎo ba, ' + ly + '.', vi: 'Thôi được, ' + low + ' tệ.' }, { zh: '对不起，不能便宜。', py: 'Duìbuqǐ, bù néng piányi.', vi: 'Xin lỗi, không bớt được.' }] }, n, c);
-    if (d === 0) total = low; else if (total > mk * 1.6 || Math.random() < .5) { T.lost++; await say('那我不买了，再见！', 'Nà wǒ bù mǎi le, zàijiàn!', 'Vậy tôi không mua nữa, tạm biệt!'); return bye() } else await say('好吧，我要了。', 'Hǎo ba, wǒ yào le.', 'Thôi được, tôi lấy.');
-  }
-  const paid = [10, 20, 50, 100].find(v => v >= total) || Math.ceil(total / 100) * 100, [pz, py] = yuan(paid), [bz, by] = yuan(paid - total);
-  if (paid > total) await doStep({ t: 'pay', zh: '给你' + pz + '钱。', py: 'Gěi nǐ ' + py + ' qián.', sum: paid - total, ask: `Hết ${total} 元, khách đưa ${paid} 元. Thối lại cho đúng.`, done: { zh: '找您' + bz + '。', py: 'Zhǎo nín ' + by + '.', vi: 'Thối lại bạn ' + (paid - total) + ' tệ.' } }, n, c); else await say('给你' + pz + '钱。', 'Gěi nǐ ' + py + ' qián.', 'Gửi bạn ' + paid + ' tệ.');
-  let cost = 0, un = 0; ks.forEach(i => { st.stock[i] -= o.want[i]; cost += o.want[i] * s.items[i][5]; un += o.want[i] }); sv.money += total; T.rev += total; T.cost += cost; T.sold += un; W.goods[id](st.stock); track('sold', un); if (total > cost) track('profit', total - cost); save(); note(1200, 0, .08, .07); note(1600, .06, .1, .06);
-  await say(c.miss ? '谢谢，再见！' : '谢谢老板！你的汉语真好！', c.miss ? 'Xièxie, zàijiàn!' : 'Xièxie lǎobǎn! Nǐ de Hànyǔ zhēn hǎo!', c.miss ? 'Cảm ơn, tạm biệt!' : 'Cảm ơn ông chủ! Tiếng Trung của bạn giỏi thật!'); await bye(1);
-}
-async function openDay(id, p) {
-  const s = SH[id], st = shop(id), X = W.rooms[id].x, T = { n: 4 + Math.floor(sv.rep / 25), order: mix([0, 1, 2, 3, 4, 5]), rev: 0, cost: 0, sold: 0, lost: 0, cust: 0, perfect: 0 }; if (!st.stock.some(x => x)) return;
-  mode = 'talk'; showPlay(false); W.mark(null); near = null; for (const k in K) K[k] = 0; me.g.position.set(X, .12, 497.4); me.g.rotation.y = 0; p.g.position.set(X + 3.3, .12, 496.7); $('#ans').innerHTML = $('#line').innerHTML = '';
-  try { for (let k = 0; k < T.n && st.stock.some(x => x); k++) await serve(id, k, T) } catch (e) { if (e.message !== 'quit') console.error(e) }
-  if (T.cur) T.cur.g.visible = false; movers = []; p.g.position.set(X, .12, 497.4); me.g.position.set(X, .12, 499.8); me.g.rotation.y = Math.PI; end();
-  if (!T.cust) return; const other = []; BIZ.filter(k => k !== id && sv.own[k]).forEach(k => { const a = shop(k); let g = 0, c = 0; for (let q = 0; q < 6; q++) { const i = rnd(a.stock.length); if (a.stock[i] && a.price[i] <= SH[k].items[i][6] * 1.2) { a.stock[i]--; g += a.price[i]; c += SH[k].items[i][5] } } if (g) { const w = Math.min(SH[k].rent, Math.floor((g - c) / 2)); sv.money += g - w; other.push([SH[k].zh, g - c - w]) } });
-  const rent = Math.min(s.rent, Math.max(0, sv.money)); sv.money -= rent; sv.days++; sv.tod = (sv.tod + 1) % 7; todT = 0; const pf = T.rev - T.cost - rent, all = pf + other.reduce((a, b) => a + b[1], 0), left = st.stock.reduce((a, b) => a + b, 0); save(); hud(); fx.win(); const tr = (a, b) => `<tr><td>${a}</td><td>${b}</td></tr>`;
-  modal(`<h2>关门了 Hết ngày bán thứ ${sv.days}</h2><p style="margin:0">${T.cust} khách, bán ${T.sold} món, ${T.perfect} khách không sai lỗi nào${T.lost ? ', ' + T.lost + ' khách không mua' : ''}. Uy tín ${sv.rep}/100, uy tín cao thì đông khách hơn.</p><table class="sum">${tr('Doanh thu', T.rev + ' 元')}${tr('Tiền vốn hàng đã bán', (T.cost ? '−' : '') + T.cost + ' 元')}${tr('Tiền thuê cửa hàng', '−' + rent + ' 元')}${other.map(o => tr('Lãi từ ' + o[0] + ' (nhân viên bán)', o[1] + ' 元')).join('')}${tr(all >= 0 ? '利润 Lãi' : '亏了 Lỗ', all + ' 元')}</table><p style="margin:0">Tiền mặt: <b>${sv.money} 元</b>. Kho còn ${left} món.</p><div class="act"><button class="go" data-a="stock">Nhập hàng cho ngày mai</button><button class="sm" data-x>Đi dạo</button></div>`, () => stockUI(id, p));
-}
+/* ---- kinh doanh: màn hình ông chủ nằm ở tiem.js ---- */
+const tiem = makeTiem({ sv, SH, BIZ, P, shop, save, speak, note, fx, track, mix, txt, hero, voice: () => vs.length > 0, need: k => !!(sv.daily && sv.daily.q.some(q => q.k === k && q.got < q.need)), story: id => { const i = S.findIndex(q => q.id === id); return i >= 0 && i <= sv.done ? S[i].title : '' }, now: id => sv.done < S.length && S[sv.done].id === id, nextDay() { sv.tod = (sv.tod + 1) % 7; todT = 0 },
+  done(id, story) { if (synth) synth.cancel(); W.goods[id](shop(id).stock); if (!story) { outside(id); fadeTo('', () => {}); return } mode = 'walk'; showPlay(true); hud(); run(S.findIndex(q => q.id === id), W.npc[SH[id].npc]) } });
+const boss = id => { mode = 'shop'; showPlay(false); $('#modal').hidden = true; tiem.open(id) };
+function buyShop(id) { const s = SH[id]; if (sv.money < s.buy) return; sv.money -= s.buy; sv.own[id] = 1; save(); W.goods[id](shop(id).stock); hud(); fx.win(); me.wave = 2.5; modal(`<h2>恭喜你，老板！</h2><p>${s.zh} (${s.vi}) giờ là của bạn. Tiền thuê mỗi ngày bán là ${s.rent} 元. Kho đang trống, hãy nhập hàng.</p>${words(s.items.map(x => x.slice(0, 3)))}<div class="act"><button class="go" data-a="s">Nhập hàng</button><button class="sm" data-x>Để sau</button></div>`, () => boss(id)) }
 function showFind(f) { const nw = !sv.finds.includes(f[0]); if (nw) { sv.finds.push(f[0]); save(); fx.ok() } speak(f[1], hero().g); modal(`<h2>${nw ? 'Từ mới trên phố' : 'Bạn đã tìm thấy từ này'}</h2>${words([[f[1], f[2], f[3]]])}<div class="py">${txt(f[5])}</div><div class="zh" style="font-size:23px">${txt(f[4])}</div><div class="vi">${txt(f[6])}</div><p>Đã tìm ${sv.finds.length}/${FINDS.length} đồ vật.</p><div class="act"><button class="go" data-x>Đóng</button><button class="sm" data-say="${txt(f[4])}">Nghe câu</button></div>`) }
-$('#bnote').onclick = () => { const got = S.slice(0, sv.done).flatMap(q => q.words).concat(FINDS.filter(f => sv.finds.includes(f[0])).map(f => f.slice(1, 4))), seen = new Set(), uniq = got.filter(w => !seen.has(w[0]) && seen.add(w[0])); modal(`<h2>Sổ từ</h2><p style="margin:0">${uniq.length ? uniq.length + ' từ. Bấm để nghe.' : 'Chưa có từ nào. Hoàn thành tình huống đầu tiên để nhận từ.'} Đồ vật đã tìm trên phố: ${sv.finds.length}/${FINDS.length}.</p>${words(uniq)}<div class="act"><button class="go" data-x>Đóng</button></div>`) };
+$('#bnote').onclick = () => { const got = S.slice(0, sv.done).flatMap(q => q.words).concat(tiem.ALL.filter(x => sv.words[x[0]]).map(x => x.slice(0, 3)), FINDS.filter(f => sv.finds.includes(f[0])).map(f => f.slice(1, 4))), seen = new Set(), uniq = got.filter(w => !seen.has(w[0]) && seen.add(w[0])); modal(`<h2>Sổ từ</h2><p style="margin:0">${uniq.length ? uniq.length + ' từ. Bấm để nghe.' : 'Chưa có từ nào. Hoàn thành tình huống đầu tiên để nhận từ.'} Đồ vật đã tìm trên phố: ${sv.finds.length}/${FINDS.length}.</p>${words(uniq)}<div class="act"><button class="go" data-x>Đóng</button></div>`) };
 $('#quest').onclick = () => modal(`<h2>Bảy tình huống luyện nói</h2><ul class="list">${S.map((q, i) => `<li><span class="zh">${txt(q.place)}</span><div><b>${txt(q.title)}</b><span class="vi">${txt(q.lv)}</span></div><span>${i < sv.done ? (sv.stars[q.id] || 1) + '/3 sao' : i === sv.done ? '<b>Đang làm</b>' : 'Chưa mở'}</span></li>`).join('')}</ul><p style="margin:0">Muốn luyện lại, đến gặp nhân vật đó một lần nữa.</p><div class="act"><button class="go" data-x>Đóng</button><button class="sm" data-a="menu">Về màn hình đầu</button></div>`, () => menu());
 $('#bpy').onclick = () => { sv.py = !sv.py; save(); hud() }; $('#bvi').onclick = () => { sv.vi = !sv.vi; save(); hud() };
 
 /* ---- bắt đầu ---- */
 function menu() { mode = 'menu'; showPlay(false); $('#start').hidden = false; const d = () => { $('#pick').innerHTML = ['f', 'm'].map(k => `<button data-h="${k}" aria-pressed="${sv.hero === k}"><span class="zh">${H[k].zh}</span><small>${H[k].vi}, ${k === 'f' ? 'nữ sinh viên' : 'nam sinh viên'}</small></button>`).join(''); $('#pick').querySelectorAll('button').forEach(b => b.onclick = () => { sv.hero = b.dataset.h; save(); setHero(); fx.tap(); d(); $(`[data-h=${sv.hero}]`).focus() }) }; d(); $('#play').textContent = sv.done || sv.days ? 'Chơi tiếp' : 'Bắt đầu'; $('#fresh').hidden = !sv.done && !sv.days }
 const go = () => { $('#start').hidden = true; mode = 'walk'; yaw = me.g.rotation.y + Math.PI; showPlay(true); hud(); fx.ok() };
-$('#play').onclick = go; $('#fresh').onclick = () => modal('<h2>Chơi lại từ đầu?</h2><p>Vốn, cửa hàng, sao và sổ từ sẽ bị xoá.</p><div class="act"><button class="go" data-a="y">Xoá và chơi lại</button><button class="sm" data-x>Giữ lại</button></div>', () => { const h = sv.hero; try { localStorage.removeItem(KEY) } catch (e) {} Object.assign(sv, { hero: h, done: 0, stars: {}, finds: [], money: 500, own: { fruit: 1 }, sh: {}, rep: 20, days: 0, tod: 0, daily: null, streak: 0, lastDay: '', pos: null }); room = wp = null; save(); put(START[0], START[1], 1.9); snap = true; hud(); W.phase(0, 1); go() }, () => mode = 'menu');
+$('#play').onclick = go; $('#fresh').onclick = () => modal('<h2>Chơi lại từ đầu?</h2><p>Vốn, cửa hàng, sao và sổ từ sẽ bị xoá.</p><div class="act"><button class="go" data-a="y">Xoá và chơi lại</button><button class="sm" data-x>Giữ lại</button></div>', () => { const h = sv.hero; try { localStorage.removeItem(KEY) } catch (e) {} Object.assign(sv, { hero: h, done: 0, stars: {}, finds: [], money: 500, own: { fruit: 1 }, sh: {}, rep: 20, days: 0, tod: 0, daily: null, streak: 0, lastDay: '', words: {}, pos: null }); room = wp = null; save(); put(START[0], START[1], 1.9); snap = true; hud(); W.phase(0, 1); go() }, () => mode = 'menu');
 (async () => {
   try {
     if (!window.THREE) throw new Error('three'); try { await Promise.race([Promise.all([document.fonts.load('700 40px "Noto Serif SC"', '学校水果店饭馆商医院书咖啡超市小雪家车站出租花蛋糕口药你好中文，！'), document.fonts.load('600 20px "Be Vietnam Pro"', 'ườ')]), wait(3500)]) } catch (e) {}
     await wait(30); W = makeWorld($('#cv')); setHero(); me.g.rotation.y = 1.9; W.phase(sv.tod, 1); hud(); menu(); requestAnimationFrame(frame); $('#load').remove();
     if ('serviceWorker' in navigator && location.protocol === 'https:' && !/claude/.test(location.hostname)) navigator.serviceWorker.register('sw.js').catch(() => {});
-    window.GAME = { sv, W, update, enter, leave, openDay, ride, travel, track, get room() { return room }, get me() { return me }, get mode() { return mode }, run: i => { const id = S[i].id; if (SH[id]) { room = id; put(...inPos(id), Math.PI) } return run(i, W.npc[S[i].npc]) } };
+    window.GAME = { sv, W, update, enter, leave, tiem, ride, travel, track, get room() { return room }, get me() { return me }, get mode() { return mode }, run: i => { const id = S[i].id; if (SH[id]) { room = id; put(...inPos(id), Math.PI) } return run(i, W.npc[S[i].npc]) } };
   } catch (e) { console.error(e); $('#loadt').textContent = 'Không mở được cảnh 3D. Hãy kiểm tra mạng, bật tăng tốc phần cứng (WebGL) trong trình duyệt rồi tải lại trang.' }
 })();
 }
