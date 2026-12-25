@@ -128,3 +128,5 @@
 #tiem .dc.dl{top:92px}
 #tiem .dl{width:384px;bottom:7px}#tiem .dl .t{font-size:20px}#tiem .db0{padding:9px 12px 10px}#tiem .dl .ac{margin-top:5px}#tiem .dl .lnk{min-height:0;padding:0 4px;position:relative}#tiem .dl .lnk:after{content:"";position:absolute;inset:-9px}#tiem .dl .gt{margin-left:auto}#tiem .dl .gt i{margin:0 0 0 5px}
 #tiem .sf>div{min-height:162px;align-content:start}
+#tiem .pill.tk i{background:var(--or);color:#fff}
+#tiem .btn.g small{color:#dff3e6}
