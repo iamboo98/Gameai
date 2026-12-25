@@ -219,3 +219,8 @@
 /* người đứng sát nhà hơn, thấy cả chân khi đi; chữ trên tạp dề không bị lật ngược */
 #tiem .pho{--gd:calc(102px + (var(--sh) - 420px)*.3)}#tiem .pho .ch{bottom:calc(var(--gd) - 24px)}#tiem .pho .dog{bottom:calc(var(--gd) - 30px)}#tiem .pw{bottom:calc(var(--gd) - 12px)}
 .lt .ng text,.a1 .ng text{transform-box:fill-box;transform-origin:center;transform:scaleX(-1)}
+/* bảng đang mở mà chỉ đổi số thì không chạy lại hiệu ứng hiện ra */
+#tiem .md.yen,#tiem .md.yen .mc{animation:none}
+/* máy tự tính tiền thối */
+#tiem .tt1{display:flex;justify-content:center;align-items:center;gap:12px;margin:8px 0}#tiem .tt1 span{background:#fff;border:2.5px solid #ecd5b6;border-radius:14px;padding:4px 16px;text-align:center}#tiem .tt1 small{display:block}#tiem .tt1 b{font-size:24px;line-height:1.2}#tiem .tt1 i{font-style:normal;font-weight:700;font-size:22px}#tiem .tt1 .tl{background:#e5f8ef;border-color:#22b583}#tiem .tt1 .tl b{color:var(--gn)}
+#tiem .nt.tu{display:flex;flex-wrap:wrap;justify-content:center;gap:7px;min-height:38px}#tiem .nt.tu span{color:#fff;font-weight:700;font-size:15px;padding:6px 14px;border-radius:7px;border:2px solid #fff8;box-shadow:0 3px 6px #4a173340;animation:to0 .35s both}@keyframes to0{from{opacity:0;transform:translateY(-22px) scale(.7)}}
