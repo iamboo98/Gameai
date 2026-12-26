@@ -6,6 +6,7 @@ Game 2D để học tiếng Trung (HSK 1, HSK 2) cho người Việt. Bạn làm
 - `tiem.js`, `tiem-vui.js`, `tiem-ve.js`, `tiem.css`: màn hình ông chủ 2D (phố, chợ sỉ, bán hàng, sổ cuối ngày), hiệu ứng, hình vẽ món hàng, nhân vật và nhà cửa
 - `shops.js`: siêu thị, lộ trình 12 chặng (`LO`) với hàng hoá và giá, chuyển tiến trình của bản nhiều tiệm (`gopTiem`)
 - `story.js`: 7 tình huống hội thoại và từ vựng
+- `cau.js`: giải thích cấu trúc câu (tách từng từ, nhận ra mẫu câu), tự hiện khi gặp mẫu câu mới
 - `gio.js`: trời, ánh sáng và âm thanh theo giờ thật trên máy
 - `ten.js`: đổi tên người Việt sang chữ Hán theo âm Hán Việt, dùng khi tạo nhân vật
 - `luu.js`: đăng nhập Google, lưu tiến trình lên tài khoản (Firestore, `gameSaves/{uid}`)
