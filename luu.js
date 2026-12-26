@@ -3,6 +3,7 @@
 window.makeLuu = ({ key, sv, blank, ui, free, changed }) => {
   const CFG = { apiKey: 'AIzaSyAPB4AuzzHrNCnXU0ROGhqEs0BzUmiAM9k', authDomain: 'pho-han-ngu.firebaseapp.com', projectId: 'pho-han-ngu', messagingSenderId: '1004905970859', appId: '1:1004905970859:web:30be0b845d31650e614bee' };
   const SDK = 'https://www.gstatic.com/firebasejs/10.12.2/firebase-', DOC = `https://firestore.googleapis.com/v1/projects/${CFG.projectId}/databases/(default)/documents/gameSaves/`, MK = key + '-tk2'; // '-tk' là của dự án cũ, tài khoản có mã khác
+  const DBU = 'https://pho-han-ngu-default-rtdb.asia-southeast1.firebasedatabase.app';
   let auth = null, me = null, meta = {}, state = 'off', frozen = false, timer = 0, busy = null, clash = null, asking = false, first;
   try { meta = JSON.parse(localStorage.getItem(MK) || '{}') } catch (e) {}
   const put = (k, v) => { try { localStorage.setItem(k, v) } catch (e) {} }, keep = o => { Object.assign(meta, o); put(MK, JSON.stringify(meta)) }, set = s => { state = s; const e = document.querySelector('.tkst'); if (e) e.textContent = TXT[s]; changed() };
@@ -12,6 +13,7 @@ window.makeLuu = ({ key, sv, blank, ui, free, changed }) => {
     get on() { return !!auth }, get user() { return me }, get state() { return state }, get frozen() { return frozen }, get linked() { return !!meta.uid }, get label() { return me ? (me.displayName || me.email || '?').trim()[0].toUpperCase() : '' },
     // gọi mỗi lần game lưu xuống máy
     touch() { if (frozen) return; const d = now(); if (meta.uid && d !== L.last) { L.last = d; if (!meta.dirty) keep({ dirty: true }) } if (me && !clash) { clearTimeout(timer); timer = setTimeout(push, 4000) } },
+    db: async () => { if (!firebase.database) await js(SDK + 'database-compat.js'); return firebase.app('pho-han-ngu').database(DBU) }, // dùng cho cửa hàng chung
     ready: ms => Promise.race([first, new Promise(r => setTimeout(r, ms))]), check, push, open, idle: () => { if (clash && !asking && free()) ask(clash) }
   };
   L.last = now();
