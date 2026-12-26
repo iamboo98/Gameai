@@ -117,6 +117,11 @@ body[data-gio=rang]{--troi:linear-gradient(#6f7fc4,#f0a6b4 42%,#ffd2a0 72%,#ffec
 <div id="giai" class="scr dim" hidden><div class="card gi0" role="dialog" aria-modal="true" aria-label="Cấu trúc câu"></div></div>
 <div id="modal" class="scr dim" hidden><div class="card" id="card" role="dialog" aria-modal="true"></div></div>
 <div id="fade" class="zh"></div>
+<script>
+// một file tải hỏng (mạng chập chờn, máy chủ bận) thì tự tải lại tối đa 3 lần
+addEventListener('error', e => { const t = e.target; if (!t || t.tagName !== 'SCRIPT' || t.src.indexOf(location.origin) || window.taiLai) return; window.taiLai = 1; const p = document.getElementById('loadt'); let n = 3; try { n = +sessionStorage.phoTai || 0; sessionStorage.phoTai = n + 1 } catch (x) {} if (n < 3) { p.textContent = 'Mạng chậm, đang tải lại…'; setTimeout(() => location.reload(), 1500 * (n + 1)) } else { try { sessionStorage.removeItem('phoTai') } catch (x) {} p.innerHTML = 'Chưa tải được game. <button class="sm" onclick="location.reload()">Tải lại</button>' } }, true);
+addEventListener('load', () => { if (window.GAME) try { sessionStorage.removeItem('phoTai') } catch (x) {} });
+</script>
 <script src="story.js"></script>
 <script src="shops.js"></script>
 <script src="ten.js"></script>
