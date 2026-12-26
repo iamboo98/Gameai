@@ -10,7 +10,7 @@ window.netFirebase = async luu => {
   return {
     uid: u, now: () => Date.now() + lech,
     async vao(p, data, cb) {
-      r = db.ref('phong/' + p); me = r.child('nguoi/' + u); const off = await db.ref('.info/serverTimeOffset').get(); lech = off.val() || 0;
+      r = db.ref('phong/' + p); me = r.child('nguoi/' + u); const off = await db.ref('.info/serverTimeOffset').once('value'); lech = off.val() || 0;
       await me.onDisconnect().remove(); await me.set({ ...data, l: TS });
       on(r.child('nguoi'), 'value', s => cb.nguoi(s.val() || {}), cb.loi); on(r.child('don').orderByKey().startAt(String(cb.tu())), 'value', s => cb.don(s.val() || {}), cb.loi);
       on(db.ref('.info/connected'), 'value', s => { const c = !!s.val(); if (ket === false && c) { me.onDisconnect().remove(); me.set({ ...data, l: TS }).catch(cb.loi) } ket = c; cb.mang(c) }); tim = setInterval(() => me && me.child('l').set(TS).catch(() => {}), 60000); this.data = data;
