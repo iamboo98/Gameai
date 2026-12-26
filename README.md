@@ -8,7 +8,7 @@ Game 2D để học tiếng Trung (HSK 1, HSK 2) cho người Việt. Bạn làm
 - `story.js`: 7 tình huống hội thoại và từ vựng
 - `cau.js`: giải thích cấu trúc câu (tách từng từ, nhận ra mẫu câu), tự hiện khi gặp mẫu câu mới
 - `kham.js`: khám phá Trung Quốc, đi từng điểm ở Bắc Kinh giải đố bằng tiếng Trung, lấy tem du lịch (tiến trình ở `sv.du`)
-- `chung.js`: khu vui chơi, 5 trò nhiều người chơi, mỗi trò một phòng; tạo phòng có số để mời bạn (Firebase Realtime Database, luật ở `luat-phong.json`)
+- `chung.js`: khu vui chơi, 6 trò nhiều người chơi, mỗi trò một phòng; tạo phòng có số để mời bạn (Firebase Realtime Database, luật ở `luat-phong.json`)
 - `gio.js`: trời, ánh sáng và âm thanh theo giờ thật trên máy
 - `ten.js`: đổi tên người Việt sang chữ Hán theo âm Hán Việt, dùng khi tạo nhân vật
 - `luu.js`: đăng nhập Google, lưu tiến trình lên tài khoản (Firestore, `gameSaves/{uid}`)
