@@ -126,6 +126,7 @@ window.makeCau = ({ sv, hero }) => {
     ['dakai', /打开/, 'Động từ + 开: mở ra', '打 + 开', '开 kāi đứng sau động từ cho biết kết quả là vật đã mở ra. 打开 dùng cho cửa, hộp, sách, tivi.', [['请打开书。', 'Qǐng dǎkāi shū.', 'Hãy mở sách ra.']]],
     ['trl', /^(好的?|可以|不远|不贵)[，！。]/, 'Trả lời ngắn', 'Từ chính, + phần nói thêm', 'Tiếng Trung không có một chữ “vâng” dùng cho mọi câu. Đồng ý thì nói 好 hoặc 可以; hỏi 远吗 thì nhắc lại chính từ đó: 远 hoặc 不远.', [['好，再见！', 'Hǎo, zàijiàn!', 'Vâng, tạm biệt!']]]
   ];
+  (window.cauThem || []).forEach(c => { Object.entries(c.tu || {}).forEach(([k, v]) => v && v.split(';').forEach(x => { const [z, y, n] = x.split('|'); if (!TU[z]) TU[z] = [y, n, k] })); MAU.push(...(c.mau || [])) });
   const thanh = y => /[àèìòùǜ]/.test(y.split(/[ ']/)[0].replace(/^((?:[bcdfghjklmnpqrstwxyz]|zh|ch|sh)*[aeiouüāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜ]+).*/i, '$1'));
   function tach(zh) {
     const T = { ...TU }, h = hero(); if (h.zh !== '我') T[h.zh] = [h.py, h.vi, 'n']; const dai = Math.max(...Object.keys(T).map(x => x.length)), ra = [];
