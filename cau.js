@@ -109,6 +109,8 @@ window.makeCau = ({ sv, hero }) => {
     ['xiwang', /希望/, '希望 + câu: mong rằng', 'Người + 希望 + cả một câu', 'Sau 希望 xīwàng là nguyên một câu nói điều mình mong. Không cần từ “rằng”.', [['我希望你快乐。', 'Wǒ xīwàng nǐ kuàilè.', 'Tôi mong bạn vui vẻ.']]],
     ['xiexie', /谢谢(大家|您|你)/, '谢谢 + người (+ việc)', '谢谢 + người + việc họ đã làm', 'Người được cảm ơn đứng ngay sau 谢谢, rồi tới lý do nếu có: 谢谢大家来我家 là “cảm ơn mọi người đã đến nhà”.', [['谢谢你！', 'Xièxie nǐ!', 'Cảm ơn bạn!']]],
     ['juede', /觉得/, '觉得: thấy rằng', 'Người + 觉得 + ý kiến', '觉得 juéde mở đầu ý kiến của mình. 您觉得怎么样 là “bạn thấy thế nào”.', [['我觉得很好。', 'Wǒ juéde hěn hǎo.', 'Tôi thấy rất tốt.']]],
+    ['nguoima', /^[吃喝].+的人/, 'Động từ + vật + 的人: người … gì', 'Động từ + vật + 的 + 人', 'Tiếng Trung đặt phần mô tả lên trước: 吃面条的人 dịch sát là “ăn mì 的 người”, tức “người ăn mì”. 的 nối phần mô tả với 人, và cả cụm làm chủ ngữ như một danh từ.', [['喝茶的人是老师。', 'Hē chá de rén shì lǎoshī.', 'Người uống trà là thầy giáo.']]],
+    ['cdv', /^(爷爷|奶奶|小明)[吃喝]/, 'Câu cơ bản: ai làm gì', 'Người + động từ + vật', 'Trật tự giống hệt tiếng Việt: người đứng đầu, động từ ở giữa, vật đứng cuối. Động từ không đổi dù ai làm.', [['我喝水。', 'Wǒ hē shuǐ.', 'Tôi uống nước.']]],
     ['yisi', /什么意思/, '…是什么意思？: … nghĩa là gì?', 'Từ + 是 + 什么意思？', '意思 yìsi là ý nghĩa. Đặt từ không hiểu ở đầu câu là hỏi được nghĩa. Câu này rất hữu ích khi nói chuyện với người Trung.', [['这个字是什么意思？', 'Zhège zì shì shénme yìsi?', 'Chữ này nghĩa là gì?']]],
     ['tyt', /听一听/, 'Động từ + 一 + động từ: làm thử một chút', 'Động từ + 一 + chính động từ đó', 'Lặp lại động từ với 一 ở giữa để câu nghe nhẹ: 听一听 là “nghe thử”. 一 ở giữa đọc nhẹ.', [['看一看', 'kàn yi kàn', 'xem thử']]],
     ['quv', /(去|坐.*去)(北京|医院|学校|商店)/, 'Đi đến đâu', 'Người + (thời gian) + (坐 + xe) + 去 + nơi đến', 'Nơi đến đứng ngay sau 去, không cần từ “đến”. Thời gian và phương tiện đều đứng trước 去: 我明天坐出租车去医院.', [['我去学校。', 'Wǒ qù xuéxiào.', 'Tôi đi đến trường.']]],
@@ -135,7 +137,7 @@ window.makeCau = ({ sv, hero }) => {
       if (zh[i] === '完') { ra.push(['完', 'wán', 'xong', 'v']); i++; continue } ra.push([zh[i], '', '', 'n']); i++;
     }
     // biến điệu: 一 và 不 đổi thanh theo chữ đứng sau; 里, 上 sau danh từ đọc nhẹ; 块, 上 đổi nghĩa theo chỗ đứng
-    ra.forEach((x, i) => { const n = ra[i + 1], q = ra[i - 1]; if (x[0] === '一' && n && n[3] !== 's') x[1] = thanh(n[1]) ? 'yí' : 'yì'; if (x[0] === '不' && n) x[1] = thanh(n[1]) ? 'bú' : 'bù'; if (q && q[3] === 'n' && x[0] === '里') x[1] = 'li'; if (q && q[3] === 'n' && x[0] === '上') { x[1] = 'shang'; x[2] = 'phía trên'; x[3] = 'n' } if (x[0] === '个' && q && (q[3] === 'd' || q[0] === '哪')) x[1] = 'ge'; if (x[0] === '来' && q && q[0] === '我' && ra[i - 2] && ra[i - 2][0] === '给') x[2] = 'lấy cho'; if (x[0] === '吃' && n && n[0] === '药') x[2] = 'uống (thuốc)' });
+    ra.forEach((x, i) => { const n = ra[i + 1], q = ra[i - 1]; if (x[0] === '一' && n && n[3] !== 's' && n[0] !== '加') x[1] = thanh(n[1]) ? 'yí' : 'yì'; if (x[0] === '不' && n) x[1] = thanh(n[1]) ? 'bú' : 'bù'; if (q && q[3] === 'n' && x[0] === '里') x[1] = 'li'; if (q && q[3] === 'n' && x[0] === '上') { x[1] = 'shang'; x[2] = 'phía trên'; x[3] = 'n' } if (x[0] === '个' && q && (q[3] === 'd' || q[0] === '哪')) x[1] = 'ge'; if (x[0] === '来' && q && q[0] === '我' && ra[i - 2] && ra[i - 2][0] === '给') x[2] = 'lấy cho'; if (x[0] === '吃' && n && n[0] === '药') x[2] = 'uống (thuốc)' });
     return ra;
   }
   const mau = zh => MAU.filter(m => m[1].test(zh)), da = () => sv.cau || (sv.cau = {}), moi = zh => mau(zh).filter(m => !da()[m[0]]);

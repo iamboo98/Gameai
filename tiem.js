@@ -10,7 +10,7 @@ window.makeTiem = A => {
     const w = innerWidth, h = innerHeight; rot = h > w && w < 700 ? 1 : 0; const W = rot ? h : w, H = rot ? w : h; k = Math.min(H / 420, W / 800); sw = Math.round(W / k); sh = Math.round(H / k);
     Object.assign(stage.style, { width: sw + 'px', height: sh + 'px', transform: rot ? `translate(${w}px,0) rotate(90deg) scale(${k})` : `scale(${k})` });
     stage.style.setProperty('--k', k); stage.classList.toggle('rot', !!rot); stage.classList.toggle('cao', sh > 640); stage.style.setProperty('--sh', sh + 'px'); stage.style.setProperty('--ng', Math.max(132, Math.round(bh() * .34)) + 'px'); stage.style.setProperty('--fl', Math.round(Math.max(142, sh * .34)) + 'px');
-    if (root.hidden) return; if (v === 'pho') street(); if (v === 'chung') C.fit(); if (T) { T.cu.forEach(c => { if (c.at) c.el.style.left = c.at() + 'px' }); meAt(T.me) }
+    if (root.hidden) return; if (v === 'pho') street(); if (v === 'chung') C.fit(); if (v === 'kham') GAME.tiem.H.fit(); if (T) { T.cu.forEach(c => { if (c.at) c.el.style.left = c.at() + 'px' }); meAt(T.me) }
   }
   addEventListener('resize', fit);
   /* ---- tiện ích ---- */
