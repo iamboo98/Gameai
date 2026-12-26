@@ -9,7 +9,7 @@ Game 2D để học tiếng Trung (HSK 1, HSK 2) cho người Việt. Bạn làm
 - `cau.js`: giải thích cấu trúc câu (tách từng từ, nhận ra mẫu câu), tự hiện khi gặp mẫu câu mới
 - `kham.js`: khám phá Trung Quốc, tự đi lại trong từng cảnh ở Bắc Kinh, gặp người và giải đố bằng tiếng Trung (tiến trình ở `sv.du`, điều thú vị ở `sv.kv`)
 - `kham-ve.js`: tranh các cảnh và bản đồ của trò khám phá
-- `kham-xa.js`, `kham-dh.js`, `kham-cd.js`, `kham-lj.js`, `kham-gl.js`, `kham-gz.js`: từng thành phố Tây An, Đôn Hoàng, Thành Đô, Lệ Giang, Quế Lâm, Quảng Châu (tranh, lời thoại, câu đố, từ và mẫu câu cho phần giải thích). Thêm thành phố mới bằng một tệp cùng kiểu, đẩy vào `window.khamTP` và `window.cauThem`
+- `kham-xa.js`, `kham-dh.js`, `kham-cd.js`, `kham-lj.js`, `kham-gl.js`, `kham-gz.js`, `kham-hz.js`, `kham-sh.js`, `kham-hrb.js`: từng thành phố Tây An, Đôn Hoàng, Thành Đô, Lệ Giang, Quế Lâm, Quảng Châu, Hàng Châu, Thượng Hải, Cáp Nhĩ Tân (tranh, lời thoại, câu đố, từ và mẫu câu cho phần giải thích). Thêm thành phố mới bằng một tệp cùng kiểu, đẩy vào `window.khamTP` và `window.cauThem`
 - `chung.js`: khu vui chơi, 6 trò nhiều người chơi, mỗi trò một phòng; tạo phòng có số để mời bạn (Firebase Realtime Database, luật ở `luat-phong.json`)
 - `gio.js`: trời, ánh sáng và âm thanh theo giờ thật trên máy
 - `ten.js`: đổi tên người Việt sang chữ Hán theo âm Hán Việt, dùng khi tạo nhân vật
