@@ -1,8 +1,8 @@
-// Cửa hàng chung: nhiều người đang online vào cùng một phòng, thấy nhau và cùng phục vụ khách.
-// Khách và đơn hàng được tính từ giờ máy chủ nên máy nào cũng thấy giống nhau, chỉ gửi đi: chỗ đứng, câu nói (số thứ tự) và ai đã lấy món nào.
+// Khu vui chơi: 5 trò, mỗi trò một phòng; người đang online thấy nhau và chơi chung.
+// Đề bài được tính từ giờ máy chủ nên máy nào cũng thấy giống nhau, chỉ gửi đi: chỗ đứng, câu nói (số thứ tự) và ai đã trả lời ô nào.
 // Mọi thứ nhận từ người khác đều là số hoặc chữ đã kiểm tra, không đưa thẳng vào trang.
-// Mỗi vòng 3 phút là một trò: 6 giây đọc luật, 150 giây chơi, 24 giây xem kết quả và chọn trò sau.
-window.LUAT_CHUNG = { E: 1798200000000, V: 180000, MO: 6000, CHOI: 150000, O: 45, G: 60000000, MAX: 8, PHONG: 5 }; // O: số ô ghi của một vòng, G: số thứ tự ô đầu tiên
+// Mỗi vòng: 6 giây đọc luật, 150 giây chơi, 12 giây xem kết quả rồi sang vòng mới của cùng trò.
+window.LUAT_CHUNG = { E: 1798200000000, V: 168000, MO: 6000, CHOI: 150000, O: 45, G: 60000000, MAX: 8, PHONG: 5 }; // O: số ô ghi của một vòng, G: số thứ tự ô đầu tiên
 window.CAUGHEP = `我 想 喝 一 杯 茶|Wǒ xiǎng hē yì bēi chá.|Tôi muốn uống một cốc trà.
 我 要 买 两 斤 苹果|Wǒ yào mǎi liǎng jīn píngguǒ.|Tôi muốn mua hai cân táo.
 这 件 衣服 多少 钱|Zhè jiàn yīfu duōshao qián?|Cái áo này bao nhiêu tiền?
@@ -57,7 +57,7 @@ window.makeChung = X => {
   const { $, $$, vw, V, sv, A, Z, SPK, pic, dlg, undlg, giai, toast, fx, txt, speak, bind, LOOK, ALL, OUT } = X, Q = LUAT_CHUNG, KEO = [0, 1, 2, 3, 4, 5].flatMap(c => LO[c].items);
   let net = null, tick = 0, ng = {}, don = {}, me = null, cur = null, khoa = 0, xong = {}, S = {}, chay = {}, cuoi = '', vaoLuc = 0, an = 0, phong = '', mangOk = true, dang = 0;
   const rand = s => () => { s = s + 0x6D2B79F5 | 0; let t = Math.imul(s ^ s >>> 15, 1 | s); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296 }, tron = (a, r) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [a[i], a[j]] = [a[j], a[i]] } return a };
-  const V1 = r => Q.E + r * Q.V, soVong = () => Math.floor((net.now() - Q.E) / Q.V), K = r => Q.G + r * Q.O, doan = r => [K(r) - 1, K(r) + Q.O - 1], ke = v => { const r = rand(v * 31 + 7), a = tron(KEO.slice(0, 16), r).slice(0, 6), b = tron(KEO.slice(16), r).slice(0, 6); return tron(a.concat(b), r) };
+  const V1 = r => Q.E + r * Q.V, soVong = () => Math.floor((net.now() - Q.E) / Q.V), K = r => Q.G + r * Q.O, doan = r => [K(r), K(r) + Q.O - 1], ke = v => { const r = rand(v * 31 + 7), a = tron(KEO.slice(0, 16), r).slice(0, 6), b = tron(KEO.slice(16), r).slice(0, 6); return tron(a.concat(b), r) };
   // ai đã ghi ô k, chỗ i; bỏ qua lượt ghi nằm ngoài khoảng giờ [a, b]
   const ai = (k, i, a, b) => { const d = don[k] && don[k][i]; return d && typeof d.u === 'string' && d.l >= a - 3000 && d.l < b + 3000 ? d.u : null };
   // ô thứ o của lượt e trong vòng đang chơi
@@ -66,31 +66,59 @@ window.makeChung = X => {
   const giaiDang = s => { const m = { apron: 1 }; s = String(s || ''); OUT.forEach(([k, , a], i) => { const o = a[+s[i]] ?? a[0]; m[k] = Array.isArray(o) ? o[0] : o }); return m }, sach = d => ({ t: /^[\u4e00-\u9fff]{1,4}$/.test(d.t) ? d.t : '小友', d: /^\d{1,12}$/.test(d.d) ? d.d : '0', g: d.g === 'm' ? 'm' : 'f', x: Math.min(1, Math.max(0, +d.x || 0)), y: Math.min(1, Math.max(0, +d.y || 0)), n: d.n && CAUNOI[d.n.c] ? { c: d.n.c, l: +d.n.l || 0 } : null, l: +d.l || 0 });
   const px = x => 60 + x * (X.sw - 120), py = y => 4 + (1 - y) * Math.max(12, (($('.fl') || {}).offsetHeight || 130) - (X.sh > 600 ? 172 : 108));
 
-  /* ---- cửa vào ---- */
+  /* ---- sảnh khu vui chơi: mỗi trò một phòng ---- */
+  const TEN = ['游乐园', 'Khu vui chơi'], dong = () => { undlg(); fx.tap() }, bao = (h, zh = TEN[0], vi = TEN[1]) => dlg(zh, vi, h + '<button class="btn g w" data-b="ok">Được</button>', { back: dong, ok: dong });
+  // số phòng có 5 chữ số, chữ số đầu là trò (1 đến 5); p1 đến p5 là phòng mở cho mọi người
+  const MA = /^(p[1-5]|[1-5]\d{4})$/, troMa = p => +p.replace('p', '')[0] - 1, songO = l => l.filter(d => d.l > nt.now() - 150000).length; let nt = null, dems = 0, moSo = null, so = [], cho = (new URLSearchParams(location.search).get('p') || '');
+  if (!MA.test(cho)) cho = '';
   function moi() {
-    const L = A.luu(), xa = () => dlg('大家商店', 'Cửa hàng chung', '<p>Cửa hàng chung cần đăng nhập và có mạng, nên chỉ mở trong app.</p><p><b>iamboo98.github.io/Gameai</b></p><button class="btn g w" data-b="ok">Được</button>', { back: () => { undlg(); fx.tap() }, ok: () => { undlg(); fx.tap() } });
-    if (!window.CHUNG_NET && !(L && L.on)) return xa();
-    if (!window.CHUNG_NET && !L.user) return dlg('大家商店', 'Cửa hàng chung', '<p>Vào đây để gặp những người đang chơi và cùng phục vụ khách. Bạn cần đăng nhập Google trước.</p><p class="hn">Người khác không thấy tên thật hay email của bạn.</p><div class="ac"><button class="btn" data-b="n">Để sau</button><button class="btn g" data-b="y">Đăng nhập</button></div>', { back: () => { undlg(); fx.tap() }, n: () => { undlg(); fx.tap() }, y: () => { undlg(); L.open() } });
-    dlg('大家商店', 'Cửa hàng chung', `<div class="tq"><span class="av">${veNguoi(X.ME(), 'happy')}</span><div class="say"><p>Mọi người trong phòng sẽ thấy nhân vật này và tên <b class="zh">${ten()}</b>. Họ không thấy tên thật hay email của bạn.</p></div></div><ul class="lc"><li>Mỗi vòng 3 phút là một trò: ${G.map(g => g.vi.toLowerCase()).join(', ')}.</li><li>Hết vòng, ai bấm nhanh nhất được chọn trò tiếp theo cho cả phòng.</li><li>Trả lời đúng có tiền, đạt mục tiêu của trò thì được thưởng thêm.</li></ul><div class="ac"><button class="btn" data-b="n">Để sau</button><button class="btn g" data-b="y">Vào phòng</button></div>`, { back: () => { undlg(); fx.tap() }, n: () => { undlg(); fx.tap() }, y: vao }, 'mid');
+    const L = A.luu(); if (!window.CHUNG_NET && !(L && L.on)) return bao('<p>Khu vui chơi cần đăng nhập và có mạng, nên chỉ mở trong app.</p><p><b>iamboo98.github.io/Gameai</b></p>');
+    if (!window.CHUNG_NET && !L.user) return dlg(...TEN, '<p>Vào đây để chơi 5 trò cùng những người đang online. Bạn cần đăng nhập Google trước.</p><p class="hn">Người khác không thấy tên thật hay email của bạn.</p><div class="ac"><button class="btn" data-b="n">Để sau</button><button class="btn g" data-b="y">Đăng nhập</button></div>', { back: dong, n: dong, y: () => { undlg(); L.open() } });
+    sanh(); if (cho) { const p = cho; cho = ''; vao(p) }
   }
-  const loi = e => { console.warn('chung', e); if (!net && !dang) return; dang = 0; thoat(); if (X.v === 'chung') X.home('chung'); dlg('大家商店', 'Cửa hàng chung', '<p>Chưa vào được phòng. Hãy kiểm tra mạng rồi thử lại sau.</p><button class="btn g w" data-b="ok">Được</button>', { back: () => { undlg(); fx.tap() }, ok: () => { undlg(); fx.tap() } }) };
-  async function vao() {
-    if (dang) return; dang = 1; fx.tap(); dlg('大家商店', 'Cửa hàng chung', '<p>Đang vào phòng…</p>', {}); const hen = setTimeout(() => loi('qua lau'), 15000);
+  // mở app bằng đường dẫn mời
+  function coMoi() { if (!cho) return; try { history.replaceState(null, '', location.pathname) } catch (e) {} const g = G[troMa(cho)]; dlg('邀请', 'Lời mời', `<p>Bạn được mời vào ${cho[0] === 'p' ? 'phòng' : `phòng số <b>${cho}</b>,`} trò <b>${g.vi}</b> trong khu vui chơi.</p><div class="ac"><button class="btn" data-b="n">Để sau</button><button class="btn g" data-b="y">Vào phòng</button></div>`, { back: dong, n: dong, y: () => { undlg(); moi() } }) }
+  function raPhong() { clearInterval(tick); if (net) try { net.ra() } catch (e) {} net = null; phong = ''; ng = {}; ngc = {}; cur = null }
+  function thoat() { raPhong(); clearInterval(dems); dang = 0 }
+  const lui = () => phong ? sanh() : X.home('chung');
+  function sanh() {
+    raPhong(); X.set('chung'); vw.innerHTML = `<div class="wl"></div><div class="fl"></div><div class="cuas">${G.map((g, i) => `<button class="cua1 m${i}" data-b="v" data-i="${i}"><b class="zh">${g.zh}</b>${pic(g.ic)}<span>${g.vi}</span><small>${so[i] == null ? '…' : so[i] ? so[i] + ' người' : 'chưa có ai'}</small><em class="btn g">${Z('进')} Vào</em></button>`).join('')}</div><div class="san"><span class="ch me">${veNguoi(X.ME(), 'happy')}<span class="nm rg">${Z(ten())}</span></span></div><button class="btn y noi0" data-b="tao"${moSo ? '' : ' hidden'}>Tạo phòng</button><button class="btn moi0" data-b="nhap"${moSo ? '' : ' hidden'}>Nhập số phòng</button><p class="gy">Chọn cửa để vào chơi. Người khác chỉ thấy nhân vật và tên ${Z(ten())}.</p>`;
+    const m = $('.san .ch'); m.style.left = X.sw / 2 + 'px'; m.style.bottom = py(.5) + 'px'; bind(vw, { v: (i, b) => { if (dang) return; const x = X.gx(b); m.classList.toggle('lt', x < X.sw / 2); V.go(m, x, 500); V.walk(m, 500); setTimeout(() => X.v === 'chung' && !phong && vao('p' + (i + 1)), 450) }, tao, nhap }); X.top(); clearInterval(dems); dems = setInterval(demSo, 10000); demSo();
+  }
+  const mang = async () => nt || (nt = await (window.CHUNG_NET || netFirebase)(A.luu()));
+  async function demSo() { if (X.v !== 'chung' || phong || document.hidden) return; try { const N = await mang(), a = await Promise.all([1, 2, 3, 4, 5].map(i => N.dem('p' + i))); so = a.map(songO); if (!moSo) { moSo = await N.dem('10000').then(() => true, () => false); if (moSo && !phong) $$('.noi0,.moi0').forEach(b => b.hidden = false) } $$('.cua1 small').forEach((e, i) => e.textContent = so[i] ? so[i] + ' người' : 'chưa có ai') } catch (e) { console.warn('chung', e) } }
+  function tao() { fx.tap(); dlg('开房间', 'Tạo phòng', `<p>Chọn trò cho phòng của bạn. Bạn sẽ có số phòng để gửi cho bạn bè.</p><div class="ct0 n5">${G.map((g, i) => `<button class="opt" data-b="c" data-i="${i}">${pic(g.ic)}<b>${g.vi}</b>${Z(g.zh)}</button>`).join('')}</div>`, { back: dong, c: i => vao('', i) }, 'big') }
+  // hai nút phòng số chỉ hiện khi luật của máy chủ đã cho mở phòng có số
+  let go = ''; function nhap() {
+    go = ''; fx.tap(); dlg('房间号', 'Nhập số phòng', `<div class="sop">${'<span></span>'.repeat(5)}</div><div class="phim">${[1, 2, 3, 4, 5, 6, 7, 8, 9, 0].map(n => `<button class="opt" data-b="s" data-i="${n}"><b>${n}</b>${Z('零一二三四五六七八九'[n])}</button>`).join('')}</div><div class="ac"><button class="btn" data-b="x">Xoá</button><button class="btn g" data-b="y">Vào phòng</button></div>`, { back: dong, s: n => { if (go.length < 5) { go += n; speak('零一二三四五六七八九'[n], sv.hero, .9) } veSo() }, x: () => { go = go.slice(0, -1); fx.tap(); veSo() }, y: () => { if (!MA.test(go)) return toast(go.length < 5 ? 'Số phòng có 5 chữ số.' : 'Không có phòng này. Số phòng bắt đầu bằng 1 đến 5.'); vao(go) } }, 'mid');
+  }
+  const veSo = () => $$('.sop span').forEach((e, i) => e.textContent = go[i] || '');
+  addEventListener('keydown', e => { if (!$('.sop') || e.ctrlKey || e.metaKey) return; if (/^\d$/.test(e.key)) { go = (go + e.key).slice(0, 5); veSo() } else if (e.key === 'Backspace') { go = go.slice(0, -1); veSo() } else if (e.key === 'Enter' && go.length === 5) { e.preventDefault(); $('.md [data-b=y]')?.click() } });
+  const loi = e => { console.warn('chung', e); if (!net && !dang) return; dang = 0; raPhong(); if (X.v !== 'chung') return; sanh(); bao('<p>Chưa vào được phòng. Hãy kiểm tra mạng rồi thử lại sau.</p>') };
+  // p: mã phòng có sẵn; không có p thì tạo phòng mới cho trò g
+  async function vao(p, g) {
+    if (dang) return; dang = 1; const lan = vao.n = (vao.n || 0) + 1, con = () => dang && lan === vao.n && X.v === 'chung', thoi = (h, zh, vi) => { dang = 0; clearTimeout(hen); bao(h, zh, vi) }; fx.tap(); dlg(...TEN, '<p>Đang vào phòng…</p>', {}); const hen = setTimeout(() => con() && loi('qua lau'), 15000), tm = !p;
     try {
-      const N = await (window.CHUNG_NET || netFirebase)(A.luu()); if (!dang) return; const moc = N.now() - 150000; let p = ''; for (let i = 1; i <= Q.PHONG && !p; i++) if ((await N.dem('p' + i)).filter(d => d.l > moc).length < Q.MAX) p = 'p' + i;
-      if (!dang) return; if (!p) { dang = 0; clearTimeout(hen); return dlg('客满了', 'Hết chỗ', '<p>Các phòng đang kín người. Lát nữa bạn quay lại nhé.</p><button class="btn g w" data-b="ok">Được</button>', { ok: () => { undlg(); fx.tap() } }) }
-      net = N; phong = p; ng = {}; don = {}; xong = {}; chay = {}; S = {}; cuoi = ''; cur = null; khoa = 0; mangOk = true; me = { t: ten(), d: maDang(), g: sv.hero === 'm' ? 'm' : 'f', x: Math.round((.25 + Math.random() * .5) * 100) / 100, y: Math.round(Math.random() * 100) / 100 }; vaoLuc = N.now();
-      await N.vao(p, { ...me }, { nguoi, don: d => { don = d || {}; ve() }, loi, mang: c => { mangOk = c; const e = $('.mg'); if (e) e.hidden = c }, tu: () => doan(soVong()) }); clearTimeout(hen); if (!dang) { N.ra(); return } dang = 0; canh(); N.don(K(soVong() - 1) - 1);
-    } catch (e) { clearTimeout(hen); loi(e) }
+      const N = await mang(); if (!con()) return;
+      if (tm) { for (let i = 0; i < 6 && !p; i++) { const q = String((g + 1) * 10000 + Math.floor(Math.random() * 10000)); if (!songO(await N.dem(q))) p = q } }
+      else if (p[0] === 'p') { const goc = p; p = ''; for (const d of ['', 1, 2, 3]) { let n = Q.MAX; try { n = songO(await N.dem(goc + d)) } catch (e) { if (d === '') throw e } if (n < Q.MAX) { p = goc + d; break } } }
+      else { const n = songO(await N.dem(p)); if (!con()) return; if (!n) return thoi(`<p>Phòng <b>${p}</b> không có ai. Bạn xem lại số phòng, hoặc nhờ người tạo mở lại phòng nhé.</p>`, '没有人', 'Phòng trống'); if (n >= Q.MAX) p = '' }
+      if (!con()) return; if (!p) return thoi(`<p>Phòng đã đủ ${Q.MAX} người. Lát nữa bạn quay lại, hoặc tự tạo phòng mới nhé.</p>`, '客满了', 'Hết chỗ');
+      net = N; ng = {}; don = {}; xong = {}; chay = {}; S = {}; cuoi = ''; cur = null; khoa = 0; mangOk = true; me = { t: ten(), d: maDang(), g: sv.hero === 'm' ? 'm' : 'f', x: Math.round((.25 + Math.random() * .5) * 100) / 100, y: Math.round(Math.random() * 100) / 100 }; vaoLuc = N.now();
+      await N.vao(p, { ...me }, { nguoi, don: d => { don = d || {}; ve() }, loi, mang: c => { mangOk = c; const e = $('.mg'); if (e) e.hidden = c }, tu: () => doan(soVong()) }); clearTimeout(hen); if (!con()) { N.ra(); return } dang = 0; phong = p; canh(); N.don(K(soVong() - 1) - 1); if (tm) xemSo(1);
+    } catch (e) { clearTimeout(hen); if (lan !== vao.n) return; if (/^\d/.test(p) || tm) if (/permission/i.test(e.message || '')) { net = null; return thoi('<p>Phòng có số chưa mở. Bạn chọn một cửa trong sảnh để chơi trước nhé.</p>') } loi(e) }
   }
-  function thoat() { clearInterval(tick); if (net) try { net.ra() } catch (e) {} net = null; ng = {}; cur = null }
+  const soPh = () => /^\d/.test(phong) ? phong : '';
+  function xemSo(moi) { fx.tap(); dlg('房间号', moi ? 'Phòng đã mở' : 'Số phòng', `<div class="sop">${[...phong].map(n => `<span>${n}</span>`).join('')}</div><p class="tc">${[...phong].map(n => Z('零一二三四五六七八九'[n])).join(' ')}</p><p>Bạn bè vào khu vui chơi, bấm “Nhập số phòng” rồi gõ số này. Phòng mở khi còn người ở trong.</p><div class="ac"><button class="btn" data-b="ok">Vào chơi</button><button class="btn g" data-b="m">Gửi lời mời</button></div>`, { back: dong, ok: dong, m: () => { undlg(); ru() } }) }
+  // hàng nút trên cùng
+  const dau = () => `<div class="l"><span class="pill" id="pm"><i class="zh">元</i>${sv.money}</span>${phong ? `<span class="pill">${Object.keys(ng).length}/${Q.MAX} người</span>${soPh() ? `<button class="pill" data-b="so">Phòng ${phong}</button>` : ''}<span class="pill star tro0">${nhan()}</span>` : `<span class="pill star">${Z(TEN[0])} ${TEN[1]}</span>`}</div><div class="r"><button class="pill rd" data-b="mu" aria-pressed="${sv.mus !== false}" aria-label="Nhạc nền">♪</button></div><button class="pill x" data-b="back">${Z('回去')} Quay lại</button>`;
 
   /* ---- trong phòng ---- */
   function canh() {
-    X.set('chung'); vw.innerHTML = `<div class="wl"></div><div class="fl"></div><div class="o0" hidden><span>${Z('对')} Đúng</span><span>${Z('不对')} Sai</span></div><div class="shs cs0"></div><div class="dhg"></div><div class="bc"></div><div class="tg"><i></i></div><div class="mg" hidden>Mất mạng, đang nối lại…</div><div class="san"></div><button class="btn y noi0" data-b="noi">${Z('说')} Nói</button><button class="btn moi0" data-b="ru">Mời bạn</button>`;
+    X.set('chung'); vw.innerHTML = `<div class="wl"></div><div class="fl"></div><div class="o0" hidden><span>${Z('对')} Đúng</span><span>${Z('不对')} Sai</span></div><div class="shs cs0"></div><div class="dhg"></div><div class="bc"></div><div class="tg"><i></i></div><div class="mg" hidden>Mất mạng, đang nối lại…</div><div class="san"></div><button class="btn y noi0" data-b="noi">${Z('说')} Nói</button><button class="btn moi0" data-b="ru">Mời bạn</button>`; clearInterval(dems);
     bind(vw, { noi: noi0, ru }); $('.fl').onclick = $('.san').onclick = $('.o0').onclick = e => { if (e.target.closest('.ch')) return; const r = $('.fl').getBoundingClientRect(), k = X.k, a = X.rot ? (e.clientY - r.top) / k : (e.clientX - r.left) / k, b = X.rot ? (r.right - e.clientX) / k : (e.clientY - r.top) / k; di((a - 60) / (X.sw - 120), b / $('.fl').offsetHeight) };
     nguoi(ngc); clearInterval(tick); tick = setInterval(nhip, 250); nhip(); X.speak('大家好！', sv.hero, .9);
-    if (Object.keys(ng).length < 2) toast('Phòng đang chỉ có bạn. Bạn vẫn bán được, hoặc bấm “Mời bạn” để rủ thêm người.');
+    if (Object.keys(ng).length < 2) toast('Phòng đang chỉ có bạn. Bạn vẫn chơi được, hoặc bấm “Mời bạn” để rủ thêm người.');
   }
   let ngc = {};
   function nguoi(all) {
@@ -107,7 +135,7 @@ window.makeChung = X => {
   function cham(u) { const c = ng[u]; if (!c) return; if (u === net.uid) { V.act(c.el, 'jump'); return fx.tap() } V.act(c.el, 'jump'); V.hearts(c.el, 3); if (c.cau != null) { const q = CAUNOI[c.cau]; X.speak(q[0], c.d.g, .85); return toast(`${Z(c.d.t)}: ${Z(q[0])} ${q[1]} ${q[2]}`, 1) } gui(1); toast(`Bạn chào ${Z(c.d.t)}.`, 1) }
   let nl = 0; function gui(i) { const t = Date.now(); if (!net || t - nl < 1500) return; nl = t; bong(ng[net.uid], i); X.speak(CAUNOI[i][0], sv.hero, .9); net.sua({ n: { c: i } }) }
   function noi0() { fx.tap(); dlg('说话', 'Nói với mọi người', `<div class="op c3 rs">${CAUNOI.map((q, i) => `<button class="opt" data-b="c" data-i="${i}">${Z(q[0])}<span class="py">${q[1]}</span><small>${q[2]}</small></button>`).join('')}</div>`, { back: () => { undlg(); fx.tap() }, c: i => { undlg(); gui(i) } }, 'big') }
-  async function ru() { fx.tap(); const url = 'https://iamboo98.github.io/Gameai/', text = 'Vào Cửa hàng chung trong game Ông chủ phố Hán ngữ chơi cùng mình nhé!'; try { if (navigator.share && matchMedia('(pointer:coarse)').matches) return await navigator.share({ text, url }); await navigator.clipboard.writeText(text + ' ' + url); toast('Đã chép lời mời, bạn dán gửi cho bạn bè nhé.', 1) } catch (e) { if (e.name !== 'AbortError') toast('Gửi bạn bè địa chỉ này nhé: iamboo98.github.io/Gameai') } }
+  async function ru() { fx.tap(); const g = G[troMa(phong)], url = 'https://iamboo98.github.io/Gameai/?p=' + (soPh() || phong.slice(0, 2)), text = `Vào chơi ${g.vi} cùng mình trong khu vui chơi của game Ông chủ phố Hán ngữ nhé!${soPh() ? ' Số phòng: ' + phong + '.' : ''}`; try { if (navigator.share && matchMedia('(pointer:coarse)').matches) return await navigator.share({ text, url }); await navigator.clipboard.writeText(text + ' ' + url); toast('Đã chép lời mời, bạn dán gửi cho bạn bè nhé.', 1) } catch (e) { if (e.name !== 'AbortError') toast('Gửi bạn bè địa chỉ này nhé: ' + url.slice(8)) } }
 
   /* ---- các trò chơi ---- */
   const ai1 = u => u === net.uid ? 'Bạn' : ng[u] ? Z(ng[u].d.t) : 'Bạn cùng phòng', chu = u => `<small class="ai${u === net.uid ? ' t' : ''}">${ai1(u)}</small>`, con = () => cur.g.D - (cur.t % cur.g.D), tien = n => { sv.money += n; X.save(); X.top() }, im = () => !$('.mds .md'), noi = (z, g, r) => im() && X.speak(z, g || 'f', r || [.7, .85, 1][sv.lv == null ? 1 : sv.lv]);
@@ -171,14 +199,12 @@ window.makeChung = X => {
       const c = cauChay(cur.r, e), lo = con() < 2200, tr = me.x < .5; if (lo && !S.x && S.t0) { S.x = 1; const m = chay[cur.r] || (chay[cur.r] = {}); let a = 0, b = 0; Object.keys(ng).forEach(u => { const x = u === net.uid ? me.x : ng[u].d.x; b++; if (x < .5 === c.d) { a++; m[u] = (m[u] || 0) + 1; V.act(ng[u].el, 'jump') } }); if (tr === c.d) { fx.ok(); X.learn(c.x[0], 1); tien(3); toast(`Đúng rồi, ${c.that}. +3 元${b > 1 ? ` (${a}/${b} người đúng)` : ''}`, 1) } else { fx.no(); X.learn(c.x[0], 0); toast(`Chưa đúng, ${c.that}.`) } } if (!lo) S.t0 = 1;
       $('.o0').className = 'o0' + (lo ? c.d ? ' d' : ' s' : ''); dat($('.bc'), `<div class="ch0"><span class="n${c.n}">${pic(c.x[0]).repeat(c.n)}</span><div><b class="zh to">${c.zh}</b>${sv.lv > 1 && !lo ? '' : `<div class="py">${c.py}</div>`}${lo ? `<div>${c.vi}</div><b class="${c.d ? 'dd' : 'ss'}">${c.d ? Z('对') + ' Đúng' : Z('不对') + ' Sai'}</b>` : `<div class="hd">Bạn đang đứng bên <b class="${tr ? 'dd' : 'ss'}">${tr ? Z('对') + ' Đúng' : Z('不对') + ' Sai'}</b></div>`}</div><button class="btn" data-b="n" aria-label="Nghe lại">${SPK}</button></div>`, { n: () => X.speak(c.zh, 'f', .75) });
     } };
-  const G = [BAN, DO, GHEP, THE, CHAY], luaChon = r => [r % 5, (r + 2) % 5, (r + 3) % 5];
-  // trò của vòng r: ai bấm sớm nhất trong lúc nghỉ của vòng trước thì được chọn, không ai chọn thì lấy trò đầu
-  const chonBoi = r => [0, 1, 2].map(i => ({ i, u: ai(K(r) - 1, i, V1(r) - 21000, V1(r) - 3000), l: don[K(r) - 1] && don[K(r) - 1][i] && don[K(r) - 1][i].l })).filter(x => x.u).sort((a, b) => a.l - b.l || a.i - b.i)[0], tro = r => { const c = chonBoi(r); return G[luaChon(r)[c ? c.i : 0]] };
+  const G = [BAN, DO, GHEP, THE, CHAY];
   // chỉ vẽ lại khi có gì thay đổi
   function dat(el, h, f) { if (el.h0 === h) return; el.h0 = h; el.innerHTML = h; bind(el, f || {}) }
   function nhip() {
-    if (!net || X.v !== 'chung') return; if (document.hidden) { if (!nhip.h) nhip.h = Date.now(); else if (Date.now() - nhip.h > 60000) { nhip.h = 0; X.home('chung'); toast('Bạn rời phòng vì đã chuyển sang việc khác một lúc.') } return } nhip.h = 0;
-    const r = soVong(), t = net.now() - V1(r) - Q.MO; if (!cur || cur.r !== r) { const cu = cur; cur = { r, g: tro(r), t, ph: -1, e: -1 }; if (cu) { net.vong(doan(r)); net.don(K(r - 1) - 1) } } cur.t = t; const g = tro(r); if (g !== cur.g) { cur.g = g; cuoi = '' }
+    if (!net || !phong || X.v !== 'chung') return; if (document.hidden) { if (!nhip.h) nhip.h = Date.now(); else if (Date.now() - nhip.h > 60000) { nhip.h = 0; X.home('chung'); toast('Bạn rời phòng vì đã chuyển sang việc khác một lúc.') } return } nhip.h = 0;
+    const r = soVong(), t = net.now() - V1(r) - Q.MO; if (!cur || cur.r !== r) { const cu = cur; cur = { r, g: G[troMa(phong)], t, ph: -1, e: -1 }; if (cu) { net.vong(doan(r)); net.don(K(r - 1) - 1) } } cur.t = t; const g = cur.g;
     const ph = t < 0 ? 0 : t < Q.CHOI ? 1 : 2, e = ph === 1 ? Math.floor(t / g.D) : -1, k = r + g.id + ph + '.' + e, tg = $('.tg i');
     if (k !== cuoi) { const cu = cur; if (cu.ph === 1 && cu.e >= 0 && cu.e !== e && g.het) g.het(cu.e); cuoi = k; cur.ph = ph; cur.e = e; S = {}; khoa = 0; vw.classList.toggle('t-ban', g === BAN && ph === 1); $('.o0').hidden = !(g === CHAY && ph === 1); $('.bc').hidden = g === BAN && ph === 1; if (ph === 0) noi(g.zh, 'f', .85); ve(); X.top(); if (ph === 1) g.mo(e); if (ph === 2) ketThuc() } else if (ph === 1 && (g === CHAY || g === DO)) ve();
     if (tg) tg.style.width = (ph === 0 ? -t / Q.MO : ph === 1 ? con() / g.D : (Q.V - Q.MO - t) / (Q.V - Q.MO - Q.CHOI)) * 100 + '%';
@@ -187,9 +213,9 @@ window.makeChung = X => {
   function ve() {
     if (!net || !cur || cur.ph < 0 || X.v !== 'chung') return; const g = cur.g; if (cur.ph === 1) { g.ve(cur.e); if ($('.tro0') && $('.tro0').textContent !== nhan()) X.top(); return }
     if (cur.ph === 0) return dat($('.bc'), `<div class="gt">${pic(g.ic)}<div><h3>${Z(g.zh)} ${g.vi}</h3><div class="py">${g.py}</div><p>${g.luat}</p><p class="hn">Mục tiêu: ${g.dich}.</p></div></div>`);
-    const b = bang(), c = chonBoi(cur.r + 1), o = luaChon(cur.r + 1); dat($('.bc'), `<div class="kq"><div><h3>Kết quả: ${g.vi}</h3>${b.length ? `<ol>${b.slice(0, 5).map(([u, n]) => `<li${u === net.uid ? ' class="t"' : ''}>${ai1(u)} <b>${n} ${g.don}</b></li>`).join('')}</ol>` : '<p>Vòng này chưa ai có điểm.</p>'}${S.th ? `<p class="gn">Bạn được thưởng ${S.th} 元!</p>` : ''}</div><div><h3>${c ? `${ai1(c.u)} đã chọn ${G[o[c.i]].vi}` : 'Chọn trò tiếp theo'}</h3><div class="ct0">${o.map((x, i) => `<button class="opt${c && c.i === i ? ' ok' : ''}" data-b="c" data-i="${i}"${c ? ' disabled' : ''}>${pic(G[x].ic)}<b>${G[x].vi}</b>${Z(G[x].zh)}</button>`).join('')}</div></div></div>`, { c: async i => { const con = Q.V - Q.MO - cur.t; if (chonBoi(cur.r + 1) || con < 3000) return toast('Sắp vào trò mới rồi.'); fx.tap(); await net.lay(K(cur.r + 1) - 1, i) } });
+    const b = bang(); dat($('.bc'), `<div class="kq"><div><h3>Kết quả: ${g.vi}</h3>${b.length ? `<ol>${b.slice(0, 5).map(([u, n]) => `<li${u === net.uid ? ' class="t"' : ''}>${ai1(u)} <b>${n} ${g.don}</b></li>`).join('')}</ol>` : '<p>Vòng này chưa ai có điểm.</p>'}</div><div>${pic(g.ic)}${S.th ? `<p class="gn">Bạn được thưởng ${S.th} 元!</p>` : `<p class="hn">Mục tiêu: ${g.dich}.</p>`}<p>Vòng mới sắp bắt đầu. Muốn chơi trò khác thì bấm “Quay lại”.</p></div></div>`);
   }
   function ketThuc() { const b = bang(), h = b.findIndex(x => x[0] === net.uid); if (h < 0 || (sv.chung && sv.chung.v === cur.r)) return; const d = cur.g.dat(b[h][1], h), n = d === true ? 40 : d || 0; if (!n) return; sv.chung = { v: cur.r }; S.th = n; X.xp(20); tien(n); V.confetti(120); fx.win(); V.praise('太好了！', 'Tài hǎo le!', `Thưởng ${n} 元`); ve() }
   const nhan = () => net && cur && cur.ph === 1 ? cur.g.vi + ' ' + cur.g.nhan() : cur ? cur.g.vi : '';
-  return { moi, thoat, fit: () => { Object.values(ng).forEach(c => { c.el.style.left = px(c.d.x) + 'px'; c.el.style.bottom = py(c.d.y) + 'px' }) }, get so() { return Object.keys(ng).length }, get nhan() { return nhan() }, get net() { return net }, get cur() { return cur }, get me() { return me }, G, di, gui, donHang, cauDo, cauGhep, banThe, cauChay, giaiDang };
+  return { moi, coMoi, thoat, lui, dau, xemSo, fit: () => { const m = !phong && $('.san .ch'); if (m) { m.style.left = X.sw / 2 + 'px'; m.style.bottom = py(.5) + 'px' } Object.values(ng).forEach(c => { c.el.style.left = px(c.d.x) + 'px'; c.el.style.bottom = py(c.d.y) + 'px' }) }, get phong() { return phong }, get nhan() { return nhan() }, get so() { return Object.keys(ng).length }, get net() { return net }, get cur() { return cur }, get me() { return me }, G, di, gui, donHang, cauDo, cauGhep, banThe, cauChay, giaiDang };
 };
