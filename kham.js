@@ -76,7 +76,7 @@ window.makeKham = X => {
     W.lop = [['far', .22], ['mid', .55], ['main', 1], ['front', 1.35]]; vw.innerHTML = `${K.defs}<div class="kp-tg" style="background:linear-gradient(${c.sky[0]},${c.sky[1]} 52%,${c.sky[2]} 78%)">${lop('far', c.far, c.w)}${o.giua || lop('mid', c.mid, c.w)}${lop('main', c.main, c.w)}${lop('front', c.front, c.w * 1.35)}</div><div class="kp-loi" hidden></div><button class="kp-chi" hidden aria-label="Đi tiếp">➜</button><div class="kp-viec" hidden></div><div class="kp-khay" hidden></div>`;
     W.lop = W.lop.map(([n, f]) => [$('.kp-l.' + n), f]).filter(a => a[0]); them('me', toi(), W.hx, { y: W.y0 }); if (c.tinh) $('.kp-tg').classList.add('tinh');
     if (o.thay !== 0) S.d.thay.forEach((t, i) => { diem('t' + i, t[0], t[1], 46, 46, `<i class="kp-sao${S.d.tuMoi && !t[5] ? ' cham' : ''}${(kv()[S.d.id] || 0) >> i & 1 ? ' da' : ''}">${S.d.tuMoi && !t[5] ? '' : '✦'}</i>${S.d.tuMoi ? `<b class="kp-nhan zh"${(kv()[S.d.id] || 0) >> i & 1 ? '' : ' hidden'}>${t[2]}</b>` : ''}`, 'tv') });
-    const tg = $('.kp-tg'); tg.onclick = e => { if (!W || W.khoa) return; const h = e.target.closest('[data-h]'); if (h && h.dataset.h !== 'me') return cham1(h.dataset.h); if (c.tinh || W.giua) return; const r = tg.getBoundingClientRect(), px = X.rot ? (e.clientY - r.top) / X.k : (e.clientX - r.left) / X.k; fx.tap(); di(px / W.z + W.cam) };
+    const tg = $('.kp-tg'); tg.onclick = e => { if (!W || W.khoa || W.ep) return; const h = e.target.closest('[data-h]'); if (h && h.dataset.h !== 'me') return cham1(h.dataset.h); if (c.tinh || W.giua) return; const r = tg.getBoundingClientRect(), px = X.rot ? (e.clientY - r.top) / X.k : (e.clientX - r.left) / X.k; fx.tap(); di(px / W.z + W.cam) };
     co(); X.top(); W.cam = camDich(); W.camy = camYDich(); let t0 = performance.now(); const ww = W; ve(0); requestAnimationFrame(function f(t) { if (W !== ww || X.v !== 'kham') return; const dt = Math.min(.05, Math.max(0, (t - t0) / 1000)); t0 = t; ve(dt); requestAnimationFrame(f) });
   }
   // đặt cỡ thế giới theo màn hình
@@ -98,7 +98,7 @@ window.makeKham = X => {
   function di(x, f) { W.tx = kep(x, 50, W.c.w - 50); W.vao = f || null }
   // chạm vào người hoặc vật: đi tới nơi rồi mới tính
   function cham1(id) {
-    const n = W.nv[id]; if (!n || n.tat) return; fx.tap(); const s = W, f = () => { if (W !== s) return; if (n.nguoi) { huong(W.nv.me, n.x - W.hx); if (!n.yen) huong(n, W.hx - n.x) } if (W.doi && W.doi.ids.includes(id)) { const r = W.doi.r; W.doi = null; r(id) } else if (/^t\d+$/.test(id)) khamPha(+id.slice(1)); else if (n.lam) n.lam(); else if (n.nguoi) { V.act(n.el, 'wave', 1200); if (NG[id]) X.speak('你好！', NG[id][1], .9) } };
+    const n = W.nv[id]; if (!n || n.tat || W.ep) return; fx.tap(); const s = W, f = () => { if (W !== s) return; if (n.nguoi) { huong(W.nv.me, n.x - W.hx); if (!n.yen) huong(n, W.hx - n.x) } if (W.doi && W.doi.ids.includes(id)) { const r = W.doi.r; W.doi = null; r(id) } else if (/^t\d+$/.test(id)) khamPha(+id.slice(1)); else if (n.lam) n.lam(); else if (n.nguoi) { V.act(n.el, 'wave', 1200); if (NG[id]) X.speak('你好！', NG[id][1], .9) } };
     if (W.c.tinh || W.giua) return f(); const lech = n.nguoi ? 94 : n.canh || 0, q = lech ? n.x + (W.hx < n.x ? -lech : lech) : n.x; Math.abs(q - W.hx) < 6 || lech && Math.abs(n.x - W.hx) < lech + 8 && Math.abs(n.x - W.hx) > 40 ? f() : di(q, f);
   }
   // ghi nhận đã thấy điều thứ i; trả về true nếu là lần đầu
@@ -111,7 +111,7 @@ window.makeKham = X => {
   }
   // chỉ trả lời khi người chơi vẫn đang ở lượt này
   const giu = f => { const l = luot; return new Promise(r => f(v => { if (l === luot && S && X.v === 'kham') r(v) })) }, cho = ms => giu(r => setTimeout(r, ms));
-  const denX = (x, nhanh) => giu(r => { W.nhanh = nhanh; di(x, () => { if (W) W.nhanh = 0; r() }) });
+  const denX = (x, nhanh) => giu(r => { W.nhanh = nhanh; W.ep = 1; di(x, () => { if (W) W.nhanh = W.ep = 0; r() }) });
   // chờ người chơi chạm một trong các mã; to: làm nổi bật, muc: mũi tên chỉ đường khi khuất màn hình
   function cham(ids, o = {}) { ids = [].concat(ids); const b_ = W.theo && W.nv[W.theo]; if (b_) b_.el.style.pointerEvents = ids.includes(W.theo) ? '' : 'none'; W.muc = o.muc === undefined ? (ids.length === 1 ? ids[0] : null) : o.muc; $$('.kp-nv .can').forEach(e => e.classList.remove('can')); if (o.to !== 0) ids.forEach(i => W.nv[i] && W.nv[i].el.classList.add('can')); S.cho = { ids, dap: o.dap }; const g = $('.kp-chi'); g.onclick = () => W.muc && cham1(W.muc); return giu(r => W.doi = { ids, r: v => { W.muc = null; $$('.kp-nv .can').forEach(e => e.classList.remove('can')); r(v) } }) }
   function viec(t) { const e = $('.kp-viec'); if (!e) return; e.hidden = !t; e.innerHTML = t ? `<i>!</i><span>${t}</span>` : '' }
@@ -265,6 +265,10 @@ window.makeKham = X => {
   async function nho_(m, o, chon, dap, vi, saiNoi, o2 = {}) { loi(m, o, { tiep: 0, do_: 1 }); viec(vi); for (;;) { const c = await cham(chon, { dap, to: 0, ...o2 }); if (c === dap) { tat(); viec(); return c } sai(saiNoi(c), W.nv[c].el); noi(o, m) } }
   // ngựa chạy ngang cảnh
   function ngua(x0, x1, ms = 2600, y = 350) { const n = diem('ngua', x0, y, 170, 140, K.ngua(), 'kp-ngua' + (x1 < x0 ? ' lt' : '')); n.tat = 1; const t0 = performance.now(), w = W; fx.tap(); return giu(r => { const f = () => { if (W !== w) return; const t = Math.min(1, (performance.now() - t0) / ms); n.x = x0 + (x1 - x0) * t; dat(n); if (t < 1) requestAnimationFrame(f); else { xoa('ngua'); r() } }; requestAnimationFrame(f) }) }
+  // câu đề nằm ở khay dưới, dùng khi bóng thoại che mất cảnh
+  function the(o, m, so = '') { let vi = 0; const v = () => khay(`<div class="kp-h"><button class="btn" data-b="n" aria-label="Nghe lại">${SPK}</button><div class="kz"><b class="zh">${o.zh}</b>${nho() && !vi ? '' : `<div class="py">${o.py}</div>`}${vi ? `<div class="vi">${o.vi}</div>` : ''}</div>${so ? `<b>${so}</b>` : ''}${vi ? '' : '<button class="btn" data-b="vi">Nghĩa</button>'}<button class="btn" data-b="ct">Cấu trúc</button></div>`, { n: () => noi(o, m, .7), vi: () => { vi = 1; S.goi++; fx.tap(); v() }, ct: () => giai(o) }, 'st1'); v(); noi(o, m) }
+  // chọn một trong các nút ở khay cho tới khi đúng
+  async function chonN(ds, dap, saiNoi, cls = '') { for (;;) { const c = await giu(r => { khay(`<div class="kp-an ${cls}">${ds.map((h, i) => `<button class="btn" data-b="n${i}">${h}</button>`).join('')}</div>`, Object.fromEntries(ds.map((_, i) => ['n' + i, () => { S.cho = null; r(i) }])), 'st1'); S.cho = { bam: `.kp-khay [data-b=n${dap}]` } }); if (c === dap) { khay(); return c } saiNoi(c) } }
   // trượt một nhân vật hoặc đồ vật tới x (và y)
   function truot(n, x, ms = 900, y = n.y) { const x0 = n.x, y0 = n.y, t0 = performance.now(), w = W; return giu(r => { const f = () => { if (W !== w) return; const t = Math.min(1, (performance.now() - t0) / ms); n.x = x0 + (x - x0) * t; n.y = y0 + (y - y0) * t; dat(n); if (t < 1) requestAnimationFrame(f); else r() }; requestAnimationFrame(f) }) }
   // chớp máy ảnh và tấm ảnh bay lên
@@ -286,7 +290,7 @@ window.makeKham = X => {
   }
   function fit() { if (X.v !== 'kham') return; if (man === 'tp') moCua(); else if (man === 'bk') thanhPho(); else if (W) { co(); W.cl = 0; W.cam = camDich() } }
   Object.assign(TP[0], { cau: CAU, het: 'Bạn là hảo hán!' }); Object.assign(DI[0], { xa: 530 }); DI[1].xa = 1950; DI[2].xa = 1400; DI[3].xa = 330; DI[4].xa = 2300;
-  const E = { X, K, Z, V, fx, sv, NG, SO, TP, D, rnd, tron, hoa, nho, toi, pic, SPK, bind, toast, $, $$, canh, them, diem, xoa, dat, huong, di, denX, cho, giu, cham, viec, loi, noi, tat, khay, bang, dung, sai, ghep, o1, F1, man1, locMoi, noiNhau, nho_, ngua, truot, chup, ghiThay, theTu, tocDo, kv, get S() { return S }, get W() { return W } };
+  const E = { X, K, Z, V, fx, sv, NG, SO, TP, D, rnd, tron, hoa, nho, toi, pic, SPK, bind, toast, $, $$, canh, them, diem, xoa, dat, huong, di, denX, cho, giu, cham, viec, loi, noi, tat, khay, bang, dung, sai, ghep, o1, F1, man1, locMoi, noiNhau, nho_, ngua, truot, the, chonN, chup, ghiThay, theTu, tocDo, kv, get S() { return S }, get W() { return W } };
   (window.khamTP || []).forEach(f => { const t = f(E), q = TP.find(x => x.id === t.id); Object.assign(NG, t.NG); Object.assign(KB, t.KB); Object.assign(LOI, t.LOI); Object.assign(DE, t.DE); delete t.NG; delete t.KB; delete t.LOI; delete t.DE; Object.assign(q, t) });
   return { mo: moCua, bacKinh: () => { tp = 0; thanhPho() }, thanhPho: i => { tp = i; thanhPho() }, toiTP, tau, vao, lui, dau, fit, DI, TP, LOI, DE, NG, di: x => di(x), cham1, get S() { return S }, get W() { return W }, get man() { return man } };
 };
