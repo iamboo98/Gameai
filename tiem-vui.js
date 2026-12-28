@@ -1,4 +1,4 @@
-// Hiệu ứng vui: nhạc nền tự soạn, hàng và tiền bay, pháo giấy, chữ khen, bóng nói.
+// Hiệu ứng vui: hàng và tiền bay, pháo giấy, chữ khen, bóng nói.
 window.makeVui = (root, sv, pt) => {
   const calm = matchMedia('(prefers-reduced-motion:reduce)').matches, rnd = n => Math.floor(Math.random() * n);
   const box = e => { const r = e.getBoundingClientRect(); return [...pt(r.left + r.width / 2, r.top + r.height / 2), e.offsetWidth || 40] };
@@ -21,17 +21,8 @@ window.makeVui = (root, sv, pt) => {
     // cử động một lần: jump, wave, no, nod
     act(e, name, ms = 700) { if (!e) return; e.classList.remove(name); void e.offsetWidth; e.classList.add(name); clearTimeout(e['_' + name]); e['_' + name] = setTimeout(() => e.classList.remove(name), ms) }
   };
-  /* nhạc: giai điệu ngũ cung tự soạn, 4 câu x 16 nốt móc đơn; số là bậc trong thang âm, -1 là nghỉ */
-  let ax, out, timer, at = 0, k = 0; const SC = [0, 2, 4, 7, 9], hz = (n, b = 293.66) => b * 2 ** ((SC[((n % 5) + 5) % 5] + 12 * Math.floor(n / 5)) / 12);
-  const MEL = [[4, -1, 5, 4, 2, -1, 4, -1, 1, 2, 4, 2, 1, -1, 0, -1], [2, -1, 4, 5, 7, -1, 5, 4, 5, -1, -1, 4, 2, -1, -1, -1], [7, -1, 7, 5, 4, -1, 5, 7, 9, 7, 5, 4, 5, -1, 4, -1], [2, 4, 2, 1, 0, -1, 1, 2, 4, -1, 2, 1, 0, -1, -1, -1]], BAS = [[0, 3], [1, 3], [2, 4], [0, 3]];
-  const tone = (f, t, d, g, w) => { const o = ax.createOscillator(), a = ax.createGain(); o.type = w; o.frequency.value = f; a.gain.setValueAtTime(0, t); a.gain.linearRampToValueAtTime(g, t + .008); a.gain.exponentialRampToValueAtTime(.0001, t + d); o.connect(a).connect(out); o.start(t); o.stop(t + d + .02) };
-  const beat = () => { if (!ax || document.hidden) return; if (at < ax.currentTime) at = ax.currentTime + .05; while (at < ax.currentTime + .5) { const q = Math.floor(k / 16) % 4, i = k % 16, n = MEL[q][i]; if (n >= 0) { tone(hz(n), at, .5, .5, 'triangle'); tone(hz(n) * 2, at, .22, .12, 'sine') } if (i % 4 === 0) tone(hz(BAS[q][i % 8 ? 1 : 0], 73.42), at, .5, .55, 'sine'); if (i % 4 === 2) tone(1150, at, .035, .16, 'square'); at += .19; k++ } };
-  const vol = (g, t = .15) => out && out.gain.setTargetAtTime(g, ax.currentTime, t);
-  V.play = () => { if (sv.mus === false || timer) return; try { if (!ax) { ax = new (window.AudioContext || webkitAudioContext)(); out = ax.createGain(); out.gain.value = .07; out.connect(ax.destination) } if (ax.state === 'suspended') ax.resume(); at = 0; vol(.07); timer = setInterval(beat, 180); beat() } catch (e) {} };
-  V.stop = () => { clearInterval(timer); timer = 0; if (ax) vol(0, .05) };
-  let dk; V.duck = ms => { if (!ax || !timer) return; vol(.018, .05); clearTimeout(dk); dk = setTimeout(() => timer && vol(.07, .3), ms) };
+  const N = V.N = makeNhac(sv); V.play = N.play; V.stop = N.stop; V.duck = N.duck;
   /* tiếng nền theo giờ thật: ban ngày chim hót, ban đêm dế kêu */
-  const keu = (f0, f1, t, d, g) => { const o = ax.createOscillator(), a = ax.createGain(); o.frequency.setValueAtTime(f0, t); o.frequency.exponentialRampToValueAtTime(f1, t + d); a.gain.setValueAtTime(0, t); a.gain.linearRampToValueAtTime(g, t + d * .2); a.gain.exponentialRampToValueAtTime(.0001, t + d); o.connect(a).connect(out); o.start(t); o.stop(t + d + .02) };
-  setInterval(() => { if (!timer || !ax || document.hidden || Math.random() < .35) return; const t = ax.currentTime + .05; if (gio().dem) for (let i = 0; i < 9; i++) keu(4300, 4250, t + i * .055 + Math.floor(i / 3) * .16, .04, .16); else { const f = 2300 + rnd(900); for (let i = 0; i < 2 + rnd(3); i++) keu(f, f * (i % 2 ? .8 : 1.3), t + i * .16, .11, .2) } }, 3500);
+  setInterval(() => { if (!N.on || document.hidden || Math.random() < .35) return; const keu = N.keu, t = N.ax.currentTime + .05; if (gio().dem) for (let i = 0; i < 9; i++) keu(4300, 4250, t + i * .055 + Math.floor(i / 3) * .16, .04, .16); else { const f = 2300 + rnd(900); for (let i = 0; i < 2 + rnd(3); i++) keu(f, f * (i % 2 ? .8 : 1.3), t + i * .16, .11, .2) } }, 3500);
   V.calm = calm; return V;
 };

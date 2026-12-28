@@ -131,7 +131,7 @@ window.makeCau = ({ sv, hero }) => {
   function tach(zh) {
     const T = { ...TU }, h = hero(); if (h.zh !== '我') T[h.zh] = [h.py, h.vi, 'n']; const dai = Math.max(...Object.keys(T).map(x => x.length)), ra = [];
     for (let i = 0; i < zh.length;) {
-      if (/[，。！？…、,.!? ]/.test(zh[i])) { i++; continue } let z = '';
+      if (/[，。！？；：…、,.!?; ]/.test(zh[i])) { i++; continue } let z = '';
       for (let d = Math.min(dai, zh.length - i); d > 0; d--) if (T[zh.slice(i, i + d)]) { z = zh.slice(i, i + d); break }
       if (z && !(z.length === 1 && SO.includes(z))) { ra.push([z, ...T[z]]); i += z.length; continue }
       const m = RegExp(`^[${SO}]+`).exec(zh.slice(i)); if (m) { const v = [...m[0]].reduce(([t, d], c) => { const n = '零一二三四五六七八九'.indexOf(c === '两' ? '二' : c); return n >= 0 ? [t, n] : [t + (d || 1) * { 十: 10, 百: 100, 千: 1000 }[c], 0] }, [0, 0]); ra.push([m[0], soPy(m[0]), String(v[0] + v[1]), 's']); i += m[0].length; continue }

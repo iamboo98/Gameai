@@ -108,7 +108,7 @@
           await cho(600); await loi('bing', L.c1);
           const T = tron([0, 2, 4, 5, 6]).slice(0, 3); if (!T.some(i => MON[i][7])) T[1] = 5;
           for (let j = 0; j < 3; j++) {
-            const g = MON[T[j]], H = muonMon(g), xem = {}; let vi = 0; const the = () => khay(`<div class="kp-h"><button class="btn" data-b="n" aria-label="Nghe lại">${E.SPK}</button><div class="kz"><b class="zh">${H.o.zh}</b>${nho() && !vi ? '' : `<div class="py">${H.o.py}</div>`}${vi ? `<div class="vi">${H.o.vi}</div>` : ''}</div>${vi ? '' : '<button class="btn" data-b="vi">Nghĩa</button>'}<button class="btn" data-b="ct">Cấu trúc</button></div>`, { n: () => noi(H.o, 'bing', .7), vi: () => { vi = 1; S().goi++; the() }, ct: () => E.X.giai(H.o) }, 'st1');
+            const g = MON[T[j]], H0 = muonMon(g), H = { ...H0, o: E.doi(H0.o) }, xem = {}; let vi = 0; const the = () => khay(`<div class="kp-h"><button class="btn" data-b="n" aria-label="Nghe lại">${E.SPK}</button><div class="kz"><b class="zh">${H.o.zh}</b>${nho() && !vi ? '' : `<div class="py">${H.o.py}</div>`}${vi ? `<div class="vi">${H.o.vi}</div>` : ''}</div>${vi ? '' : '<button class="btn" data-b="vi">Nghĩa</button>'}<button class="btn" data-b="ct">Cấu trúc</button></div>`, { n: () => noi(H.o, 'bing', .7), vi: () => { vi = 1; S().goi++; the() }, ct: () => E.X.giai(H.o) }, 'st1');
             the(); noi(H.o, 'bing'); if (!j) E.toast('Hỏi từng quầy, rồi mua đúng món Tiểu Binh muốn.');
             for (;;) {
               const k = BAN.indexOf(g), c = await cham(BAN.map((_, i) => 'q' + i), { dap: 'q' + k, to: 0, muc: j || Object.keys(xem).length ? null : 'q0' }), m = BAN[+c.slice(1)]; xem[c] = 1; S().cho = { mua: m === g };
