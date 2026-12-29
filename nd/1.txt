@@ -1,0 +1,205 @@
+@ga|千里:之行:始于:足下|Qiānlǐ zhī xíng, shǐ yú zú xià|Đi nghìn dặm cũng bắt đầu từ một bước chân|Câu của Lão Tử, rất hợp để mở đầu một chuyến đi dài.
+#796,128,300|钟楼
+a|它 很 高 ， 上面 有 一 个 钟 。|Nó rất cao, trên đó có một cái đồng hồ.
+b|怕 迟到 的 人 都 会 抬头 看看 它 。|Ai sợ muộn cũng ngẩng đầu nhìn nó.
+c|它 日夜 不停 地 走 ， 却 从来 没有 离开 过 车站 。|Nó đi không ngừng ngày đêm mà chưa từng rời khỏi nhà ga.
+1|这 是 北京 站 。 现在 {八 点/人/水} 。|Đây là ga Bắc Kinh. Bây giờ là 8 giờ.
+2|北京 站 有 两 个 钟楼 ， 坐 火车 的 人 都 看 {时间/颜色/名字} 。|Ga Bắc Kinh có hai tháp đồng hồ, người đi tàu đều xem giờ ở đó.
+3|北京 站 是 1959 年 建 的 。 那 时候 很 多 人 没有 {手表/帽子/雨伞} ， 所以 钟楼 很 重要 。|Ga Bắc Kinh xây năm 1959. Hồi đó nhiều người không có đồng hồ đeo tay nên tháp đồng hồ rất quan trọng.
+4|北京 站 建成 于 1959 年 ， 只 用 了 七 个 多 月 。 两 座 钟楼 的 黄色 屋顶 是 {传统/流行/随便} 的 中国 样子 。|Ga Bắc Kinh xây xong năm 1959, chỉ mất hơn bảy tháng. Mái vàng của hai tháp đồng hồ mang dáng Trung Hoa truyền thống.
+5|这 座 车站 把 传统 的 琉璃瓦 屋顶 和 现代 的 候车 大厅 {结合/分开/取消} 在 一起 ， 成 了 几 代 人 对 北京 的 第一 印象 。|Nhà ga này kết hợp mái ngói lưu ly truyền thống với sảnh chờ hiện đại, trở thành ấn tượng đầu tiên về Bắc Kinh của mấy thế hệ.
+6|对 许多 离乡 打拼 的 人 来说 ， 钟楼 的 {轮廓/噪音/租金} 一 出现 ， 就 意味着 新 生活 的 开端 。 时光 流逝 ， 车站 早已 不是 最 繁忙 的 ， 却 承载 着 一 代 人 的 记忆 。|Với nhiều người xa quê lập nghiệp, bóng dáng tháp đồng hồ hiện ra là một cuộc sống mới bắt đầu. Thời gian trôi, nhà ga không còn bận rộn nhất nhưng vẫn mang theo ký ức của cả một thế hệ.
+#1004,290,220|行李
+a|人 去 旅游 的 时候 ， 都 要 带 它 。|Khi đi du lịch ai cũng phải mang nó.
+b|它 有 轮子 ， 可是 没有 人 拉 就 不 会 走 。|Nó có bánh xe nhưng không ai kéo thì không đi được.
+c|出门 时 它 装满 了 牵挂 ， 回家 时 它 装满 了 故事 。|Lúc đi nó đầy nỗi nhớ mong, lúc về nó đầy những câu chuyện.
+1|这 是 我 的 东西 。 {衣服/爸爸/老师} 在 里面 。|Đây là đồ của tôi. Quần áo ở trong.
+2|这 是 谁 的 行李 ？ 红色 的 很 小 ， 蓝色 的 很 {大/便宜/快} 。|Hành lý của ai đây? Cái đỏ rất nhỏ, cái xanh rất to.
+3|进 车站 以前 ， 每 个 人 的 行李 都 要 {检查/打扫/还} 一下 ， 这样 大家 都 很 安全 。|Trước khi vào ga, hành lý của ai cũng phải kiểm tra, như vậy mọi người đều an toàn.
+4|在 中国 坐 火车 ， 行李 要 先 通过 安全 检查 。 你 最好 {提前/偶尔/最后} 到 车站 ， 否则 可能 来不及 上车 。|Đi tàu ở Trung Quốc, hành lý phải qua kiểm tra an ninh trước. Tốt nhất bạn nên đến ga sớm, nếu không có thể lên tàu không kịp.
+5|安检 时 ， 行李 要 放在 传送带 上 ， 液体 和 刀具 会 被 {仔细/糊涂/热烈} 检查 。 虽然 麻烦 ， 却 保证 了 旅客 的 安全 。|Khi soi an ninh, hành lý đặt lên băng chuyền, chất lỏng và dao kéo bị kiểm tra kỹ. Tuy phiền nhưng bảo đảm an toàn cho hành khách.
+6|每 逢 春运 ， 数亿 人 拎 着 大包小包 {踏上/拆除/抵制} 归途 。 行李 里 塞 的 不只是 年货 ， 更 是 一 年 的 辛劳 与 对 团圆 的 期盼 。|Mỗi mùa xuân vận, hàng trăm triệu người xách túi lớn túi nhỏ lên đường về. Trong hành lý không chỉ có hàng Tết mà còn là vất vả cả năm và mong chờ đoàn tụ.
+#1745,220,300|地铁
+a|它 在 下面 ， 走 得 比 公共汽车 快 。|Nó ở bên dưới, đi nhanh hơn xe buýt.
+b|它 每天 在 地下 跑 ， 从来 不 怕 堵车 。|Ngày nào nó cũng chạy dưới lòng đất, chẳng bao giờ sợ tắc đường.
+c|城市 的 血管 藏在 脚下 ， 入口 只 是 几 级 台阶 。|Mạch máu của thành phố giấu dưới chân, lối vào chỉ là mấy bậc thềm.
+1|我 坐 {车/书/茶} 去 学校 。 这个 车 很 大 。|Tôi đi xe đến trường. Xe này rất to.
+2|坐 地铁 很 {快/贵/累} ， 也 很 便宜 。 我们 一起 坐 吧 。|Đi tàu điện ngầm rất nhanh, cũng rất rẻ. Mình cùng đi nhé.
+3|北京 的 地铁 有 很 多 条 线 。 如果 不 知道 怎么 {换/洗/借} 车 ， 可以 看 地图 。|Tàu điện ngầm Bắc Kinh có nhiều tuyến. Nếu không biết đổi tàu thế nào thì xem bản đồ.
+4|北京 地铁 是 中国 第一 条 地铁 ， 1969 年 建成 。 现在 每天 有 几 百 万 {乘客/作者/律师} ， 早上 特别 挤 。|Tàu điện ngầm Bắc Kinh là tuyến đầu tiên của Trung Quốc, xây xong năm 1969. Giờ mỗi ngày có mấy triệu hành khách, buổi sáng đặc biệt chật.
+5|北京 地铁 的 总 长度 {超过/低于/等于} 八百 公里 ， 是 世界 上 最 长 的 地铁 系统 之一 。 二号线 沿着 古代 城墙 的 位置 绕 了 一 圈 。|Tổng chiều dài tàu điện ngầm Bắc Kinh vượt 800 km, là một trong những hệ thống dài nhất thế giới. Tuyến số 2 chạy một vòng theo vị trí tường thành cổ.
+6|二号线 的 走向 与 明代 城墙 大致 {吻合/冲突/脱离} ， 站名 里 的 “ 门 ” 字 便 是 昔日 城门 的 遗迹 。 城墙 虽 已 消失 ， 地名 却 默默 守护 着 历史 。|Hướng tuyến số 2 gần như trùng với tường thành thời Minh, chữ "môn" trong tên ga chính là dấu tích cổng thành xưa. Tường thành đã mất nhưng địa danh vẫn lặng lẽ giữ gìn lịch sử.
+#96,268,240|出租车
+a|它 是 黄色 的 ， 你 说 去 哪儿 ， 它 就 去 哪儿 。|Nó màu vàng, bạn bảo đi đâu nó đi đó.
+b|你 在 路边 举 起 手 ， 它 就 会 停 下来 。|Bạn giơ tay bên đường là nó dừng lại.
+c|它 熟悉 每 条 街道 ， 却 总是 由 客人 决定 方向 。|Nó thuộc từng con phố, nhưng hướng đi luôn do khách quyết định.
+1|我们 坐 出租车 去 {饭店/苹果/电视} 。|Chúng tôi đi taxi đến khách sạn.
+2|出租车 来 了 ！ 师傅 ， 请 去 {机场/眼睛/生日} 。|Taxi đến rồi! Bác tài ơi, cho đi sân bay.
+3|北京 的 出租车 司机 很 {热情/奇怪/害怕} ， 喜欢 跟 客人 聊天 ， 他们 什么 都 知道 。|Tài xế taxi Bắc Kinh rất nhiệt tình, thích trò chuyện với khách, chuyện gì họ cũng biết.
+4|人们 开玩笑 说 ， 北京 的 出租车 司机 什么 都 能 聊 ， 从 天气 到 {经济/味道/座位} ， 跟 他们 聊天 可以 练习 汉语 。|Người ta đùa rằng tài xế taxi Bắc Kinh nói được mọi chuyện, từ thời tiết đến kinh tế, trò chuyện với họ có thể luyện tiếng Trung.
+5|如今 大家 都 用 手机 {叫车/洗车/修车} ， 很少 有 人 在 路边 等 出租车 了 。 不过 老 北京 司机 的 幽默 依然 让 人 印象 深刻 。|Ngày nay mọi người đều gọi xe bằng điện thoại, ít ai đứng đợi taxi bên đường nữa. Nhưng sự hài hước của tài xế Bắc Kinh gốc vẫn khiến người ta nhớ mãi.
+6|老 司机 操 着 一 口 地道 的 京腔 ， 侃侃而谈 ， 俨然 是 移动 的 城市 {向导/法官/对手} 。 一 段 路程 下来 ， 你 对 这 座 城 的 了解 ， 或许 胜过 翻阅 半 本 游记 。|Bác tài già nói giọng Bắc Kinh chính gốc, thao thao bất tuyệt, hệt như một hướng dẫn viên di động của thành phố. Sau một chặng đường, hiểu biết của bạn về nơi này có khi hơn cả đọc nửa cuốn du ký.
+@cung|金:碧:辉:煌|jīnbì huīhuáng|Vàng son lộng lẫy|Thành ngữ tả cung điện rực rỡ ánh vàng.
+#690,260,230|石狮子
+a|它 是 白色 的 ， 坐 在 门 前面 ， 不 说话 。|Nó màu trắng, ngồi trước cửa, không nói gì.
+b|它们 总是 两 只 在 一起 ， 帮 主人 看门 。|Chúng luôn có đôi, giúp chủ nhà canh cửa.
+c|威风凛凛 地 蹲 了 数百年 ， 却 从未 吼 过 一 声 。|Oai phong ngồi mấy trăm năm mà chưa từng gầm một tiếng.
+1|这 是 {狮子/狗/猫} 。 它 很 大 。|Đây là sư tử. Nó rất to.
+2|门 前面 有 两 只 狮子 。 左边 的 是 妈妈 ， 下面 有 她 的 {孩子/椅子/杯子} 。|Trước cửa có hai con sư tử. Con bên trái là mẹ, bên dưới có con của nó.
+3|石 狮子 一般 是 一 公 一 母 。 公 狮子 脚 下 有 一 个 球 ， 母 狮子 脚 下 有 一 只 {小 狮子/熊猫/鸟} 。|Sư tử đá thường một đực một cái. Dưới chân con đực có quả cầu, dưới chân con cái có sư tử con.
+4|中国 古代 没有 狮子 ， 狮子 是 从 国外 来 的 。 人们 觉得 它 很 {勇敢/粗心/懒} ， 所以 让 它 站 在 门口 保护 家 。|Trung Quốc cổ không có sư tử, sư tử đến từ nước ngoài. Người ta thấy nó dũng cảm nên để nó đứng ở cửa bảo vệ nhà.
+5|石狮子 {象征/模仿/反对} 权力 和 平安 。 公狮 踩 着 绣球 ， 代表 统一 天下 ； 母狮 护 着 幼狮 ， 代表 子孙 兴旺 。|Sư tử đá tượng trưng cho quyền lực và bình an. Con đực giẫm quả cầu thêu, đại diện thống nhất thiên hạ; con cái che chở sư tử con, đại diện con cháu đông đúc.
+6|狮子 随 丝绸之路 传入 中原 ， 工匠 大多 未曾 亲眼 目睹 真狮 ， 只 能 凭 想象 {雕琢/贩卖/驯服} 。 久而久之 ， 它 卷毛 圆脸 ， 憨态可掬 ， 反而 成 了 独特 的 中国 瑞兽 。|Sư tử theo Con đường tơ lụa vào Trung Nguyên, thợ thủ công phần lớn chưa từng tận mắt thấy sư tử thật, chỉ đẽo gọt theo tưởng tượng. Lâu dần nó lông xoăn mặt tròn, ngộ nghĩnh đáng yêu, lại thành linh thú độc đáo của Trung Hoa.
+#360,250,230|铜缸
+a|它 是 黄色 的 ， 很 大 ， 在 树 的 右边 。|Nó màu vàng, rất to, ở bên phải cái cây.
+b|它 肚子 很 大 ， 有 烟 从 里面 出来 。|Bụng nó rất to, có khói bay ra từ bên trong.
+c|香烟 缭绕 之间 ， 它 听 尽 了 人们 的 心愿 。|Giữa làn khói hương, nó đã nghe hết ước nguyện của mọi người.
+1|这个 东西 很 大 。 它 {不 是/不 会/不 去} 杯子 。|Vật này rất to. Nó không phải cái cốc.
+2|这 是 香炉 。 它 很 {旧/新/甜} ， 可是 很 漂亮 。|Đây là lư hương. Nó rất cũ nhưng rất đẹp.
+3|以前 ， 重要 的 节日 里 ， 人们 在 香炉 里 点 香 ， 希望 {健康/简单/安静} 和 快乐 。|Ngày xưa, vào ngày lễ quan trọng, người ta thắp hương trong lư, mong khỏe mạnh và vui vẻ.
+4|香炉 是 用 铜 做 的 。 皇帝 坐 在 大殿 里 的 时候 ， 外面 的 香炉 会 {冒烟/下雨/唱歌} ， 看 起来 像 在 云 里 一样 。|Lư hương làm bằng đồng. Khi hoàng đế ngồi trong đại điện, lư hương bên ngoài tỏa khói, trông như ở trong mây.
+5|举行 大典 时 ， 香炉 里 点燃 檀香 ， 烟雾 {弥漫/冻结/断绝} 整个 广场 ， 使 宫殿 显得 更加 神秘 庄严 。|Khi cử hành đại lễ, lư hương đốt trầm, khói lan khắp quảng trường khiến cung điện càng thêm huyền bí trang nghiêm.
+6|袅袅 青烟 不仅 是 礼仪 ， 更是 权力 的 {渲染/漏洞/负担} ： 群臣 仰望 云雾 中 的 大殿 ， 敬畏 之 情 油然而生 。|Làn khói xanh lượn lờ không chỉ là nghi lễ mà còn tô đậm quyền lực: quần thần ngước nhìn đại điện trong mây khói, lòng kính sợ tự nhiên dâng lên.
+#1130,236,300|红墙
+a|它 很 长 ， 是 红色 的 。|Nó rất dài, màu đỏ.
+b|故宫 里 到处 都 有 它 ， 它 的 颜色 像 中国 的 新年 。|Khắp Cố Cung đâu cũng có nó, màu của nó như Tết Trung Quốc.
+c|一 道 朱红 ， 隔开 了 两 个 世界 。|Một dải đỏ son ngăn cách hai thế giới.
+1|我 {喜欢/吃/喝} 红色 。 这里 都 是 红色 。|Tôi thích màu đỏ. Ở đây toàn màu đỏ.
+2|故宫 的 墙 是 红色 的 。 下雪 的 时候 ， 这里 {非常/别/一起} 漂亮 。|Tường Cố Cung màu đỏ. Khi tuyết rơi, nơi đây vô cùng đẹp.
+3|中国人 觉得 红色 {代表/影响/忘记} 快乐 和 好运 ， 所以 结婚 、 过年 都 用 红色 。|Người Trung Quốc thấy màu đỏ đại diện cho niềm vui và may mắn nên cưới hỏi, ăn Tết đều dùng màu đỏ.
+4|古代 普通 人 家 的 墙 不 {允许/负责/讨论} 用 这 种 红色 ， 因为 它 只 属于 皇帝 的 宫殿 和 重要 的 寺庙 。|Thời xưa nhà thường dân không được phép dùng màu đỏ này, vì nó chỉ thuộc về cung điện của vua và chùa miếu quan trọng.
+5|宫墙 的 红色 {来自/位于/缺乏} 一 种 天然 矿物 颜料 。 红墙 配 黄瓦 ， 颜色 对比 强烈 ， 却 十分 和谐 。|Màu đỏ của tường cung đến từ một loại khoáng vật tự nhiên. Tường đỏ đi với ngói vàng, màu sắc tương phản mạnh nhưng rất hài hòa.
+6|“ 一 入 宫门 深 似 海 。 ” 高耸 的 宫墙 抵御 了 外敌 ， 也 {禁锢/资助/欢送} 了 墙内 人 的 一生 。 如今 游人 在 墙下 拍照 留念 ， 沉重 的 往事 已 化作 风景 。|"Một bước vào cửa cung sâu tựa biển." Tường cung cao vút chống giặc ngoài, cũng giam hãm cả đời người bên trong. Nay du khách chụp ảnh dưới tường, chuyện cũ nặng nề đã hóa thành phong cảnh.
+#1930,150,420|大殿
+a|这个 房子 最 大 ， 门 也 最 大 。|Ngôi nhà này to nhất, cửa cũng to nhất.
+b|这里 住 过 二十四 个 皇帝 ， 名字 写 在 蓝色 的 牌子 上 。|Nơi đây từng có 24 vị hoàng đế ở, tên viết trên tấm biển xanh.
+c|天下 大事 曾 在 此 决定 ， 如今 只 剩 游人 的 脚步声 。|Việc lớn thiên hạ từng quyết ở đây, nay chỉ còn tiếng bước chân du khách.
+1|这 是 故宫 。 故宫 很 {大/小/冷} 。|Đây là Cố Cung. Cố Cung rất rộng.
+2|故宫 有 很 多 房间 。 我们 走 了 三 个 小时 ， 很 {累/近/忙} 。|Cố Cung có rất nhiều phòng. Chúng tôi đi ba tiếng, rất mệt.
+3|故宫 有 六百 多 年 的 {历史/作业/办法} 。 以前 ， 只有 皇帝 和 他 的 家人 能 住 在 这里 。|Cố Cung có hơn 600 năm lịch sử. Ngày trước chỉ hoàng đế và gia đình mới được ở đây.
+4|故宫 是 1420 年 建成 的 ， 二十四 位 皇帝 在 这里 生活 过 。 {直到/只要/即使} 1925 年 ， 它 才 变成 博物馆 。|Cố Cung xây xong năm 1420, 24 vị hoàng đế từng sống ở đây. Mãi đến năm 1925 nó mới trở thành bảo tàng.
+5|传说 故宫 有 九千九百九十九 间 半 房 ， 因为 只有 天上 的 玉帝 才 能 住 一万 间 。 {实际/假设/单纯} 上 ， 房间 大约 有 八千七百 多 间 。|Tương truyền Cố Cung có 9999 gian rưỡi, vì chỉ Ngọc Hoàng trên trời mới được ở một vạn gian. Trên thực tế có khoảng hơn 8700 gian.
+6|整 座 宫殿 沿 中轴线 {对称/随意/倾斜} 展开 ， 主要 建筑 以 榫卯 相接 ， 几乎 不 用 铁钉 。 历经 数百年 风雨 与 地震 ， 它 依然 巍然 屹立 。|Cả cung điện trải đối xứng dọc trục giữa, các công trình chính nối bằng mộng gỗ, hầu như không dùng đinh sắt. Trải mấy trăm năm mưa gió và động đất, nó vẫn sừng sững.
+@ngo|远亲:不如:近:邻|yuǎnqīn bùrú jìnlín|Bán anh em xa mua láng giềng gần|Người trong ngõ sống sát nhau nên rất quý tình hàng xóm.
+#330,240,280|红门
+a|它 是 红色 的 ， 上面 有 两 个 福 字 。|Nó màu đỏ, trên đó có hai chữ Phúc.
+b|客人 来 了 先 敲 它 ， 过年 时 还 要 给 它 贴 字 。|Khách đến thì gõ nó trước, Tết còn dán chữ lên nó.
+c|开合 之间 ， 迎来 送往 了 一 家 几 代 人 。|Giữa những lần đóng mở, nó đón đưa mấy đời người một nhà.
+1|这 是 我 {朋友/茶/名字} 的 家 。 门 是 红色 的 。|Đây là nhà bạn tôi. Cửa màu đỏ.
+2|门 上 有 一 个 “ 福 ” 字 ， 意思 是 希望 你 {快乐/生病/起床} 。|Trên cửa có chữ "Phúc", ý là mong bạn vui vẻ.
+3|过年 的 时候 ， 有些 人 把 “ 福 ” 字 倒 着 贴 ， 因为 “ 倒 ” 和 “ {到/多/高} ” 的 声音 一样 。|Ngày Tết, có người dán ngược chữ "Phúc" vì "đảo" (ngược) và "đáo" (đến) đọc giống nhau.
+4|门 后面 是 四合院 ， 四 面 都 有 房子 ， 中间 是 院子 。 以前 一 家 几 代 人 都 {住/租/擦} 在 一起 ， 非常 热闹 。|Sau cửa là tứ hợp viện, bốn phía đều có nhà, ở giữa là sân. Trước kia mấy đời một nhà ở chung, rất đông vui.
+5|从 大门 的 {样式/重量/声音} 就 能 看出 主人 的 地位 。 门 上 的 木头 和 门 前 的 石头 都 有 讲究 ， “ 门当户对 ” 就 是 从 这里 来 的 。|Nhìn kiểu dáng cổng là biết địa vị chủ nhà. Gỗ trên cửa và đá trước cửa đều có quy tắc, "môn đăng hộ đối" bắt nguồn từ đây.
+6|“ 门当 ” 指 门前 的 石墩 ， “ 户对 ” 指 门楣 上 的 木雕 ， 二者 必须 与 主人 的 身份 {相称/相反/相识} 。 后来 ， 这个 词 便 引申 为 婚姻 双方 家境 相当 。|"Môn đương" theo cách giải thích dân gian là trụ đá trước cửa, "hộ đối" là gỗ chạm trên khung cửa, cả hai phải tương xứng với thân phận chủ nhà. Về sau từ này mở rộng nghĩa là hai bên hôn nhân có gia cảnh ngang nhau.
+#668,218,200|鸟笼
+a|树 上 有 一 只 小鸟 ， 它 会 唱歌 。|Trên cây có một chú chim nhỏ, nó biết hót.
+b|老人 早上 带 着 它 去 公园 ， 它 在 小 房子 里 唱歌 。|Buổi sáng người già mang nó ra công viên, nó hót trong ngôi nhà nhỏ.
+c|衣食无忧 ， 歌声 动听 ， 只是 天空 被 隔成 了 细条 。|Chẳng lo ăn mặc, tiếng hót du dương, chỉ có bầu trời bị chia thành từng nan nhỏ.
+1|{看/吃/写} ， 小鸟 ！ 它 很 漂亮 。|Nhìn kìa, chim nhỏ! Nó rất đẹp.
+2|爷爷 每天 早上 {听/洗/穿} 小鸟 唱歌 。|Sáng nào ông cũng nghe chim hót.
+3|很多 北京 的 老人 喜欢 养 鸟 。 他们 一边 {散步/结婚/发烧} ， 一边 跟 朋友 聊天 。|Nhiều người già Bắc Kinh thích nuôi chim. Họ vừa đi dạo vừa trò chuyện với bạn bè.
+4|早上 的 公园 里 ， 老人们 把 鸟笼 挂 在 树上 ， 一边 打 太极拳 ， 一边 听 鸟 叫 ， 生活 十分 {轻松/严重/危险} 。|Trong công viên buổi sáng, các cụ treo lồng chim lên cây, vừa tập Thái Cực Quyền vừa nghe chim hót, cuộc sống rất thảnh thơi.
+5|老 北京人 把 带 着 鸟 去 散步 叫作 “ 遛鸟 ” 。 他们 轻轻 {摇晃/打碎/隐藏} 鸟笼 ， 让 鸟 锻炼 身体 。|Người Bắc Kinh xưa gọi việc mang chim đi dạo là "lưu điểu". Họ lắc nhẹ lồng để chim vận động.
+6|一 只 做工 {精致/潦草/荒唐} 的 鸟笼 往往 价值 不菲 ， 从 笼钩 到 食罐 都 是 手艺人 的 心血 。 遛鸟 遛 的 不只是 鸟 ， 更是 一 种 从容 的 人生 态度 。|Một chiếc lồng chim làm tinh xảo thường rất đắt, từ móc lồng đến cóng ăn đều là tâm huyết của nghệ nhân. Dạo chim không chỉ là dạo chim mà là một thái độ sống ung dung.
+#872,300,260|自行车
+a|它 有 两 个 轮子 ， 是 红色 的 。|Nó có hai bánh, màu đỏ.
+b|它 不 吃 饭 ， 也 不 用 油 ， 你 的 腿 累 了 它 就 停 。|Nó không ăn cơm, cũng không dùng xăng, chân bạn mỏi thì nó dừng.
+c|两 轮 之上 ， 载 过 上班 的 父亲 与 放学 的 孩子 。|Trên hai bánh xe, từng chở người cha đi làm và đứa con tan học.
+1|这 是 {谁/什么/几} 的 自行车 ？ 是 我 爸爸 的 。|Đây là xe đạp của ai? Của bố tôi.
+2|胡同 很 小 ， {汽车/手机/鸡蛋} 不 能 进 ， 所以 骑 自行车 最 好 。|Ngõ rất nhỏ, ô tô không vào được nên đi xe đạp là tốt nhất.
+3|以前 中国 {几乎/终于/突然} 每 个 家 都 有 自行车 ， 人们 骑 车 上班 、 上学 、 买 菜 。|Trước kia ở Trung Quốc gần như nhà nào cũng có xe đạp, người ta đạp xe đi làm, đi học, đi chợ.
+4|三十 年 前 ， 中国 被 叫作 “ 自行车 王国 ” 。 现在 虽然 汽车 多 了 ， 但是 骑 车 既 {环保/浪费/伤心} 又 能 锻炼 身体 。|Ba mươi năm trước Trung Quốc được gọi là "vương quốc xe đạp". Nay tuy ô tô nhiều nhưng đạp xe vừa bảo vệ môi trường vừa rèn luyện thân thể.
+5|上 世纪 七八十年代 ， 自行车 、 手表 和 缝纫机 是 结婚 必备 的 “ 三大件 ” 。 如今 {共享/进口/报废} 单车 又 让 年轻人 重新 骑 了 起来 。|Thập niên 70, 80 thế kỷ trước, xe đạp, đồng hồ đeo tay và máy khâu là "ba món lớn" phải có khi cưới. Nay xe đạp chia sẻ lại khiến người trẻ đạp xe trở lại.
+6|从 炫耀 的 资本 到 寻常 的 代步 工具 ， 再 到 随处 可见 的 共享单车 ， 自行车 的 沉浮 {折射/阻碍/掩盖} 出 中国 社会 数十年 的 变迁 。|Từ thứ để khoe khoang đến phương tiện bình thường, rồi đến xe chia sẻ đâu cũng thấy, thăng trầm của chiếc xe đạp phản chiếu mấy chục năm đổi thay của xã hội Trung Quốc.
+#1240,256,220|糖葫芦
+a|它 是 红色 的 ， 很 甜 ， 孩子 都 喜欢 吃 。|Nó màu đỏ, rất ngọt, trẻ con đều thích ăn.
+b|很多 小 红球 站 在 一 根 木头 上 ， 冬天 才 最 好吃 。|Nhiều quả cầu đỏ nhỏ đứng trên một que gỗ, mùa đông mới ngon nhất.
+c|外 披 一 层 晶莹 ， 内 藏 一 口 酸 ， 吆喝声 里 都 是 童年 。|Ngoài khoác lớp óng ánh, trong giấu vị chua, trong tiếng rao là cả tuổi thơ.
+1|我 想 吃 这个 。 {多少/哪儿/谁} 钱 ？|Tôi muốn ăn cái này. Bao nhiêu tiền?
+2|糖葫芦 又 {甜/长/黑} 又 好吃 ， 五 块 钱 一 个 。|Kẹo hồ lô vừa ngọt vừa ngon, năm tệ một xiên.
+3|糖葫芦 是 用 水果 和 糖 做 的 。 外面 是 甜 的 ， 里面 有点儿 {酸/蓝/吵} 。|Kẹo hồ lô làm từ hoa quả và đường. Bên ngoài ngọt, bên trong hơi chua.
+4|冬天 是 吃 糖葫芦 最 好 的 季节 ， 因为 天气 冷 ， 外面 的 糖 不 容易 {化/丢/响} ， 吃 起来 又 脆 又 甜 。|Mùa đông là mùa ăn kẹo hồ lô ngon nhất, vì trời lạnh lớp đường không dễ chảy, ăn vừa giòn vừa ngọt.
+5|传统 的 糖葫芦 用 山楂 做成 ， 据说 能 {促进/批准/抱怨} 消化 。 现在 口味 越来越 丰富 ， 草莓 、 葡萄 甚至 西红柿 都 能 串 起来 。|Kẹo hồ lô truyền thống làm từ sơn tra, nghe nói giúp tiêu hóa. Nay khẩu vị ngày càng phong phú, dâu, nho, thậm chí cà chua đều xiên được.
+6|相传 南宋 一 位 贵妃 面黄肌瘦 ， 御医 {束手无策/兴高采烈/半途而废} ， 一 名 江湖 郎中 只 让 她 用 冰糖 煮 山楂 ， 不久 便 痊愈 了 。 药方 传入 民间 ， 才 有 了 这 串 街头 美味 。|Tương truyền thời Nam Tống có một quý phi vàng vọt gầy gò, ngự y bó tay, một thầy lang giang hồ chỉ bảo nấu sơn tra với đường phèn, chẳng bao lâu thì khỏi. Đơn thuốc truyền ra dân gian mới có món ngon đường phố này.
+@quan|民:以:食:为天|mín yǐ shí wéi tiān|Dân lấy ăn làm trời|Câu cổ nói chuyện ăn uống là việc quan trọng nhất đời người.
+#170,170,300|烤鸭
+a|它 在 火 的 上面 ， 看 起来 很 好吃 。|Nó ở phía trên ngọn lửa, trông rất ngon.
+b|它 以前 会 游泳 ， 现在 在 火 上 洗澡 。|Trước kia nó biết bơi, giờ nó tắm trên lửa.
+c|果木 飘香 ， 枣红 的 外衣 正 在 炉中 慢慢 变 脆 。|Củi cây ăn quả tỏa hương, tấm áo đỏ táo đang giòn dần trong lò.
+1|北京 人 {爱/叫/在} 吃 这个 菜 。 很 好吃 ！|Người Bắc Kinh thích ăn món này. Rất ngon!
+2|来 北京 ， 一定 要 {吃/听/问} 烤鸭 。|Đến Bắc Kinh nhất định phải ăn vịt quay.
+3|吃 烤鸭 的 时候 ， 先 {拿/听/关} 一 张 薄饼 ， 再 放 上 鸭肉 和 黄瓜 。|Khi ăn vịt quay, trước hết lấy một lá bánh mỏng rồi đặt thịt vịt và dưa chuột lên.
+4|烤鸭 的 皮 又 香 又 脆 。 师傅 当 着 客人 的 面 把 鸭子 {切/扔/抱} 成 一百 多 片 ， 动作 非常 快 。|Da vịt quay vừa thơm vừa giòn. Đầu bếp thái con vịt thành hơn trăm miếng ngay trước mặt khách, động tác rất nhanh.
+5|烤鸭 用 的 是 果树 的 木头 ， 烤 出来 带 着 淡淡 的 果香 。 鸭子 进 炉 前 要 先 吹 气 、 {涂/拆/摸} 糖水 ， 皮 才 会 又 亮 又 脆 。|Vịt quay dùng gỗ cây ăn quả, quay ra thoảng hương trái cây. Trước khi vào lò phải thổi hơi, quét nước đường, da mới vừa bóng vừa giòn.
+6|烤鸭 分 挂炉 与 焖炉 两 大 {流派/赌注/障碍} ： 前者 明火 烤制 ， 皮脆 肉香 ； 后者 不 见 明火 ， 靠 炉壁 余温 焖熟 ， 肉质 更 为 细嫩 。|Vịt quay chia hai trường phái lớn là lò treo và lò ủ: loại trước quay lửa trần, da giòn thịt thơm; loại sau không thấy lửa, ủ chín nhờ hơi nóng thành lò, thịt mềm mịn hơn.
+#560,92,420|菜单
+a|想 吃 什么 ， 先 看看 它 。|Muốn ăn gì, hãy xem nó trước.
+b|它 知道 所有 菜 的 名字 ， 可是 自己 从来 不 吃 。|Nó biết tên mọi món ăn nhưng bản thân chẳng bao giờ ăn.
+c|寥寥 数 字 挂 在 墙上 ， 便 足以 让 人 垂涎三尺 。|Vài chữ thưa thớt treo trên tường cũng đủ khiến người ta thèm rỏ dãi.
+1|你 {想/是/有} 吃 什么 菜 ？ 我 想 吃 米饭 。|Bạn muốn ăn món gì? Tôi muốn ăn cơm.
+2|服务员 ， 请 给 我 {菜单/雨伞/报纸} 。 我 要 一 个 鱼 。|Phục vụ ơi, cho tôi thực đơn. Tôi gọi một món cá.
+3|菜单 上 有 鸭 、 面 、 茶 和 酒 。 我 不 知道 点 什么 ， 你 给 我 {介绍/参加/锻炼} 一下 吧 。|Trên thực đơn có vịt, mì, trà và rượu. Tôi không biết gọi gì, bạn giới thiệu giúp nhé.
+4|中国人 请 客 时 常常 点 很 多 菜 ， 表示 {热情/失望/后悔} 。 吃 不 完 可以 “ 打包 ” 带 回家 ， 别 浪费 。|Người Trung Quốc khi mời khách thường gọi nhiều món để tỏ lòng hiếu khách. Ăn không hết có thể gói mang về, đừng lãng phí.
+5|点菜 是 一 门 学问 ： 要 {兼顾/忽视/争论} 冷 热 、 荤 素 ， 还 要 考虑 客人 的 口味 。 人们 常 点 双数 的 菜 ， 因为 双数 吉利 。|Gọi món là cả một môn học: phải cân đối nóng lạnh, mặn chay, còn phải nghĩ đến khẩu vị khách. Người ta hay gọi số món chẵn vì số chẵn may mắn.
+6|中餐 的 菜名 往往 {耐人寻味/一目了然/千篇一律} ： “ 蚂蚁 上 树 ” 没有 蚂蚁 ， “ 夫妻 肺片 ” 也 与 夫妻 无关 。 若 只 照 字面 翻译 ， 恐怕 会 闹出 不少 笑话 。|Tên món Trung Hoa thường rất đáng ngẫm nghĩ: "Kiến leo cây" không có kiến, "Phu thê phế phiến" cũng chẳng phải làm từ vợ chồng. Nếu chỉ dịch theo mặt chữ e sẽ gây không ít chuyện cười.
+#930,130,260|月亮
+a|它 在 窗户 外面 ， 晚上 才 能 看见 。|Nó ở ngoài cửa sổ, buổi tối mới thấy.
+b|它 有时候 圆 ， 有时候 像 一 条 小船 。|Nó khi thì tròn, khi thì như con thuyền nhỏ.
+c|举头 便 能 望见 它 ， 低头 就 想起 了 故乡 。|Ngẩng đầu là thấy nó, cúi đầu lại nhớ quê hương.
+1|现在 是 {晚上/上午/中午} 。 你 看 ， 很 漂亮 ！|Bây giờ là buổi tối. Bạn nhìn kìa, đẹp quá!
+2|今天 的 月亮 真 大 ！ 我 想 {家/课/票} 了 。|Trăng hôm nay to thật! Tôi nhớ nhà rồi.
+3|八月 十五 是 中秋节 。 那 天 的 月亮 最 {圆/短/旧} ， 全家 一起 吃 月饼 。|Rằm tháng Tám là Trung thu. Trăng hôm đó tròn nhất, cả nhà cùng ăn bánh trung thu.
+4|中国人 看到 圆 圆 的 月亮 ， 就 会 想起 {亲戚/警察/顾客} 和 朋友 。 即使 不 在 一起 ， 看到 的 也 是 同 一 个 月亮 。|Người Trung Quốc thấy trăng tròn là nhớ họ hàng và bạn bè. Dù không ở bên nhau, trăng họ thấy vẫn là một.
+5|在 中国 文化 里 ， 月亮 代表 {团圆/竞争/命令} 。 传说 嫦娥 吃 了 长生 不老 的 药 ， 飞 到 月亮 上 ， 只有 一 只 玉兔 陪 着 她 。|Trong văn hóa Trung Hoa, mặt trăng đại diện cho đoàn viên. Tương truyền Hằng Nga uống thuốc trường sinh bay lên cung trăng, chỉ có một con thỏ ngọc bầu bạn.
+6|古往今来 ， 文人 墨客 对 月亮 {情有独钟/视而不见/无动于衷} 。 苏轼 一 句 “ 但愿 人 长久 ， 千里 共 婵娟 ” ， 道尽 了 离别 中 的 思念 与 豁达 。|Xưa nay văn nhân mặc khách đặc biệt yêu mặt trăng. Một câu của Tô Thức "Chỉ mong người trường cửu, nghìn dặm cùng ngắm trăng" đã nói hết nỗi nhớ và sự khoáng đạt trong ly biệt.
+#960,300,280|圆桌
+a|它 是 圆 的 ， 大家 坐 在 它 旁边 吃饭 。|Nó hình tròn, mọi người ngồi cạnh nó ăn cơm.
+b|它 没有 第一 个 位置 ， 也 没有 最后 一 个 位置 。|Nó không có vị trí đầu tiên, cũng không có vị trí cuối cùng.
+c|没有 棱角 ， 也 不 分 首尾 ， 却 让 每 双 筷子 都 够得着 。|Không góc cạnh, chẳng phân đầu cuối, mà đôi đũa nào cũng với tới.
+1|我们 {坐/买/说} 在 这儿 吃 饭 。|Chúng ta ngồi đây ăn cơm.
+2|桌子 旁边 有 五 个 人 ， 他们 是 {一 家 人/一 本 书/一 杯 水} 。|Cạnh bàn có năm người, họ là một gia đình.
+3|中国人 喜欢 用 圆 桌子 吃饭 ， 因为 大家 都 能 {看见/忘记/搬} 别人 ， 说话 很 方便 。|Người Trung Quốc thích ăn bàn tròn vì ai cũng nhìn thấy nhau, nói chuyện rất tiện.
+4|吃饭 时 ， 长辈 {先/刚/才} 坐 ， 也 先 动 筷子 。 年轻人 要 给 他们 倒 茶 ， 这 是 礼貌 。|Khi ăn, bậc trên ngồi trước và cũng động đũa trước. Người trẻ phải rót trà cho họ, đó là phép lịch sự.
+5|圆桌 的 “ 圆 ” 让 人 想到 团圆 。 不过 座位 仍然 有 讲究 ： 面对 大门 的 位置 最 {尊贵/吵闹/便宜} ， 通常 留 给 长辈 或 客人 。|Chữ "tròn" của bàn tròn gợi đến đoàn viên. Nhưng chỗ ngồi vẫn có quy tắc: vị trí đối diện cửa là tôn quý nhất, thường dành cho bậc trên hoặc khách.
+6|一 张 餐桌 ， 浓缩 了 中国人 的 人情世故 ： 谁 坐 主位 、 谁 先 举杯 ， 无不 体现 着 长幼 有序 的 {观念/规模/弊端} 。 觥筹交错 间 ， 亲疏 远近 尽在不言中 。|Một chiếc bàn ăn cô đọng cách đối nhân xử thế của người Trung Hoa: ai ngồi ghế chủ, ai nâng chén trước, đều thể hiện quan niệm trên dưới có thứ tự. Trong lúc chén chú chén anh, thân sơ xa gần không nói cũng rõ.
+@thanh|不到:长城:非:好汉|bú dào Chángchéng fēi hǎohàn|Chưa tới Trường Thành chưa phải hảo hán|Câu nói nổi tiếng nhất về Trường Thành.
+#240,240,280|烽火台
+a|它 是 一 个 小 楼 ， 上面 有 红旗 ， 在 最 下面 。|Nó là một tòa nhà nhỏ, trên có cờ đỏ, ở chỗ thấp nhất.
+b|古代 没有 电话 ， 士兵 在 这里 点 火 告诉 别人 ： 有 危险 ！|Thời xưa không có điện thoại, lính đốt lửa ở đây báo cho người khác: có nguy hiểm!
+c|白天 看 烟 ， 夜里 看 火 ， 消息 比 马 跑 得 还 快 。|Ban ngày nhìn khói, ban đêm nhìn lửa, tin tức chạy nhanh hơn cả ngựa.
+1|这里 没有 {电话/人/山} ， 他们 看 火 。|Ở đây không có điện thoại, họ nhìn lửa.
+2|看见 火 ， 大家 就 {知道/睡觉/游泳} 有 人 来 了 。|Thấy lửa là mọi người biết có người đến.
+3|白天 他们 用 烟 ， 晚上 用 火 。 一 个 地方 看见 了 ， {马上/经常/其实} 告诉 下 一 个 地方 。|Ban ngày họ dùng khói, ban đêm dùng lửa. Một nơi thấy là lập tức báo cho nơi tiếp theo.
+4|烽火台 是 古代 传递 {消息/水果/衣服} 的 地方 。 敌人 越 多 ， 点 的 火 就 越 多 ， 几百 公里 外 很快 就 能 知道 。|Phong hỏa đài là nơi truyền tin thời xưa. Địch càng đông thì đốt càng nhiều lửa, cách mấy trăm cây số cũng biết rất nhanh.
+5|“ 烽火 戏 诸侯 ” 的 故事 说 ， 周幽王 为了 让 爱妃 笑 ， 点燃 了 烽火 。 后来 敌人 真的 来 了 ， 却 没有 人 {相信/羡慕/委托} 他 了 。|Chuyện "Đốt lửa hiệu đùa chư hầu" kể Chu U Vương vì muốn ái phi cười mà đốt phong hỏa. Về sau địch đến thật thì không ai tin ông nữa.
+6|明代 对 烽火 信号 有 严格 {规定/赞助/娱乐} ： 来敌 百余人 ， 举 一 烟 鸣 一 炮 ； 五百 人 ， 举 二 烟 鸣 二 炮 。 这 堪称 古代 的 “ 光速 通讯 ” 。|Thời Minh có quy định chặt về tín hiệu phong hỏa: hơn trăm quân địch thì đốt một khói bắn một phát pháo; năm trăm thì hai khói hai pháo. Có thể gọi đây là "liên lạc tốc độ ánh sáng" thời cổ.
+#820,150,260|日出
+a|早上 它 从 山 后面 出来 。|Buổi sáng nó ra từ sau núi.
+b|它 每天 最早 起床 ， 却 从来 没有 迟到 过 。|Ngày nào nó cũng dậy sớm nhất mà chưa từng muộn.
+c|群山 尚 在 沉睡 ， 它 已 把 天边 染成 金色 。|Núi non còn say ngủ, nó đã nhuộm chân trời thành màu vàng.
+1|今天 天气 很 {好/多/少} 。 我们 去 看 长城 。|Hôm nay thời tiết rất đẹp. Chúng ta đi xem Trường Thành.
+2|我们 五 点 起床 ， 去 {看/卖/做} 太阳 。 真 漂亮 ！|Chúng tôi dậy lúc năm giờ, đi xem mặt trời. Đẹp thật!
+3|为了 看 日出 ， 他们 天 {还/又/只} 没 亮 就 开始 爬山 。 太阳 出来 的 时候 ， 大家 都 笑 了 。|Để xem bình minh, họ bắt đầu leo núi khi trời còn chưa sáng. Khi mặt trời lên, ai cũng cười.
+4|很多 摄影 爱好者 冬天 也 来 这里 等 日出 。 虽然 冷 得 受不了 ， {但是/因为/如果} 看到 阳光 照 在 长城 上 ， 他们 觉得 很 值得 。|Nhiều người mê chụp ảnh mùa đông cũng đến đây chờ bình minh. Tuy lạnh không chịu nổi nhưng thấy ánh nắng chiếu lên Trường Thành, họ thấy rất đáng.
+5|清晨 的 雾 从 山谷 里 {升/沉/漏} 起来 ， 长城 像 一 条 龙 在 云海 中 游动 。 第一 道 阳光 落下 时 ， 连 最 爱 说话 的 人 也 安静 了 。|Sương sớm dâng lên từ thung lũng, Trường Thành như con rồng bơi giữa biển mây. Khi tia nắng đầu tiên rơi xuống, người hay nói nhất cũng lặng đi.
+6|晨曦 初露 ， 残垣 断壁 被 镀上 一 层 金辉 ， {苍凉/喧哗/拥挤} 之中 透 着 雄浑 。 此刻 你 才 会 明白 ， 何谓 “ 大好 河山 ” 。|Nắng mai vừa hé, tường đổ vách nát được mạ một lớp ánh vàng, trong vẻ hoang vu toát lên sự hùng tráng. Lúc này bạn mới hiểu thế nào là "non sông gấm vóc".
+#1380,-80,280|城墙砖
+a|从 下面 往 上 走 ， 看 第四 个 小 楼 。|Đi từ dưới lên, xem tòa nhà nhỏ thứ tư.
+b|一 块 一 块 的 “ 小 盒子 ” ， 站 在 一起 就 能 保护 国家 。|Từng khối "hộp nhỏ" đứng cạnh nhau là bảo vệ được đất nước.
+c|每 一 块 都 不 起眼 ， 垒 在 一起 却 挡住 了 千军万马 。|Từng viên không có gì nổi bật, xếp lại thì chặn được thiên quân vạn mã.
+1|长城 很 大 ， 很多 {人/猫/茶} 在 这里 工作 。|Trường Thành rất lớn, rất nhiều người làm việc ở đây.
+2|长城 很 长 ， 走 一 个 月 也 走 {不/都/真} 完 。|Trường Thành rất dài, đi một tháng cũng không hết.
+3|长城 有 两 万 多 公里 长 。 {为了/关于/除了} 建 长城 ， 很多 人 离开 了 自己 的 家 。|Trường Thành dài hơn hai vạn km. Để xây Trường Thành, rất nhiều người đã rời nhà mình.
+4|那 时候 没有 汽车 ， 重 重 的 砖 都 是 人 和 动物 {搬/寄/租} 上去 的 。 听说 有 的 地方 连 山羊 也 来 帮忙 。|Hồi đó không có ô tô, gạch nặng đều do người và động vật chuyển lên. Nghe nói có nơi dê núi cũng đến giúp.
+5|明代 的 工人 把 糯米汤 {加/退/骗} 进 石灰 里 ， 做成 非常 结实 的 “ 胶水 ” 。 几百年 过去 了 ， 有些 砖缝 里 连 草 都 长 不 出来 。|Thợ thời Minh cho nước cơm nếp vào vôi làm thành "keo" rất chắc. Mấy trăm năm trôi qua, có khe gạch đến cỏ cũng không mọc được.
+6|部分 城砖 上 刻 着 年号 与 工匠 的 名字 ， 一旦 出现 质量 问题 便 可 {追究/宽恕/庆祝} 责任 。 这 种 “ 物 勒 工 名 ” 的 制度 早 在 先秦 便 已 有 之 。|Một số viên gạch khắc niên hiệu và tên thợ, hễ có vấn đề chất lượng là truy cứu được trách nhiệm. Chế độ "khắc tên thợ lên vật" này có từ trước thời Tần.
+#2140,-270,280|好汉
+a|爬 到 很 高 的 地方 ， 看 第六 个 小 楼 。|Leo lên chỗ rất cao, xem tòa nhà nhỏ thứ sáu.
+b|很多 人 爬 到 这里 都 累 坏 了 ， 可是 都 说 自己 是 英雄 。|Nhiều người leo tới đây mệt lử nhưng đều nói mình là anh hùng.
+c|汗水 湿透 衣衫 之后 ， 才 配得上 那 两 个 字 。|Sau khi mồ hôi ướt đẫm áo mới xứng với hai chữ ấy.
+1|我 {在/是/有} 长城 上 ！ 我 很 高兴 。|Tôi đang ở trên Trường Thành! Tôi rất vui.
+2|我 走 了 两 个 小时 ， 很 累 ， {但是/因为/所以} 很 高兴 。|Tôi đi hai tiếng, rất mệt nhưng rất vui.
+3|“ 不 到 长城 非 好汉 ” 的 意思 是 ， 没 来 过 长城 就 不 是 真正 的 {英雄/客人/学生} 。|"Bất đáo Trường Thành phi hảo hán" nghĩa là chưa tới Trường Thành thì chưa phải anh hùng thực sự.
+4|这 句 话 不只是 说 爬山 ， 也 是 在 {鼓励/批评/拒绝} 我们 ： 遇到 困难 不要 放弃 ， 坚持 到底 才 能 成功 。|Câu này không chỉ nói chuyện leo núi mà còn khích lệ chúng ta: gặp khó đừng bỏ cuộc, kiên trì đến cùng mới thành công.
+5|很多 游客 在 山顶 买 一 张 “ 好汉 证书 ” 作为 {纪念/惩罚/借口} 。 其实 ， 真正 的 收获 是 一路 上 没有 停下 的 自己 。|Nhiều du khách mua một tấm "chứng nhận hảo hán" trên đỉnh làm kỷ niệm. Thật ra thu hoạch thực sự là chính mình đã không dừng bước suốt đường đi.
+6|关于 太空 中 肉眼 能 看见 长城 的 说法 流传 甚 广 ， 宇航员 杨利伟 却 {坦言/谎称/威胁} 自己 并未 看到 。 长城 的 伟大 ， 本 就 无须 靠 误传 来 证明 。|Chuyện mắt thường thấy Trường Thành từ vũ trụ lan truyền rất rộng, nhưng phi hành gia Dương Lợi Vĩ nói thẳng rằng mình không thấy. Sự vĩ đại của Trường Thành vốn không cần lời đồn sai để chứng minh.

@@ -1,4 +1,4 @@
-// Khám phá Trung Quốc, chặng Đôn Hoàng (HSK 1): cồn cát với đàn lạc đà, và hang tranh Mạc Cao.
+// Tranh của Khám phá Trung Quốc, Đôn Hoàng: cồn cát và hang tranh Mạc Cao.
 (() => {
   const K = veKham, { mai, den, cay, bui, may, san, P, R, C, El, T, U, vien, net, N, lap, rd, gieo, VI } = K;
   // lạc đà hai bướu, m = màu tấm phủ lưng
@@ -44,72 +44,5 @@
     dong: () => K.dao(P('M-90 12L-80-70Q0-112 84-66L92 12z', '#d9a868', vien(1.8)) + lap(3, j => lap(5, i => P(`M${-66 + i * 30 + j * 4} ${2 - j * 27}v-10q0-8 8-8t8 8v10z`, '#5b3324', vien(1.3)))) + R(-20, -92, 40, 88, U('do'), 1, vien(1.8)) + [0, 1, 2, 3].map(i => mai(0, -22 - i * 26, 62 - i * 5, 17, 'vang', { day: 8 })).join('') + mai(0, -112, 40, 22, 'vang', { day: 8 }), ['#f0d49a', '#cb9d5a'])
   });
   Object.assign(hinhMon, { 骆驼: `<svg width="64" height="64" viewBox="0 0 170 160">${lacda('#c9382f').replace(/<svg[^>]*>|<\/svg>/g, '')}</svg>` });
-
-  (window.khamTP = window.khamTP || []).push(E => {
-    const { D, Z, fx, V, rnd, tron, hoa, canh, them, diem, xoa, cham, viec, loi, noi, tat, khay, dung, sai, cho, giu, denX, huong, SO, noiNhau, ngua, truot, nho, sv, $ } = E, W = () => E.W, S = () => E.S;
-    const L = {
-      m1: D('你们好！我姓马。', 'Nǐmen hǎo! Wǒ xìng Mǎ.', 'Chào các cháu! Chú họ Mã.'), m2: D('你是我的马吗？', 'Nǐ shì wǒ de mǎ ma?', 'Chú là con ngựa của cháu ạ?'), m3: D('我不是马，我姓马！', 'Wǒ bú shì mǎ, wǒ xìng Mǎ!', 'Chú không phải ngựa, chú họ Mã!'), m4: D('请帮我找骆驼。', 'Qǐng bāng wǒ zhǎo luòtuo.', 'Nhờ cháu xếp đàn lạc đà giúp chú.'), m5: D('太好了！晚上我们看星星。', 'Tài hǎo le! Wǎnshang wǒmen kàn xīngxing.', 'Tốt quá! Buổi tối mình cùng ngắm sao.'),
-      s1: D('看！那是我的马！', 'Kàn! Nà shì wǒ de mǎ!', 'Nhìn kìa! Kia là ngựa của tớ!'), s2: D('那不是马，那是星星。', 'Nà bú shì mǎ, nà shì xīngxing.', 'Kia không phải ngựa, kia là sao.'),
-      h1: D('你好！洞里有很多画。', 'Nǐ hǎo! Dòng li yǒu hěn duō huà.', 'Xin chào! Trong hang có rất nhiều tranh.'), h2: D('请帮我找四张画。', 'Qǐng bāng wǒ zhǎo sì zhāng huà.', 'Nhờ bạn tìm giúp tôi bốn bức tranh.'), h3: D('你看，这张画会动！', 'Nǐ kàn, zhè zhāng huà huì dòng!', 'Cậu nhìn xem, bức tranh này biết cử động!'), h4: D('那不是画，那是你的马！', 'Nà bú shì huà, nà shì nǐ de mǎ!', 'Đó không phải tranh, đó là ngựa của cậu!'), h5: D('马去南边了。我们快走吧！', 'Mǎ qù nánbian le. Wǒmen kuài zǒu ba!', 'Ngựa đi về phía nam rồi. Mình đi mau thôi!')
-    };
-    const MAU = [['红', 'hóng', 'đỏ', '#d8402f'], ['黄', 'huáng', 'vàng', '#f0b52e'], ['蓝', 'lán', 'xanh dương', '#3f7fd0'], ['绿', 'lǜ', 'xanh lá', '#3f9a5c'], ['白', 'bái', 'trắng', '#fbf6ec']], TT = [['第一', 'dì yī', 'thứ nhất'], ['第二', 'dì èr', 'thứ hai'], ['第三', 'dì sān', 'thứ ba']];
-    // lượt 1 theo số thứ tự, lượt 2 theo trước, giữa, sau
-    const deLac = j => { const t = tron([0, 1, 2, 3, 4]).slice(0, 3), m = t.map(i => MAU[i]); if (!j) return { t, o: D(m.map((x, i) => `${TT[i][0]}只是${x[0]}的`).join('，') + '。', hoa(m.map((x, i) => `${TT[i][1]} zhī shì ${x[1]} de`).join(', ')) + '.', 'Con ' + m.map((x, i) => `${TT[i][2]} màu ${x[2]}`).join(', con ') + '.') }; return { t, o: D(`${m[2][0]}的在后面，${m[0][0]}的在前面，${m[1][0]}的在中间。`, `${hoa(m[2][1])} de zài hòumiàn, ${m[0][1]} de zài qiánmiàn, ${m[1][1]} de zài zhōngjiān.`, `Con màu ${m[2][2]} ở phía sau, con màu ${m[0][2]} ở phía trước, con màu ${m[1][2]} ở giữa.`) } };
-    const soZ = n => { const c = Math.floor(n / 10), d = n % 10; return [(c > 1 ? SO[c][0] : '') + '十' + (d ? SO[d][0] : ''), (c > 1 ? SO[c][1] : '') + 'shí' + (d ? SO[d][1] : '')] };
-    // bảy ngôi sao xếp thành hình con ngựa
-    const SAO = [[262, 176], [352, 160], [470, 172], [566, 100], [640, 122], [548, 206], [560, 300]], THEM = [[190, 84], [740, 220], [430, 56], [420, 290], [692, 82], [780, 118]];
-    const HANG = [['画上有一只鹿。', 'Huà shang yǒu yì zhī lù.', 'Trên tranh có một con hươu.'], ['画上有两只鹿。', 'Huà shang yǒu liǎng zhī lù.', 'Trên tranh có hai con hươu.'], ['画上有三个人在跳舞。', 'Huà shang yǒu sān gè rén zài tiàowǔ.', 'Trên tranh có ba người đang nhảy múa.'], ['画上的人在骑马。', 'Huà shang de rén zài qí mǎ.', 'Người trên tranh đang cưỡi ngựa.'], ['画上的人在喝茶。', 'Huà shang de rén zài hē chá.', 'Người trên tranh đang uống trà.'], ['画上有一只大象。', 'Huà shang yǒu yì zhī dàxiàng.', 'Trên tranh có một con voi.'], ['画上有很多花。', 'Huà shang yǒu hěn duō huā.', 'Trên tranh có rất nhiều hoa.'], ['画上的人会飞。', 'Huà shang de rén huì fēi.', 'Người trên tranh biết bay.']].map(x => D(...x));
-    return {
-      id: 'dh', nen: ['#fbe6b4', '#dba95c'], cay: 'thu', mo: 'Con đường Tơ lụa đi qua đây, giữa biển cát vàng.', het: 'Bạn đã qua sa mạc!', LOI: Object.fromEntries(Object.entries(L).map(([k, v]) => ['dh_' + k, v])), DE: { dhLac: () => [deLac(0).o, deLac(1).o], dhHang: () => HANG },
-      NG: { lama: ['老马', 'm', { hs: 'short', hair: '#4a3a34', beard: 1, top: '#b5672a', ao: 'khoac', hat: '#f3e3c4' }], hli: ['李老师', 'f', { hs: 'tails', top: '#3f7f78', skirt: '#5b3324', glass: 1 }] },
-      di: [
-        { id: 'sa', zh: '鸣沙山', py: 'Míngshā Shān', vi: 'Cồn cát hát', tuMoi: 1, xa: 1800, mo: 'Gió thổi qua, cát kêu vi vu như đang hát. Xa xa có tiếng chuông lạc đà.', tu: [['骆驼', 'luòtuo', 'lạc đà'], ['前面', 'qiánmiàn', 'phía trước'], ['后面', 'hòumiàn', 'phía sau'], ['中间', 'zhōngjiān', 'ở giữa'], ['姓', 'xìng', 'họ'], ['星星', 'xīngxing', 'ngôi sao'], ['晚上', 'wǎnshang', 'buổi tối']],
-          ke: 'Cồn cát ở đây kêu thành tiếng khi có người trượt xuống, nên được gọi là 鸣沙山, núi cát kêu. Dưới chân cồn là hồ Trăng Khuyết, nằm giữa sa mạc mà bao đời nay vẫn còn nước.',
-          thay: [[150, 236, '帐篷', 'zhàngpeng', 'cái lều'], [290, 312, '水', 'shuǐ', 'nước'], [420, 214, '山', 'shān', 'núi'], [610, 316, '石头', 'shítou', 'hòn đá'], [1600, 200, '树', 'shù', 'cây'], [1780, 318, '月牙泉', 'Yuèyáquán', 'hồ Trăng Khuyết', 'Hồ cong như vầng trăng non, vì vậy có tên là 月牙泉.'], [1960, 170, '楼', 'lóu', 'cái lầu']] },
-        { id: 'dong', tranh: 'hang', zh: '莫高窟', py: 'Mògāo Kū', vi: 'Hang Mạc Cao', tuMoi: 1, xa: XH(7), mo: 'Trong hang tối om. Cầm đuốc đi dọc vách đá để xem tranh nghìn năm tuổi.', tu: [['画', 'huà', 'bức tranh'], ['洞', 'dòng', 'cái hang'], ['跳舞', 'tiàowǔ', 'nhảy múa'], ['骑马', 'qí mǎ', 'cưỡi ngựa'], ['飞', 'fēi', 'bay'], ['动', 'dòng', 'cử động'], ['南边', 'nánbian', 'phía nam']],
-          ke: 'Hang Mạc Cao có hơn 700 hang được đục và vẽ suốt khoảng một nghìn năm, bắt đầu từ năm 366. Để giữ màu tranh, khách tham quan không được chụp ảnh bằng đèn chớp.',
-          thay: [[XH(0) + 20, 170, '鹿', 'lù', 'con hươu'], [XH(2), 150, '人', 'rén', 'người'], [XH(4), 206, '茶', 'chá', 'trà'], [XH(5) - 10, 170, '大象', 'dàxiàng', 'con voi'], [XH(6), 180, '花', 'huā', 'hoa'], [XH(7), 176, '飞天', 'fēitiān', 'tiên nữ bay', '飞天 là các tiên nữ vừa bay vừa tấu nhạc. Đây là hình ảnh nổi tiếng nhất của Đôn Hoàng.'], [930, 180, '火', 'huǒ', 'lửa']] }
-      ],
-      KB: {
-        async sa() {
-          canh('sa', { x: 170 }); them('bing', E.NG.bing[2], 80); W().theo = 'bing'; const lm = them('lama', E.NG.lama[2], 740, { trai: 1 }); const XL = [980, 1130, 1280, 1430, 1580], moi = () => { const t = tron([0, 1, 2, 3, 4]); return t.map((m, i) => { const n = diem('c' + m, XL[i], 346 + (i % 2) * 10, 140, 132, lacda(MAU[m][3]), 'lac vat0'); n.canh = 80; return n }) }; moi();
-          viec(`Tới chào chú ${Z('老马')} bên đàn lạc đà.`); await cham('lama'); viec(); await noiNhau([['lama', L.m1], ['bing', L.m2], ['lama', L.m3], ['lama', L.m4]]);
-          for (let j = 0; j < 2; j++) {
-            if (j) { [0, 1, 2, 3, 4].forEach(m => xoa('c' + m)); moi() } const H = deLac(j); W().theo = null; loi('lama', H.o, { tiep: 0, do_: 1 }); let n = 0;
-            while (n < 3) {
-              viec(`<b>Lượt ${j + 1}/2.</b> Dắt con đi ${['đầu tiên', 'thứ hai', 'thứ ba'][n]} vào hàng trước lều (${n}/3).`); const con = [0, 1, 2, 3, 4].filter(m => !W().nv['c' + m].xep), c = await cham(con.map(m => 'c' + m), { dap: 'c' + H.t[n], to: 0, muc: n || j ? null : 'c' + con[2] }), m = +c[1], v = W().nv[c];
-              if (m === H.t[n]) { v.xep = 1; v.tat = 1; E.X.speak(MAU[m][0] + '色', 'f', .85); fx.ok(); v.el.classList.add('di5'); v.el.style.transform += ' scaleX(-1)'; v.y = 376; await truot(v, 620 - (2 - n) * 150 - 40, 1400, 372); v.el.classList.remove('di5'); n++ }
-              else { sai(`Con này màu ${MAU[m][2]}, ${Z(MAU[m][0] + '的')}.${H.t.includes(m) ? ' Chưa tới lượt nó.' : ''}`, v.el); noi(H.o, 'lama') }
-            }
-            tat(); dung(['Đúng thứ tự rồi!', 'Đàn lạc đà sẵn sàng lên đường!'][j], 30); await denX(560); await cho(900);
-          }
-          viec(); huong(W().nv.me, 1); await loi('lama', L.m5); await E.man1('晚上', 'Buổi tối');
-          // đọc số trên trời, nối thành hình con ngựa
-          canh('dem', { x: 190, thay: 0, y: 372 }); them('bing', E.NG.bing[2], 278, { y: 372 }); const so = tron([...Array(80).keys()].map(i => i + 12)).slice(0, SAO.length + THEM.length); [...SAO, ...THEM].forEach(([x, y], i) => { diem('s' + i, x, y + 34, 72, 68, `<svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 2l5 12 13 1-10 9 3 13-11-7-11 7 3-13L2 15l13-1z" fill="#ffe28a"/></svg><b class="zh">${soZ(so[i])[0]}</b>`, 'sao9') });
-          const day = document.createElementNS('http://www.w3.org/2000/svg', 'svg'); day.setAttribute('class', 'nen kp-day'); day.setAttribute('viewBox', '0 0 960 420'); $('.kp-nv').prepend(day); Object.assign(day.style, { left: 0, top: 0, width: 960 * W().z + 'px', height: 420 * W().z + 'px' }); const ve = n => day.innerHTML = `<path d="${SAO.slice(0, n).map((p, i) => (i ? 'L' : 'M') + p[0] + ' ' + (p[1] + 18)).join('')}" fill="none" stroke="#ffe28a" stroke-width="3.5" stroke-linejoin="round" stroke-dasharray="2 9" stroke-linecap="round"/>`;
-          for (let n = 0; n < SAO.length; n++) {
-            const [zh, py] = soZ(so[n]), ng = n % 3 < 2, nghe = () => E.X.speak(zh, 'f', .75), k = () => khay(`<div class="kp-hoi"><span>${n + 1}/${SAO.length}</span>${ng ? `<button class="btn g" data-b="n" aria-label="Nghe lại">${E.SPK}</button> Chạm ngôi sao mang số bạn nghe thấy` : `Chạm ngôi sao mang số <b>${so[n]}</b>`}</div>`, { n: nghe }, 'st1'); k(); if (ng) nghe();
-            for (;;) { const c = await cham([...SAO, ...THEM].map((_, i) => 's' + i).filter(i => !W().nv[i].xong), { dap: 's' + n, to: 0 }), i = +c.slice(1); if (i === n) break; sai(`${Z(soZ(so[i])[0])} là ${so[i]}. Bạn đang tìm ${ng ? 'số vừa nghe' : `<b>${so[n]}</b>`}.`, W().nv[c].el); if (ng) nghe() }
-            const v = W().nv['s' + n]; v.xong = 1; v.el.classList.add('da'); fx.ok(); if (!ng) nghe(); E.toast(`${Z(zh)} ${py} · ${so[n]}`, 1); ve(n + 1); await cho(500);
-          }
-          khay(); fx.win(); V.confetti(50); THEM.forEach((_, i) => xoa('s' + (SAO.length + i))); day.innerHTML += `<svg x="236" y="70" width="430" height="300" viewBox="0 -8 170 150" opacity=".34">${K.ngua(['#ffe9a8', '#ffe9a8', '#ffe9a8']).replace(/<svg[^>]*>|<\/svg>/g, '')}</svg>`; await cho(1500); await noiNhau([['bing', L.s1], ['me', L.s2]]); await cho(300);
-        },
-        async dong() {
-          canh('hang', { x: 90 }); const tg = $('.kp-tg'), to = document.createElement('div'); to.className = 'kp-toi2'; tg.append(to); tg.classList.add('lua2'); W().moi = () => { const w = W(); to.style.setProperty('--dx', (w.hx - w.cam) * w.z + 'px'); to.style.setProperty('--dy', w.oy + 236 * w.z + 'px'); to.style.setProperty('--r', 172 * w.z + 'px') };
-          them('bing', E.NG.bing[2], 20); W().theo = 'bing'; them('hli', E.NG.hli[2], 215, { trai: 1 }); for (let i = 0; i < 8; i++) { const n = diem('h' + i, XH(i), 274, 196, 156, '', 'cua'); n.canh = 0 }
-          viec(`Tới gặp cô ${Z('李老师')} ở cửa hang.`); await cham('hli'); viec(); await noiNhau([['hli', L.h1], ['hli', L.h2]]); const xa = tron([5, 6, 7]), CAU = [xa[0], 1, 2, tron([3, 4])[0]];
-          for (let j = 0; j < 4; j++) {
-            const g = CAU[j], o = E.doi(HANG[g]); let vi = 0; const k = () => khay(`<div class="kp-h"><button class="btn" data-b="n" aria-label="Nghe lại">${E.SPK}</button><div class="kz"><b class="zh">${o.zh}</b>${nho() && !vi ? '' : `<div class="py">${o.py}</div>`}${vi ? `<div class="vi">${o.vi}</div>` : ''}</div><b>${j + 1}/4</b>${vi ? '' : '<button class="btn" data-b="vi">Nghĩa</button>'}<button class="btn" data-b="ct">Cấu trúc</button></div>`, { n: () => noi(o, 'hli', .7), vi: () => { vi = 1; S().goi++; k() }, ct: () => E.X.giai(o) }, 'st1'); k(); noi(o, 'hli'); if (!j) E.toast('Cầm đuốc đi dọc hang, chạm vào bức tranh đúng với câu.');
-            for (;;) { const c = await cham([0, 1, 2, 3, 4, 5, 6, 7].map(i => 'h' + i), { dap: 'h' + g, to: 0 }), i = +c[1]; if (i === g) { W().nv[c].el.classList.add('da'); break } sai(`Tranh này: ${Z(HANG[i].zh)}`, W().nv[c].el); await cho(1100); noi(o, 'hli') }
-            dung('Đúng bức này!', 18); await cho(1000);
-          }
-          khay(); viec('Cuối hang có tiếng động. Đi tới đó xem sao.'); const n = diem('ngua0', 2230, 336, 170, 140, K.ngua(['#cba06c', '#ad8250', '#80603f']), 'kp-ngua yen'); n.canh = 130; n.el.style.pointerEvents = 'auto'; await cham('ngua0', { to: 0 }); viec(); await loi('bing', L.h3); n.el.classList.remove('yen'); fx.tap(); await loi('hli', L.h4); xoa('ngua0'); await ngua(2230, 1350, 2300); await loi('bing', L.h5);
-        }
-      }
-    };
-  });
-  (window.cauThem = window.cauThem || []).push({
-    tu: { n: '骆驼|luòtuo|lạc đà;后面|hòumiàn|phía sau;中间|zhōngjiān|ở giữa;星星|xīngxing|ngôi sao;洞|dòng|cái hang;画|huà|bức tranh;鹿|lù|con hươu;大象|dàxiàng|con voi;南边|nánbian|phía nam;第一|dì yī|thứ nhất', v: '姓|xìng|họ (là);跳舞|tiàowǔ|nhảy múa;骑马|qí mǎ|cưỡi ngựa;飞|fēi|bay;动|dòng|cử động', a: '红|hóng|đỏ;黄|huáng|vàng;蓝|lán|xanh dương;绿|lǜ|xanh lá;白|bái|trắng', d: '那|nà|kia, đó', l: '张|zhāng|tờ, bức' },
-    mau: [['xing', /姓/, 'Giới thiệu họ', 'Người + 姓 + họ', '姓 đứng thẳng trước họ, không cần 是: 我姓马 là “tôi họ Mã”. Nói cả tên thì dùng 叫.', [['我姓阮。', 'Wǒ xìng Ruǎn.', 'Tôi họ Nguyễn.']]], ['nashi', /[那这]不?是/, 'Đây là, kia là', '这 hoặc 那 + 是 + vật', '这 chỉ vật ở gần, 那 chỉ vật ở xa. Phủ định thì thêm 不 trước 是.', [['那是我的书。', 'Nà shì wǒ de shū.', 'Kia là sách của tôi.']]], ['zhishi', /只是|的在[前后中]/, '第… + lượng từ + 是 + màu + 的', 'Số thứ tự + lượng từ + 是 + màu + 的', '第 đặt trước số để nói thứ tự. 红的 là cách nói gọn của “con màu đỏ”, không cần lặp lại tên con vật.', [['第一本是我的。', 'Dì yī běn shì wǒ de.', 'Quyển thứ nhất là của tôi.']]], ['huade', /画上的人/, 'Nơi chốn + 的 + người', 'Nơi + 的 + danh từ', '画上的人 là “người trên tranh”. Phần chỉ nơi chốn đứng trước, 的 ở giữa, danh từ đứng sau, ngược với tiếng Việt.', [['车上的人', 'chē shang de rén', 'người trên xe']]], ['huizu', /会(动|飞)/, '会 + động từ: biết làm', 'Người, vật + 会 + động từ', '会 nói về khả năng, thường là việc phải học mới làm được.', [['我会游泳。', 'Wǒ huì yóuyǒng.', 'Tôi biết bơi.']]], ['kanxing', /晚上我们看/, 'Thời gian đứng đầu câu', 'Lúc nào + người + động từ + vật', 'Từ chỉ thời gian đứng đầu câu hoặc ngay sau người, luôn trước động từ.', [['今天我学习汉语。', 'Jīntiān wǒ xuéxí Hànyǔ.', 'Hôm nay tôi học tiếng Trung.']]], ['nide', /请帮我/, '请帮我…: nhờ bạn giúp tôi', '请帮我 + việc cần làm', '帮 là giúp. Việc nhờ làm đứng ngay sau 我, không cần từ nối.', [['请帮我开门。', 'Qǐng bāng wǒ kāimén.', 'Nhờ bạn mở cửa giúp tôi.']]]]
-  });
+  K.VE = Object.assign(K.VE || {}, { lacda });
 })();

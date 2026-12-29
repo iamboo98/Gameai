@@ -1,0 +1,164 @@
+@tra|一日:之计:在于:晨|yí rì zhī jì zàiyú chén|Kế hoạch một ngày bắt đầu từ buổi sáng|Người Quảng Châu bắt đầu ngày mới bằng bữa trà sáng.
+#890,236,340|点心
+a|桌子 上 有 很多 小 小 的 菜 ， 很 好吃 。|Trên bàn có nhiều món nho nhỏ, rất ngon.
+b|它们 坐 在 小 笼子 里 ， 热 热 的 ， 一 口 一 个 。|Chúng ngồi trong lồng nhỏ, nóng hổi, mỗi miếng một cái.
+c|名为 “ 点 心 ” ， 果真 只 需 一点 ， 便 能 抵达 人心 。|Tên là "điểm tâm", quả thật chỉ cần một chút là chạm tới lòng người.
+1|早上 {好/多/小} ！ 我们 吃 什么 ？|Chào buổi sáng! Chúng ta ăn gì?
+2|这个 是 虾饺 ， 里面 有 虾 ， {两/二/再} 块 钱 一 个 。|Cái này là há cảo, bên trong có tôm, hai tệ một cái.
+3|广州 人 早上 喜欢 去 茶楼 ， 一边 喝 茶 一边 吃 点心 ， {一/就/才} 坐 就 是 两 三 个 小时 。|Người Quảng Châu buổi sáng thích đến trà lâu, vừa uống trà vừa ăn điểm tâm, ngồi một mạch hai ba tiếng.
+4|虾饺 、 烧卖 、 叉烧包 和 蛋挞 是 最 {著名/普通/复杂} 的 四 种 点心 ， 第一 次 来 一定 要 都 试 一 试 。|Há cảo, xíu mại, bánh bao xá xíu và bánh trứng là bốn món điểm tâm nổi tiếng nhất, lần đầu đến nhất định phải thử hết.
+5|好 的 虾饺 皮 薄 得 几乎 {透明/漆黑/粗糙} ， 能 看见 里面 粉红 的 虾 。 传统 要求 每 只 至少 捏 出 十二 道 褶子 。|Há cảo ngon vỏ mỏng gần như trong suốt, thấy được con tôm hồng bên trong. Truyền thống đòi hỏi mỗi chiếc nặn ít nhất mười hai nếp gấp.
+6|广州人 见面 不 问 “ 吃 了 吗 ” ， 而 说 “ 得闲 饮茶 ” 。 这 句 话 有时 是 {由衷/蛮横/绝望} 的 邀约 ， 有时 只是 客套 ； 分寸 如何 ， 全 看 语气 。|Người Quảng Châu gặp nhau không hỏi "ăn chưa" mà nói "rảnh đi uống trà". Câu này có khi là lời mời chân thành, có khi chỉ là xã giao; mức độ thế nào phải xem giọng điệu.
+#1560,220,280|茶壶
+a|那里 有 很多 东西 ， 都 是 喝 茶 的 时候 用 的 。|Ở đó có nhiều thứ, đều dùng khi uống trà.
+b|它 肚子 里 是 热水 ， 鼻子 很 长 。|Bụng nó là nước nóng, mũi rất dài.
+c|倾身 一 躬 ， 便 为 客人 斟满 七 分 热情 。|Nghiêng mình cúi chào là rót cho khách bảy phần nhiệt tình.
+1|请 喝 茶 ！ {谢谢/再见/对不起} ！|Mời uống trà! Cảm ơn!
+2|茶 没有 了 ， {打开/起来/进去} 它 ， 服务员 就 知道 了 。|Hết trà rồi, mở nắp nó ra là phục vụ biết.
+3|别人 给 你 倒 茶 的 时候 ， 用 两 个 {手指/耳朵/筷子} 敲敲 桌子 ， 就 是 “ 谢谢 ” 。|Khi người khác rót trà cho bạn, gõ hai ngón tay xuống bàn nghĩa là "cảm ơn".
+4|倒 茶 只 倒 七 分 满 ， 不要 倒 满 。 茶 太 满 容易 {烫/冻/吵} 到 客人 ， 不 礼貌 。|Rót trà chỉ rót bảy phần, đừng rót đầy. Trà đầy quá dễ làm bỏng khách, không lịch sự.
+5|相传 乾隆 皇帝 穿 着 普通 衣服 出门 ， 给 仆人 倒 茶 。 仆人 不 敢 {暴露/安慰/模仿} 皇帝 的 身份 ， 就 用 手指 弯曲 代替 下跪 。|Tương truyền vua Càn Long mặc áo thường ra ngoài, rót trà cho người hầu. Người hầu không dám để lộ thân phận vua nên lấy ngón tay gập thay cho quỳ gối.
+6|壶盖 半揭 ， 是 {示意/禁止/阻挠} 续水 ； 双指 轻叩 ， 是 无声 的 谢意 。 茶楼 里 的 规矩 不 见 于 文字 ， 却 人人 心照不宣 。|Nắp ấm hé nửa là ra hiệu thêm nước; hai ngón gõ nhẹ là lời cảm ơn không tiếng. Quy tắc trong trà lâu không ghi thành chữ mà ai cũng ngầm hiểu.
+#960,110,280|广州塔
+a|窗户 外面 有 一 个 很 高 很 高 的 楼 。|Ngoài cửa sổ có một tòa nhà rất cao, rất cao.
+b|它 的 腰 很 细 ， 所以 大家 叫 它 “ 小蛮腰 ” 。|Eo nó rất nhỏ nên mọi người gọi nó là "eo thon".
+c|白日 素颜 ， 入夜 便 披上 霓裳 ， 腰肢 一 拧 ， 直 入 云霄 。|Ban ngày mặt mộc, đêm xuống khoác xiêm y rực rỡ, uốn eo một cái vút lên tận mây.
+1|{看见/再见/不客气} 了 吗 ？ 那个 很 高 的 。|Nhìn thấy chưa? Cái rất cao kia kìa.
+2|它 有 六百 米 高 ， 晚上 有 很多 {颜色/生日/问题} 。|Nó cao sáu trăm mét, buổi tối có rất nhiều màu.
+3|如果 你 不 怕 高 ， 可以 坐 {电梯/地铁/船} 到 最 上面 看 城市 。|Nếu không sợ độ cao, bạn có thể đi thang máy lên tầng cao nhất ngắm thành phố.
+4|从 塔 上 能 看见 {整个/各种/所有 的} 城市 和 珠江 ， 晚上 的 灯光 特别 浪漫 。|Từ trên tháp thấy được cả thành phố và sông Châu Giang, ánh đèn buổi tối đặc biệt lãng mạn.
+5|广州塔 高 六百 米 ， 中间 最 细 的 地方 直径 只 有 二十 多 米 。 这样 的 设计 不仅 好看 ， 还 能 {减小/扩大/忽略} 风 的 影响 。|Tháp Quảng Châu cao 600 mét, chỗ hẹp nhất ở giữa đường kính chỉ hơn hai mươi mét. Thiết kế này không chỉ đẹp mà còn giảm ảnh hưởng của gió.
+6|茶楼 里 的 百年 滋味 与 窗外 的 摩天 高塔 {相映成趣/水火不容/如出一辙} 。 广州人 的 本事 ， 就在于 既 赶 得上 时代 ， 又 不 耽误 一 盅 两 件 。|Hương vị trăm năm trong trà lâu và tháp chọc trời ngoài cửa sổ tôn nhau thành nét thú vị. Cái tài của người Quảng Châu là vừa theo kịp thời đại vừa không lỡ một chung trà hai món điểm tâm.
+#1960,290,240|年桔
+a|往 右边 看 ， 有 一 棵 小树 。|Nhìn sang phải, có một cái cây nhỏ.
+b|过年 的 时候 ， 家家 都 有 它 ， 因为 它 的 名字 听起来 像 “ 吉 ” 。|Dịp Tết nhà nào cũng có nó vì tên nó nghe như chữ "Cát" (may mắn).
+c|不为 果腹 ， 只 为 讨 一 个 好 彩头 。|Không phải để no bụng, chỉ để lấy may.
+1|这个 水果 {大 吗/谁 吗/哪儿 吗} ？ 不 大 ， 很 小 。|Quả này có to không? Không to, rất nhỏ.
+2|{新年/去年/每天} 快乐 ！ 送 你 一 个 橘子 。|Chúc mừng năm mới! Tặng bạn một quả quýt.
+3|在 广东 ， 去 朋友 家 过年 要 带 橘子 。 走 的 时候 ， 主人 {也/只/比} 会 给 你 两 个 。|Ở Quảng Đông, đến nhà bạn ăn Tết phải mang quýt. Lúc về chủ nhà cũng cho bạn hai quả.
+4|广东话 里 “ 桔 ” 和 “ 吉 ” 的 {发音/语法/作者} 一样 ， 所以 摆 一 棵 橘子树 就 表示 “ 大吉大利 ” 。|Trong tiếng Quảng, "quất" và "cát" phát âm giống nhau nên đặt một cây quất là thể hiện "đại cát đại lợi".
+5|中国人 喜欢 利用 {谐音/数字/手势} 送 祝福 ： 鱼 代表 “ 年年 有余 ” ， 苹果 代表 “ 平安 ” ， 而 钟 却 不 能 送 ， 因为 听起来 像 “ 送终 ” 。|Người Trung Quốc thích mượn từ đồng âm để chúc phúc: cá là "năm nào cũng dư dả", táo là "bình an", còn đồng hồ treo thì không được tặng vì nghe như "tiễn người mất".
+6|谐音 {忌讳/漏洞/口号} 看似 迷信 ， 实则 是 人们 与 语言 玩 的 游戏 ： 把 说不出口 的 愿望 ， 寄托 在 一 枚 果子 、 一 尾 鱼 上 ， 含蓄 而 温暖 。|Kiêng kỵ đồng âm trông như mê tín, thật ra là trò chơi của con người với ngôn ngữ: gửi ước nguyện khó nói thành lời vào một trái quả, một con cá, kín đáo mà ấm áp.
+@lan|花:开:富:贵|huā kāi fùguì|Hoa nở phú quý|Lời chúc Tết quen thuộc ở chợ hoa.
+#120,240,280|红花
+a|左边 有 很多 花 ， 都 是 红色 的 。|Bên trái có nhiều hoa, đều màu đỏ.
+b|过年 以前 ， 人们 把 红 红 的 “ 春天 ” 买 回家 。|Trước Tết, người ta mua "mùa xuân" đỏ thắm về nhà.
+c|除夕 前夜 ， 一 城 的 人 都 来 这里 “ 行 大运 ” 。|Trước đêm giao thừa, cả thành phố đến đây "đi lấy vận may".
+1|花 {多少/什么/谁} 钱 ？ 十 块 钱 。|Hoa bao nhiêu tiền? Mười tệ.
+2|{我 想 买/我 想 问/我 想 睡} 一些 花 ， 送给 妈妈 。|Tôi muốn mua ít hoa tặng mẹ.
+3|过年 {以前/以后/时候} 三 天 ， 广州 有 花市 。 街上 除了 花 就 是 人 。|Ba ngày trước Tết, Quảng Châu có chợ hoa. Trên phố ngoài hoa chỉ có người.
+4|广州人 说 ， 没 {逛/租/填} 过 花市 就 不 算 过年 。 买 不 买 没关系 ， 最 重要 的 是 热闹 。|Người Quảng Châu nói chưa dạo chợ hoa thì chưa tính là ăn Tết. Mua hay không cũng được, quan trọng nhất là đông vui.
+5|不同 的 花 有 不同 的 {寓意/重量/产地} ： 桃花 代表 爱情 ， 牡丹 代表 富贵 ， 水仙 代表 团圆 。 单身 的 年轻人 常常 会 带 一 枝 桃花 回家 。|Hoa khác nhau có ngụ ý khác nhau: hoa đào là tình yêu, mẫu đơn là phú quý, thủy tiên là đoàn viên. Người trẻ độc thân hay mang một cành đào về nhà.
+6|广州 花市 的 历史 可 {追溯/推翻/压缩} 至 明清 时期 。 一 株 桃花 或许 只 开 半月 ， 人们 仍 年复一年 地 抬 回家 ， 图 的 便 是 那 份 辞旧迎新 的 仪式感 。|Lịch sử chợ hoa Quảng Châu có thể ngược về thời Minh Thanh. Một cây đào có lẽ chỉ nở nửa tháng, người ta vẫn năm này qua năm khác khiêng về, cốt là cảm giác nghi thức tiễn cũ đón mới ấy.
+#1834,170,340|舞狮
+a|往 右边 走 ， 有 很多 很 高 的 木头 。|Đi sang phải, có nhiều cột gỗ rất cao.
+b|两 个 人 穿 一 件 衣服 ， 在 上面 跳来跳去 。|Hai người mặc chung một bộ đồ, nhảy qua nhảy lại trên đó.
+c|鼓点 骤急 ， 狮头 一 昂 ， 满街 的 目光 都 悬 了 起来 。|Nhịp trống dồn dập, đầu lân ngẩng cao, ánh mắt cả phố đều treo lơ lửng.
+1|{他们/苹果/椅子} 是 狮子 吗 ？ 不 是 ， 他们 是 人 。|Họ là sư tử à? Không, họ là người.
+2|狮子 跳 得 很 高 ， {大家/手表/天气} 都 说 “ 好 ” ！|Lân nhảy rất cao, mọi người đều nói "hay"!
+3|一 个 人 在 前面 ， 一 个 人 在 后面 。 他们 要 一起 {练习/检查/关心} 很多 年 才 能 跳 得 好 。|Một người phía trước, một người phía sau. Họ phải luyện tập cùng nhau nhiều năm mới nhảy đẹp.
+4|狮子 吃 完 青菜 ， 再 {吐/吸/藏} 出来 ， 表示 把 好运 送给 大家 。 这 叫 “ 采青 ” 。|Lân ăn rau xanh xong lại nhả ra, thể hiện tặng may mắn cho mọi người. Việc này gọi là "hái lộc xanh".
+5|后面 的 人 几乎 看不见 路 ， 全 靠 {信任/运气/借口} 和 鼓声 跟 上 同伴 。 在 两 米 多 高 的 柱子 上 ， 一 个 失误 就 可能 受伤 。|Người phía sau hầu như không thấy đường, hoàn toàn nhờ tin tưởng và tiếng trống để theo kịp bạn. Trên cột cao hơn hai mét, một sơ suất là có thể bị thương.
+6|海外 华人 走到 哪里 ， 便 把 舞狮 带到 哪里 。 {铿锵/沙哑/微弱} 的 锣鼓 不只 为 驱邪 纳福 ， 更 在 异乡 的 街头 ， 替 他们 说出 “ 我 从 哪里 来 ” 。|Người Hoa hải ngoại đi đến đâu mang múa lân đến đó. Tiếng chiêng trống vang rền không chỉ để trừ tà đón phúc mà còn thay họ nói lên "tôi từ đâu đến" trên đường phố xứ người.
+#1100,180,320|骑楼
+a|路 的 旁边 有 很多 老 房子 ， 有 很多 窗户 。|Bên đường có nhiều nhà cũ, có nhiều cửa sổ.
+b|下雨 了 不 用 怕 ， 走 在 它 的 “ 肚子 ” 下面 就 好 。|Mưa cũng không sợ, đi dưới "bụng" của nó là được.
+c|楼 骑 在 人行道 上 ， 为 路人 留 一 片 不 收钱 的 荫凉 。|Nhà cưỡi trên vỉa hè, chừa cho người qua đường một khoảng râm mát không lấy tiền.
+1|下雨 {了/的/吗} ， 我们 去 里面 吧 。|Mưa rồi, chúng ta vào trong đi.
+2|这里 的 天气 很 热 ， {也/最/别} 常常 下雨 。|Thời tiết ở đây rất nóng, cũng hay mưa.
+3|楼上 住 人 ， 楼下 是 商店 。 {下雨/上课/生病} 的 时候 ， 客人 也 可以 慢慢 买 东西 。|Trên lầu người ở, dưới là cửa hàng. Khi mưa, khách vẫn có thể thong thả mua đồ.
+4|这 种 房子 叫 “ 骑楼 ” 。 夏天 太阳 很 大 ， 人们 走 在 下面 也 不 会 {晒/冻/饿} 着 。|Loại nhà này gọi là "kỵ lâu". Mùa hè nắng to, người đi bên dưới cũng không bị nắng.
+5|骑楼 {融合/区分/限制} 了 中国 和 西方 的 建筑 风格 ， 在 东南亚 的 许多 城市 也 能 见到 ， 比如 越南 的 会安 和 堤岸 一带 就 有 类似 的 老 街 。|Kỵ lâu dung hợp phong cách kiến trúc Trung Quốc và phương Tây, ở nhiều thành phố Đông Nam Á cũng thấy, ví dụ vùng Hội An và Chợ Lớn của Việt Nam có phố cổ tương tự.
+6|一 根 廊柱 ， 让 出 的 是 私家 的 {地盘/怨恨/荣誉} ， 换来 的 是 整 条 街 的 生意 。 精明 与 厚道 ， 在 岭南 商人 身上 从来 不 矛盾 。|Một hàng cột hiên nhường ra phần đất nhà mình, đổi lại là việc làm ăn của cả con phố. Khôn khéo và phúc hậu chưa bao giờ mâu thuẫn trên thương nhân Lĩnh Nam.
+#862,265,300|五羊 的 故事
+a|去 看 写 着 “ 花市 ” 的 牌子 。|Hãy đi xem tấm biển viết "Chợ hoa".
+b|这 座 城市 也 叫 “ 羊城 ” ， 为什么 ？ 去 牌子 那儿 问问 。|Thành phố này còn gọi là "Thành phố dê", vì sao? Đến tấm biển hỏi thử.
+c|此城 别名 ， 与 五 只 衔穗 而 来 的 神兽 有关 。|Biệt danh của thành phố này liên quan tới năm con thần thú ngậm bông lúa đến.
+1|{五/人/好} 个 羊 ， 都 很 漂亮 。|Năm con dê, đều rất đẹp.
+2|很 早 以前 ， 这里 的 人 没有 东西 {吃/看/听} 。|Rất lâu trước đây, người ở đây không có gì ăn.
+3|有 一 天 ， 五 个 神仙 {骑/切/换} 着 五 只 羊 来 了 ， 给 了 大家 很多 米 。|Một hôm, năm vị tiên cưỡi năm con dê đến, cho mọi người rất nhiều gạo.
+4|神仙 走 了 以后 ， 五 只 羊 {变成/感谢/超过} 了 石头 ， 留 在 这里 。 所以 广州 也 叫 “ 羊城 ” 。|Sau khi tiên đi, năm con dê biến thành đá, ở lại đây. Vì thế Quảng Châu còn gọi là "Dương Thành".
+5|越秀 公园 里 的 五羊 {雕塑/菜谱/合同} 是 广州 的 标志 。 最 大 的 那 只 羊 嘴里 还 衔 着 稻穗 ， 象征 丰收 。|Tượng Năm con dê trong công viên Việt Tú là biểu tượng Quảng Châu. Con dê lớn nhất ngậm bông lúa trong miệng, tượng trưng được mùa.
+6|神话 往往 是 历史 的 {投影/累赘/悬念} ： 学者 推测 ， 五羊 传说 或许 记录 了 北方 移民 携 稻种 与 牲畜 南迁 的 往事 。|Thần thoại thường là hình chiếu của lịch sử: học giả phỏng đoán truyền thuyết năm con dê có lẽ ghi lại chuyện di dân phương Bắc mang giống lúa và gia súc xuống phương Nam.
+@ho|淡妆:浓抹:总:相宜|dànzhuāng nóngmǒ zǒng xiāngyí|Trang điểm nhạt hay đậm đều hợp|Tô Thức ví Tây Hồ với nàng Tây Thi.
+#420,150,280|雷峰塔
+a|水 的 后面 有 一 个 很 高 的 塔 。|Sau mặt nước có một ngọn tháp rất cao.
+b|听说 下面 住 过 一 条 白色 的 蛇 。|Nghe nói bên dưới từng có một con rắn trắng ở.
+c|夕照 之中 ， 它 压 着 一 段 人妖 殊途 的 爱情 。|Trong nắng chiều, nó đè lên một mối tình người và yêu khác đường.
+1|她 {叫/吃/去} 白娘子 ， 她 很 漂亮 。|Cô ấy tên là Bạch Nương Tử, cô ấy rất đẹp.
+2|白娘子 不 是 人 ， 她 是 一 条 蛇 。 她 {爱/卖/洗} 上 了 许仙 。|Bạch Nương Tử không phải người, nàng là một con rắn. Nàng yêu Hứa Tiên.
+3|他们 在 桥 上 遇到 ， 那 天 下雨 ， 许仙 把 {伞/碗/票} 借给 了 她 。 后来 他们 结婚 了 。|Họ gặp nhau trên cầu, hôm đó trời mưa, Hứa Tiên cho nàng mượn ô. Về sau họ cưới nhau.
+4|法海 和尚 {反对/支持/羡慕} 他们 在 一起 ， 把 白娘子 关 在 了 雷峰塔 下面 。|Hòa thượng Pháp Hải phản đối họ ở bên nhau, nhốt Bạch Nương Tử dưới tháp Lôi Phong.
+5|1924 年 ， 老 雷峰塔 突然 {倒塌/开放/升级} 。 因为 人们 相信 塔砖 能 带来 好运 ， 几百年 来 不断 有 人 偷偷 挖走 砖块 。|Năm 1924 tháp Lôi Phong cũ đột nhiên sụp đổ. Vì người ta tin gạch tháp mang lại may mắn nên mấy trăm năm liên tục có người lén đào gạch đi.
+6|鲁迅 听说 塔 倒 ， 写下 杂文 {拍手称快/痛心疾首/漠不关心} ， 认为 压迫 自由 爱情 的 象征 终于 坍塌 。 如今 的 新塔 建 在 旧址 之上 ， 游人 登塔 ， 念 的 却 还 是 那 段 情 。|Lỗ Tấn nghe tin tháp đổ, viết tạp văn vỗ tay hả hê, cho rằng biểu tượng áp bức tình yêu tự do cuối cùng đã sụp. Tháp mới ngày nay xây trên nền cũ, du khách lên tháp vẫn nhớ về mối tình ấy.
+#640,310,260|荷花
+a|它 在 水 上面 ， 是 粉红色 的 花 。|Nó ở trên mặt nước, là bông hoa màu hồng.
+b|它 的 脚 在 泥 里 ， 脸 却 很 干净 。|Chân nó ở trong bùn mà mặt lại rất sạch.
+c|出 淤泥 而 不染 ， 濯 清涟 而 不妖 。|Gần bùn mà chẳng hôi tanh mùi bùn, tắm sóng trong mà không lẳng lơ.
+1|水里 有 花 ， 花 {下面/先生/今天} 有 鱼 。|Trong nước có hoa, dưới hoa có cá.
+2|夏天 去 西湖 看 荷花 ， {六月/冬天/晚饭} 最 漂亮 。|Mùa hè đến Tây Hồ ngắm sen, tháng Sáu đẹp nhất.
+3|荷花 不但 好看 ， 而且 能 吃 。 荷叶 可以 {包/骑/借} 米饭 ， 做 出来 很 香 。|Hoa sen không chỉ đẹp mà còn ăn được. Lá sen có thể gói cơm, làm ra rất thơm.
+4|中国人 觉得 荷花 像 {诚实/粗心/马虎} 的 人 ： 住 的 地方 不 好 ， 但是 自己 一直 很 干净 。|Người Trung Quốc thấy hoa sen giống người chính trực: nơi ở không tốt nhưng bản thân luôn trong sạch.
+5|科学家 从 荷叶 上 得到 {启发/赔偿/教训} ： 水 在 叶子 上 会 变成 圆珠 滚走 ， 顺便 带走 灰尘 。 现在 有 的 玻璃 也 用 了 这 种 原理 。|Nhà khoa học được lá sen gợi ý: nước trên lá thành giọt tròn lăn đi, tiện thể cuốn theo bụi. Nay có loại kính cũng dùng nguyên lý này.
+6|诗人 杨万里 写道 ： “ 接天 莲叶 无穷 碧 ， 映日 荷花 别样 红 。 ” 寥寥 十四 字 ， 不 见 一 个 “ 美 ” 字 ， 却 将 六月 西湖 写 得 {淋漓尽致/含糊其辞/支离破碎} 。|Nhà thơ Dương Vạn Lý viết: "Lá sen liền trời xanh vô tận, hoa sen ánh nắng đỏ khác thường." Vỏn vẹn mười bốn chữ, không có chữ "đẹp" nào mà tả Tây Hồ tháng Sáu đến tận cùng.
+#350,295,220|小船
+a|它 在 水 上 走 ， 人 坐 在 里面 。|Nó đi trên nước, người ngồi trong đó.
+b|它 没有 脚 ， 可是 可以 带 你 去 湖 的 中间 。|Nó không có chân nhưng đưa được bạn ra giữa hồ.
+c|一 叶 轻舟 ， 摇碎 了 满湖 的 月光 。|Một lá thuyền nhẹ chèo vỡ ánh trăng đầy hồ.
+1|我们 {坐/吃/写} 船 去 吧 。 好 ！|Chúng ta đi thuyền nhé. Được!
+2|坐 船 去 中间 的 小 岛 要 {二十 分钟/二十 块 肉/二十 岁} 。|Đi thuyền ra đảo nhỏ ở giữa mất hai mươi phút.
+3|湖 中间 有 三 个 小 石塔 。 中秋节 晚上 ， 人们 在 里面 {放/问/选} 上 灯 ， 就 像 有 很多 月亮 。|Giữa hồ có ba tháp đá nhỏ. Đêm Trung thu người ta đặt đèn vào trong, như có thật nhiều mặt trăng.
+4|这个 地方 叫 “ 三潭印月 ” ， 就 印 在 一 元 钱 的 {背面/旁边/周围} 。|Nơi này gọi là "Tam Đàn Ấn Nguyệt", in ngay ở mặt sau tờ một tệ.
+5|每 座 石塔 有 五 个 圆孔 。 点 上 灯 ， 贴 上 薄纸 ， 灯光 、 月光 和 水中 的 {倒影/垃圾/波浪} 加 在 一起 ， 据说 能 看到 三十三 个 月亮 。|Mỗi tháp đá có năm lỗ tròn. Thắp đèn, dán giấy mỏng, ánh đèn, ánh trăng và bóng trong nước cộng lại, nghe nói thấy được 33 mặt trăng.
+6|苏轼 任 杭州 知州 时 {疏浚/填平/出售} 西湖 ， 将 挖出 的 淤泥 筑成 长堤 ， 又 立 石塔 为 界 ， 禁止 在 塔内 种植 ， 以免 湖面 再度 淤塞 。 实用 的 工程 ， 竟 成 了 千古 名景 。|Khi làm tri châu Hàng Châu, Tô Thức nạo vét Tây Hồ, lấy bùn đắp thành đê dài, lại dựng tháp đá làm mốc, cấm trồng trọt trong phạm vi tháp để hồ khỏi bồi lấp lần nữa. Công trình thực dụng lại thành danh thắng nghìn đời.
+#2220,280,300|断桥
+a|最 右边 有 一 个 桥 。 它 叫 “ 断桥 ” 。|Ngoài cùng bên phải có cây cầu. Nó tên là "Cầu Gãy".
+b|名字 说 它 坏 了 ， 其实 它 一点儿 也 没 坏 。|Tên nói nó hỏng rồi, thật ra nó chẳng hỏng chút nào.
+c|桥 未 断 ， 断 的 是 看桥人 的 心肠 。|Cầu chưa gãy, gãy là lòng người ngắm cầu.
+1|桥 在 {哪儿/什么/谁} ？ 在 那儿 。|Cầu ở đâu? Ở đằng kia.
+2|下雪 的 时候 ， 很多 人 来 这里 {看/吃/开} 桥 。|Khi tuyết rơi, rất nhiều người đến đây ngắm cầu.
+3|下雪 以后 ， 桥 上 的 雪 先 {化/来/走} 了 一半 ， 远 远 地 看 ， 桥 好像 断 了 。|Sau khi tuyết rơi, tuyết trên cầu tan một nửa trước, nhìn từ xa cầu như bị gãy.
+4|白娘子 和 许仙 就 是 在 这里 认识 的 ， {因此/然而/否则} 很多 年轻人 喜欢 来 这里 约会 。|Bạch Nương Tử và Hứa Tiên quen nhau ở đây, vì vậy nhiều bạn trẻ thích đến đây hẹn hò.
+5|关于 断桥 名字 的 {来历/材料/长度} 有 好几 种 说法 ： 有人 说 因为 残雪 ， 有人 说 因为 路 到 这里 就 断 了 。|Về lai lịch tên Cầu Gãy có mấy cách nói: có người bảo vì tuyết sót, có người bảo vì đường đến đây thì đứt.
+6|杭州人 笑称 西湖 三 绝 ： “ 断桥 不 断 ， 孤山 不 孤 ， 长桥 不 长 。 ” 名实 {不符/相同/兼备} ， 反倒 惹人 遐想 。|Người Hàng Châu đùa rằng Tây Hồ có ba điều lạ: "Cầu Gãy không gãy, núi Cô không cô, cầu Dài không dài." Tên và thực không khớp lại càng gợi trí tưởng tượng.
+@cha|细:水:长:流|xì shuǐ cháng liú|Nước nhỏ chảy dài|Làm việc đều đều từng chút một thì bền, học tiếng cũng vậy.
+#900,180,380|茶树
+a|山上 绿色 的 小树 ， 都 是 它 。|Những cây nhỏ màu xanh trên núi đều là nó.
+b|春天 它 长 出 小 手 ， 人们 就 来 跟 它 “ 握手 ” 。|Mùa xuân nó mọc ra bàn tay nhỏ, người ta đến "bắt tay" nó.
+c|一 芽 一 叶 ， 须 赶 在 清明 前 的 晨露 里 摘下 。|Một búp một lá, phải hái trong sương sớm trước Thanh Minh.
+1|这 是 茶 。 {我/我们/他} 都 爱 喝 茶 。|Đây là trà. Chúng tôi đều thích uống trà.
+2|春天 的 茶 {最/再/没} 好喝 ， 也 最 贵 。|Trà mùa xuân ngon nhất, cũng đắt nhất.
+3|做 茶 很 辛苦 ， 要 早上 四五 点 起床 ， 用 手 一 个 一 个 地 {摘/扔/买} 。|Làm trà rất vất vả, phải dậy lúc bốn năm giờ sáng, hái từng búp bằng tay.
+4|做 一 斤 好 茶 {大约/从来/难道} 需要 六万 个 小 芽 ， 所以 清明节 以前 的 茶 特别 贵 。|Làm một cân trà ngon cần khoảng sáu vạn búp nhỏ nên trà trước tiết Thanh Minh đặc biệt đắt.
+5|采 茶 时 不 能 用 指甲 掐 ， 只 能 用 手指 轻轻 {提/砍/撕} ， 否则 茶芽 会 变黑 ， 影响 味道 。|Khi hái không được bấm bằng móng tay, chỉ được dùng ngón tay nhấc nhẹ, nếu không búp trà sẽ thâm đen, ảnh hưởng hương vị.
+6|采 下 的 鲜叶 须 当日 炒制 。 茶师 徒手 在 两百 度 的 铁锅 中 翻炒 ， 抓 、 抖 、 压 、 磨 ， {一气呵成/漫不经心/半信半疑} ， 掌心 的 厚茧 便 是 他们 的 勋章 。|Lá tươi hái xuống phải sao trong ngày. Thợ trà tay không đảo trong chảo sắt hai trăm độ: bốc, rũ, ép, miết liền một mạch, lớp chai dày trong lòng bàn tay là huân chương của họ.
+#1270,310,240|龙井
+a|那里 有 水 ， 是 从 地 下面 来 的 。|Ở đó có nước, đến từ dưới lòng đất.
+b|名字 里 有 “ 龙 ” ， 可是 里面 只有 水 。|Trong tên có "rồng" nhưng bên trong chỉ có nước.
+c|好 茶 配 好 水 ， 茶名 便 取自 这 一 眼 清泉 。|Trà ngon đi với nước ngon, tên trà lấy từ chính mạch suối trong này.
+1|水 里面 有 {什么/哪/怎么} ？ 没有 什么 。|Trong nước có gì? Chẳng có gì.
+2|以前 的 人 说 ， 水 里面 有 一 条 {龙/狗/路} 。|Người xưa nói trong nước có một con rồng.
+3|很久 没 下雨 的 时候 ， 这里 也 {还是/或者/只要} 有 水 ， 所以 大家 相信 里面 住 着 龙 。|Khi lâu không mưa, ở đây vẫn có nước nên mọi người tin trong đó có rồng ở.
+4|泡 龙井茶 ， 水 不 能 太 热 ， 八十 {度/斤/米} 左右 最 合适 ， 要不然 茶叶 会 变黄 。|Pha trà Long Tỉnh nước không được quá nóng, khoảng tám mươi độ là hợp nhất, nếu không lá trà sẽ vàng.
+5|“ 龙井 ” 既 是 地名 ， 又 是 泉名 ， 还 是 茶名 。 当地人 认为 ， 用 虎跑泉 的 水 {泡/煎/洒} 龙井茶 ， 才 是 “ 双绝 ” 。|"Long Tỉnh" vừa là tên đất, vừa là tên suối, lại là tên trà. Người địa phương cho rằng dùng nước suối Hổ Bào pha trà Long Tỉnh mới là "song tuyệt".
+6|用 木棍 搅动 泉水 ， 水面 会 浮现 一 道 蜿蜒 的 分水线 ， 宛如 {游龙/枯木/蛛网} 。 科学 上 是 泉水 与 雨水 比重 不同 所致 ， 古人 却 认定 那 是 龙 在 翻身 。|Lấy gậy khuấy nước suối, mặt nước hiện một đường phân thủy uốn lượn như rồng bơi. Về khoa học là do tỷ trọng nước suối và nước mưa khác nhau, người xưa lại tin chắc đó là rồng trở mình.
+#900,246,320|喝 茶
+a|长 桌子 上 有 杯子 ， 我们 去 坐 一 坐 。|Trên bàn dài có cốc, chúng ta đến ngồi một lát.
+b|叶子 在 水里 跳舞 ， 你 先 用 眼睛 “ 喝 ” 。|Lá múa trong nước, bạn "uống" bằng mắt trước đã.
+c|色绿 、 香郁 、 味甘 、 形美 ， 四绝 尽 在 一 杯 。|Màu xanh, hương đượm, vị ngọt, dáng đẹp, bốn điều tuyệt gói trong một chén.
+1|茶 很 {热/书/人} ， 你 慢慢 喝 。|Trà rất nóng, bạn uống từ từ.
+2|我 不 要 糖 ， 也 不 要 牛奶 ， 茶 {自己/一起/别人} 就 很 香 。|Tôi không cần đường, cũng không cần sữa, trà tự nó đã rất thơm.
+3|喝 龙井茶 要 用 {玻璃/铁/纸} 杯子 ， 这样 可以 看见 叶子 在 水里 上 上 下 下 。|Uống trà Long Tỉnh phải dùng cốc thủy tinh, như vậy thấy được lá lên lên xuống xuống trong nước.
+4|第一 口 有点儿 {苦/咸/油} ， 过 一会儿 嘴里 就 变 甜 了 。 有人 说 ， 这 跟 生活 一样 。|Ngụm đầu hơi đắng, một lát sau trong miệng thành ngọt. Có người nói điều này giống cuộc đời.
+5|客来 敬茶 是 中国人 的 {传统/义务/幻想} 。 主人 双手 递 上 茶 ， 客人 也 应该 双手 接 过来 。|Khách đến mời trà là truyền thống của người Trung Quốc. Chủ nhà đưa trà bằng hai tay, khách cũng nên nhận bằng hai tay.
+6|“ 茶 ” 字 传 遍 世界 ： 走 陆路 的 多 读 作 “ cha ” ， 走 海路 的 多 读 作 “ te ” 。 一 个 字 的 发音 ， 竟 {勾勒/抹杀/混淆} 出 了 古代 贸易 的 版图 。|Chữ "trà" truyền khắp thế giới: nơi theo đường bộ phần nhiều đọc là "cha", nơi theo đường biển phần nhiều đọc là "te". Cách phát âm một chữ lại phác ra bản đồ thương mại thời xưa.
+#1980,210,300|老树 的 秘密
+a|右边 有 一 棵 很 大 的 树 ， 下面 可以 休息 。|Bên phải có một cây rất to, bên dưới nghỉ được.
+b|它 的 年纪 比 你 爷爷 的 爷爷 还 大 。|Tuổi nó còn lớn hơn ông của ông bạn.
+c|它 听 过 皇帝 的 赞叹 ， 也 听 过 茶农 的 山歌 。|Nó từng nghe lời khen của hoàng đế, cũng từng nghe khúc hát của người trồng trà.
+1|爷爷 {在/是/有} 树 下面 喝 茶 。|Ông đang uống trà dưới gốc cây.
+2|这 棵 树 有 八百 {岁/点/块} 了 ！|Cái cây này tám trăm tuổi rồi!
+3|很 久 以前 ， 一 个 皇帝 来 这里 喝 茶 。 他 非常 {满意/难过/生气} ， 把 十八 棵 茶树 变成 了 “ 皇帝 的 茶 ” 。|Rất lâu trước đây, một hoàng đế đến đây uống trà. Ông vô cùng hài lòng, biến mười tám cây trà thành "trà của vua".
+4|那 位 皇帝 是 乾隆 ， 他 {一共/恐怕/刚刚} 来 过 杭州 六 次 。 十八 棵 “ 御茶 ” 现在 还 能 看到 。|Vị hoàng đế ấy là Càn Long, ông đến Hàng Châu tổng cộng sáu lần. Mười tám cây "ngự trà" nay vẫn còn xem được.
+5|传说 乾隆 正 在 采茶 ， {忽然/仿佛/逐渐} 听说 母亲 生病 ， 就 把 茶叶 装进 袖子 赶 回 北京 。 茶叶 被 压扁 了 ， 太后 喝 了 却 很快 好 了 ， 从此 龙井 就 做成 扁 的 。|Tương truyền Càn Long đang hái trà, bỗng nghe tin mẹ ốm, bèn nhét lá trà vào tay áo vội về Bắc Kinh. Lá trà bị ép dẹt, thái hậu uống vào lại nhanh khỏi, từ đó trà Long Tỉnh được làm dẹt.
+6|传说 真假 参半 ， 却 {道出/掩饰/杜绝} 了 一 个 事实 ： 名茶 之 “ 名 ” ， 一半 在 水土 与 手艺 ， 一半 在 故事 。 我们 品 的 是 茶 ， 也 是 历史 。|Truyền thuyết nửa thật nửa giả nhưng nói ra một sự thật: cái "danh" của danh trà, một nửa ở đất nước và tay nghề, một nửa ở câu chuyện. Ta thưởng thức trà, cũng là thưởng thức lịch sử.

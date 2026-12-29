@@ -1,0 +1,164 @@
+@gu|小:桥:流水:人家|xiǎoqiáo liúshuǐ rénjiā|Cầu nhỏ, nước chảy, nhà ai|Câu thơ của Mã Trí Viễn, rất giống cảnh Lệ Giang.
+#520,260,260|水车
+a|它 很 大 ， 是 圆 的 ， 在 水 里面 走 。|Nó rất to, hình tròn, đi trong nước.
+b|它 一直 在 走 ， 可是 从来 没有 离开 这里 。|Nó cứ đi mãi mà chưa bao giờ rời khỏi đây.
+c|流水 推 着 它 转 ， 它 又 把 时光 一 圈 圈 送 走 。|Nước chảy đẩy nó quay, nó lại tiễn thời gian đi từng vòng.
+1|这个 很 大 ！ 里面 有 {水/人/书} 。|Cái này to quá! Bên trong có nước.
+2|水 {从/比/对} 山上 来 ， 走 过 每 个 人 的 家 。|Nước từ trên núi đến, đi qua nhà mỗi người.
+3|丽江 的 水 是 雪山 上 的 雪 变成 的 ， 又 {干净/着急/旧} 又 冷 。|Nước Lệ Giang là tuyết trên núi tuyết biến thành, vừa sạch vừa lạnh.
+4|古城 的 人 用水 很 有 {规定/困难/爱情} ： 第一 个 池子 喝水 ， 第二 个 洗 菜 ， 第三 个 洗 衣服 。|Người phố cổ dùng nước rất có quy định: bể thứ nhất để uống, bể thứ hai rửa rau, bể thứ ba giặt quần áo.
+5|这 种 “ 三眼井 ” 既 节约 又 卫生 ， {体现/破坏/代替} 了 纳西族 人 尊重 自然 的 态度 。|Loại "giếng ba mắt" này vừa tiết kiệm vừa vệ sinh, thể hiện thái độ tôn trọng thiên nhiên của người Nạp Tây.
+6|纳西族 相信 人 与 自然 是 {同父异母/萍水相逢/势不两立} 的 兄弟 ， 向 自然 索取 之后 必须 偿还 。 这 种 朴素 的 生态观 ， 比 现代 环保 理念 早 了 数百年 。|Người Nạp Tây tin con người và thiên nhiên là anh em cùng cha khác mẹ, lấy của thiên nhiên thì phải trả. Quan niệm sinh thái mộc mạc này đi trước lý tưởng môi trường hiện đại mấy trăm năm.
+#900,190,320|东巴 文字
+a|中间 有 一 个 大 白墙 ， 上面 可以 写 字 。|Ở giữa có một bức tường trắng lớn, trên đó viết chữ được.
+b|这里 的 字 像 小 画儿 ， 孩子 也 能 猜出来 。|Chữ ở đây như những bức tranh nhỏ, trẻ con cũng đoán được.
+c|画 与 字 尚未 分家 ， 太阳 仍 是 圆 的 ， 山 仍 有 峰 。|Khi tranh và chữ còn chưa tách, mặt trời vẫn tròn, núi vẫn có đỉnh.
+1|这个 字 是 “ 人 ” ， {那/哪/谁} 个 字 是 “ 水 ” 。|Chữ này là "người", chữ kia là "nước".
+2|这里 的 字 很 有意思 ， {跟/被/往} 画儿 一样 。|Chữ ở đây rất thú vị, giống như tranh.
+3|这 种 字 叫 东巴文 。 想 写 “ 太阳 ” ， 就 {画/听/找} 一 个 圆 圆 的 太阳 。|Loại chữ này gọi là chữ Đông Ba. Muốn viết "mặt trời" thì vẽ một mặt trời tròn.
+4|东巴文 有 一千 多 个 字 ， 是 {世界/经济/交通} 上 很 少 还 在 使用 的 图画 文字 。|Chữ Đông Ba có hơn một nghìn chữ, là một trong rất ít chữ tượng hình trên thế giới còn được dùng.
+5|“ 东巴 ” 的 意思 是 “ 有 智慧 的 人 ” 。 他们 用 这 种 文字 {记录/夸张/阻止} 故事 、 舞蹈 和 治病 的 方法 。|"Đông Ba" nghĩa là "người có trí tuệ". Họ dùng chữ này ghi lại truyện kể, điệu múa và cách chữa bệnh.
+6|东巴 经书 往往 只 写下 关键 的 符号 ， 其余 全 凭 诵经 者 {记忆/翻译/审批} 补足 。 传承人 日渐 老去 ， 如何 让 这 “ 活化石 ” 不 至于 失传 ， 已 迫在眉睫 。|Kinh Đông Ba thường chỉ viết những ký hiệu then chốt, phần còn lại dựa cả vào trí nhớ người tụng. Người truyền thừa ngày một già, làm sao để "hóa thạch sống" này không thất truyền đã là việc cấp bách.
+#1168,190,260|花树
+a|它 是 粉红色 的 ， 春天 来 了 ， 它 最 漂亮 。|Nó màu hồng, xuân đến nó đẹp nhất.
+b|它 换 了 一 件 粉 衣服 ， 风 一 来 ， 衣服 就 飞走 了 。|Nó thay một chiếc áo hồng, gió đến là áo bay mất.
+c|满树 繁花 ， 落 在 青石板 上 ， 比 开 在 枝头 更 动人 。|Hoa đầy cây rơi trên đá xanh còn rung động hơn khi nở trên cành.
+1|花 {很/都/不} 漂亮 ！ 我 爱 花 。|Hoa rất đẹp! Tôi yêu hoa.
+2|这里 每天 都 是 {春天/明天/冬天} 吗 ？ 天气 真 好 ！|Ở đây ngày nào cũng là mùa xuân sao? Thời tiết đẹp quá!
+3|云南 的 天气 很 {舒服/重要/简单} ， 夏天 不 热 ， 冬天 不 冷 ， 一 年 都 有 花 。|Thời tiết Vân Nam rất dễ chịu, hè không nóng, đông không lạnh, quanh năm có hoa.
+4|云南人 不但 看 花 ， 还 吃 花 。 用 玫瑰花 做 的 鲜花饼 又 香 又 甜 ， 是 最 {受欢迎/没意思/不合适} 的 礼物 。|Người Vân Nam không chỉ ngắm hoa mà còn ăn hoa. Bánh hoa tươi làm từ hoa hồng vừa thơm vừa ngọt, là món quà được ưa chuộng nhất.
+5|昆明 有 亚洲 最大 的 鲜花 市场 之一 ， 每天 {交易/捐献/淘汰} 上千万 枝 鲜花 。 你 在 别 的 城市 买 的 玫瑰 ， 很 可能 就 来自 云南 。|Côn Minh có một trong những chợ hoa tươi lớn nhất châu Á, mỗi ngày giao dịch hàng chục triệu cành. Hoa hồng bạn mua ở thành phố khác rất có thể đến từ Vân Nam.
+6|许多 人 来 丽江 ， 原本 只 打算 {逗留/侵占/投诉} 三五日 ， 最后 却 开 起 客栈 ， 一 住 便 是 十年 。 让 人 留下 的 或许 不是 花 ， 而是 慢 下来 的 自己 。|Nhiều người đến Lệ Giang vốn chỉ định lưu lại dăm ba ngày, cuối cùng lại mở quán trọ, ở một mạch mười năm. Thứ giữ người ta lại có lẽ không phải hoa mà là chính mình khi sống chậm.
+#2290,300,280|石桥
+a|最 右边 有 一 个 桥 ， 桥 下面 有 水 。|Ngoài cùng bên phải có một cây cầu, dưới cầu có nước.
+b|马 和 商人 都 从 它 的 背 上 走 过 。|Ngựa và thương nhân đều đi qua trên lưng nó.
+c|青石 被 马蹄 磨 得 发亮 ， 茶香 仿佛 仍 留在 石缝 里 。|Đá xanh bị móng ngựa mài sáng bóng, hương trà như còn vương trong khe đá.
+1|我 {家/钱/菜} 在 那儿 。 你 来 吗 ？|Nhà tôi ở đằng kia. Bạn có đến không?
+2|过 了 桥 {就/还/最} 到 了 ， 很 近 。|Qua cầu là đến, rất gần.
+3|丽江 有 三百 多 {座/本/件} 桥 ， 每 座 桥 都 有 自己 的 故事 。|Lệ Giang có hơn ba trăm cây cầu, cầu nào cũng có câu chuyện riêng.
+4|以前 ， 商人 用 马 把 茶叶 送到 西藏 ， 再 把 那里 的 马 带 回来 。 这 条 路 叫 茶马古道 ， {条件/成绩/镜子} 非常 艰苦 。|Ngày xưa thương nhân dùng ngựa chở trà đến Tây Tạng rồi mang ngựa ở đó về. Con đường này gọi là Trà Mã Cổ Đạo, điều kiện vô cùng gian khổ.
+5|马帮 走 一 趟 往往 要 几 个 月 ， 途中 要 {翻越/填写/赞美} 雪山 、 渡过 大江 。 走 在 最 前面 的 马 ， 头上 会 戴 一 面 小 镜子 和 红花 。|Đoàn ngựa thồ đi một chuyến thường mất mấy tháng, dọc đường phải vượt núi tuyết, qua sông lớn. Con ngựa đi đầu đội trên đầu một chiếc gương nhỏ và hoa đỏ.
+6|古城 至今 没有 城墙 。 相传 统治 此地 的 木氏 土司 {忌讳/崇拜/炫耀} “ 木 ” 字 加 框 便 成 “ 困 ” 字 ， 故 不 筑城 。 真伪 难辨 ， 却 为 古城 平添 几 分 趣味 。|Phố cổ đến nay không có tường thành. Tương truyền thổ ty họ Mộc cai trị nơi này kiêng chữ "Mộc" 木 thêm khung thành chữ "Khốn" 困 nên không xây thành. Thật giả khó phân, nhưng thêm vài phần thú vị cho phố cổ.
+@tuyet|人外:有人:天外:有天|rén wài yǒu rén, tiān wài yǒu tiān|Ngoài người còn có người, ngoài trời còn có trời|Đứng trước núi cao mới thấy mình nhỏ bé.
+#560,88,260|缆车
+a|它 在 天上 走 ， 不 是 飞机 。|Nó đi trên trời, không phải máy bay.
+b|一 个 小 房子 ， 带 着 你 飞 过 森林 。|Một ngôi nhà nhỏ đưa bạn bay qua rừng.
+c|悬于 一 线 ， 窗外 由 绿 转 白 ， 仿佛 穿过 四季 。|Treo trên một sợi dây, ngoài cửa sổ từ xanh chuyển sang trắng, như đi xuyên bốn mùa.
+1|我 {不/没/也} 想 走 ， 我 想 坐 车 。|Tôi không muốn đi bộ, tôi muốn đi xe.
+2|坐 缆车 {上/吃/开} 山 ， 十 分钟 就 到 了 。|Đi cáp treo lên núi, mười phút là đến.
+3|在 山 下面 ， 人们 穿 衬衫 ； 到 了 上面 ， 就 要 {穿/买/脱} 很 厚 的 衣服 了 。|Dưới núi người ta mặc sơ mi; lên trên thì phải mặc áo rất dày.
+4|坐 缆车 可以 到 四千五百 米 的 地方 。 那里 空气 少 ， 走 几 步 就 会 {头疼/吃惊/骄傲} ， 所以 要 慢慢 走 。|Đi cáp treo lên được chỗ cao 4500 mét. Ở đó ít không khí, đi mấy bước là đau đầu nên phải đi từ từ.
+5|很多 游客 会 带 一 瓶 氧气 上山 。 导游 总是 {提醒/讽刺/命令} 大家 ： 别 跑 、 别 跳 ， 也 别 太 激动 。|Nhiều du khách mang bình oxy lên núi. Hướng dẫn viên luôn nhắc mọi người: đừng chạy, đừng nhảy, cũng đừng quá phấn khích.
+6|短短 十余 分钟 ， 车厢 {攀升/坠落/徘徊} 上千 米 ， 植被 由 阔叶林 渐变 为 针叶林 ， 继而 只 剩 裸岩 与 冰雪 。 所谓 “ 一山 有 四季 ” ， 并非 夸张 。|Chỉ hơn mười phút, khoang cáp lên cao cả nghìn mét, thảm thực vật từ rừng lá rộng chuyển dần sang rừng lá kim, rồi chỉ còn đá trần và băng tuyết. Câu "một núi có bốn mùa" không hề nói quá.
+#905,120,380|雪山
+a|它 很 高 ， 上面 是 白色 的 。|Nó rất cao, phía trên màu trắng.
+b|它 一 年 四季 都 戴 着 白 帽子 。|Bốn mùa quanh năm nó đều đội mũ trắng.
+c|十三 座 峰 相连 ， 宛如 一 条 玉龙 横卧 云端 。|Mười ba đỉnh nối nhau, như con rồng ngọc nằm ngang tầng mây.
+1|山 很 高 ， 天气 很 {冷/热/少} 。|Núi rất cao, thời tiết rất lạnh.
+2|玉龙雪山 有 五千五百 多 米 ， {没有/已经/可以} 人 到 过 最 上面 。|Núi tuyết Ngọc Long cao hơn 5500 mét, chưa có ai lên tới đỉnh.
+3|纳西族 人 觉得 这 座 山 是 他们 的 神 ， 会 {保护/检查/忘记} 他们 ， 所以 不 能 爬 到 最 高 的 地方 。|Người Nạp Tây thấy ngọn núi này là thần của họ, sẽ bảo vệ họ nên không được leo tới chỗ cao nhất.
+4|这 座 山 的 石头 容易 掉 ， 天气 变化 又 快 ， {所以/虽然/即使} 到 现在 还 没有 人 正式 爬 上 过 山顶 。|Đá trên núi này dễ rơi, thời tiết lại thay đổi nhanh nên đến nay chưa ai chính thức leo tới đỉnh.
+5|这里 有 离 赤道 很 近 的 冰川 。 由于 气候 {变暖/变冷/稳定} ， 冰川 正 在 一 年 一 年 地 缩小 ， 让 科学家 十分 担忧 。|Ở đây có sông băng rất gần xích đạo. Do khí hậu ấm lên, sông băng đang thu nhỏ từng năm khiến nhà khoa học rất lo lắng.
+6|征服 高峰 固然 令 人 钦佩 ， 懂得 {止步/冒进/炫耀} 同样 是 一 种 智慧 。 对 当地人 而言 ， 仰望 本身 ， 就 是 与 神山 相处 的 方式 。|Chinh phục đỉnh cao cố nhiên đáng khâm phục, biết dừng bước cũng là một trí tuệ. Với người địa phương, ngước nhìn chính là cách chung sống với núi thần.
+#860,270,240|松树
+a|它 是 绿色 的 ， 下雪 了 它 也 是 绿色 的 。|Nó màu xanh, tuyết rơi nó vẫn màu xanh.
+b|冬天 别 的 树 都 “ 脱 衣服 ” 了 ， 只有 它 不 脱 。|Mùa đông cây khác đều "cởi áo", chỉ có nó không cởi.
+c|岁寒 ， 然后 知 其 后 凋 。|Trời rét mới biết nó rụng lá sau cùng.
+1|下雪 了 ！ {冷/老/都} 吗 ？ 很 冷 ！|Tuyết rơi rồi! Có lạnh không? Rất lạnh!
+2|雪 很 白 ， 树 很 {绿/快/贵} ， 真 好看 。|Tuyết rất trắng, cây rất xanh, đẹp thật.
+3|冬天 山上 很 冷 ， 但是 松树 不 {怕/让/带} 冷 ， 一直 是 绿 的 。|Mùa đông trên núi rất lạnh nhưng cây thông không sợ lạnh, lúc nào cũng xanh.
+4|在 中国 ， 松树 、 竹子 和 梅花 叫 “ 冬天 的 三 个 朋友 ” ， 因为 {越/才/再} 冷 ， 它们 越 精神 。|Ở Trung Quốc, thông, trúc và mai gọi là "ba người bạn mùa đông" vì càng lạnh chúng càng khỏe khoắn.
+5|人们 常 把 松树 画 在 送给 老人 的 画 里 ， {祝愿/怀疑/抱怨} 他们 健康 长寿 。 “ 寿 比 南山 不 老 松 ” 就 是 一 句 祝寿 的 话 。|Người ta thường vẽ cây thông trong tranh tặng người già, chúc họ khỏe mạnh sống lâu. "Thọ như cây thông không già ở Nam Sơn" là câu chúc thọ.
+6|孔子 以 松柏 喻 君子 ： 顺境 之中 人人 相似 ， 唯有 身处 {逆境/闹市/盛宴} ， 方 能 见出 品格 的 高下 。|Khổng Tử lấy tùng bách ví người quân tử: trong thuận cảnh ai cũng giống nhau, chỉ khi ở nghịch cảnh mới thấy phẩm cách cao thấp.
+#1300,320,280|牦牛
+a|木头 后面 有 一 个 大 动物 ， 毛 很 长 。|Sau khúc gỗ có một con vật lớn, lông rất dài.
+b|它 像 牛 ， 可是 穿 着 很 厚 的 “ 大衣 ” 。|Nó giống con bò nhưng mặc "áo khoác" rất dày.
+c|高原 之上 ， 它 是 移动 的 粮仓 ， 也 是 不 怕 风雪 的 舟 。|Trên cao nguyên, nó là kho lương biết đi, cũng là con thuyền không sợ gió tuyết.
+1|那 是 什么 ？ 是 {牛/鸟/茶} ！ 它 很 大 。|Kia là gì? Là bò! Nó rất to.
+2|它 不 怕 冷 ， 因为 它 的 毛 又 {长/短/新} 又 多 。|Nó không sợ lạnh vì lông nó vừa dài vừa nhiều.
+3|牦牛 住 在 很 高 的 地方 。 到 了 太 低 的 地方 ， 它 {反而/终于/几乎} 不 舒服 ， 容易 生病 。|Bò Tây Tạng sống ở nơi rất cao. Đến chỗ thấp quá nó lại khó chịu, dễ sinh bệnh.
+4|牦牛 的 奶 可以 做 酥油茶 ， 毛 可以 做 帐篷 ， 它 {对/跟/从} 高原 上 的 人 来说 非常 重要 。|Sữa bò Tây Tạng làm được trà bơ, lông làm được lều, nó rất quan trọng với người trên cao nguyên.
+5|牦牛 看起来 笨重 ， 走 在 冰雪 上 却 非常 {灵活/糊涂/脆弱} 。 它 能 背 着 上百 公斤 的 货物 翻过 高山 。|Bò Tây Tạng trông nặng nề nhưng đi trên băng tuyết rất linh hoạt. Nó cõng được cả trăm ký hàng qua núi cao.
+6|牧民 {驯养/驱逐/贩运} 牦牛 已 有 数千 年 。 他们 说 ， 凡是 有 藏族 人 的 地方 就 有 牦牛 ， 彼此 早已 融为 一体 ， 难分 你我 。|Dân du mục thuần dưỡng bò Tây Tạng đã mấy nghìn năm. Họ nói hễ có người Tạng là có bò, đôi bên từ lâu hòa làm một, khó phân ta người.
+@be|船到:桥头:自然:直|chuán dào qiáotóu zìrán zhí|Thuyền đến đầu cầu ắt tự thẳng|Chuyện gì rồi cũng có cách, đừng lo quá sớm.
+#560,320,240|鸬鹚
+a|它 是 一 只 黑色 的 鸟 ， 在 水 的 旁边 。|Nó là một con chim đen, ở cạnh mặt nước.
+b|它 会 飞 ， 也 会 游泳 ， 还 会 帮 人 抓 鱼 。|Nó biết bay, biết bơi, còn biết giúp người bắt cá.
+c|老 渔翁 的 伙伴 ， 潜入 江底 ， 从 不 空手 而 归 。|Bạn của lão ngư, lặn xuống đáy sông, chẳng bao giờ về tay không.
+1|它 吃 {鱼/书/米饭} 。 它 会 游泳 。|Nó ăn cá. Nó biết bơi.
+2|小鸟 帮 爷爷 找 {鱼/家/手机} ， 爷爷 给 它 吃 小 鱼 。|Chim nhỏ giúp ông tìm cá, ông cho nó ăn cá nhỏ.
+3|爷爷 不 用 自己 下水 。 鸬鹚 {抓/画/教} 到 大 鱼 ， 就 回 船上 给 他 。|Ông không phải tự xuống nước. Chim cốc bắt được cá to thì về thuyền đưa cho ông.
+4|晚上 ， 老人 在 船 头 点 一 盏 灯 ， 鱼 看见 光 就 游 过来 ， {这时/从来/到底} 鸬鹚 就 跳 下去 了 。|Buổi tối cụ già thắp ngọn đèn đầu thuyền, cá thấy ánh sáng bơi tới, lúc này chim cốc nhảy xuống.
+5|如今 用 鸬鹚 捕鱼 已经 不 能 {养家/退休/上当} 了 ， 老人们 更 多 是 为 游客 表演 。 这 门 手艺 恐怕 很快 就 会 消失 。|Nay đánh cá bằng chim cốc không còn nuôi nổi gia đình, các cụ phần nhiều biểu diễn cho du khách. Nghề này e sẽ sớm biến mất.
+6|一 人 、 一 筏 、 一 灯 、 两 只 鸬鹚 ， 倒映 在 墨色 的 江面 ， {俨然/竟然/贸然} 一 幅 水墨画 。 镜头 争相 记录 的 ， 恰恰 是 即将 逝去 的 生活 。|Một người, một bè, một đèn, hai con chim cốc soi bóng trên mặt sông màu mực, hệt như bức tranh thủy mặc. Thứ ống kính đua nhau ghi lại chính là cuộc sống sắp mất đi.
+#900,150,400|桂林 的 山
+a|水 的 旁边 有 很多 绿色 的 山 。|Bên sông có nhiều núi màu xanh.
+b|它们 一 个 一 个 站 着 ， 每天 都 在 水里 照 镜子 。|Chúng đứng từng ngọn một, ngày nào cũng soi gương dưới nước.
+c|平地 拔起 ， 各 不 相连 ， 恰 似 碧玉 簪 插 在 江边 。|Từ đất bằng vọt lên, chẳng ngọn nào liền nhau, tựa trâm ngọc biếc cài bên sông.
+1|{那/几/吗} 个 山 很 高 ， 这个 山 很 小 。|Ngọn núi kia rất cao, ngọn núi này rất nhỏ.
+2|水里 也 有 山 ！ 你 看 ， {真/别/每} 漂亮 。|Dưới nước cũng có núi! Bạn nhìn kìa, đẹp thật.
+3|桂林 的 山 有 的 像 大象 ， 有 的 像 老人 ， 你 {觉得/需要/打算} 像 什么 就 像 什么 。|Núi Quế Lâm có ngọn giống voi, có ngọn giống ông già, bạn thấy giống gì thì là giống nấy.
+4|人们 常 说 “ 桂林 山水 甲 天下 ” ， 意思 是 这里 的 {风景/价格/技术} 是 全国 第一 。|Người ta hay nói "Sơn thủy Quế Lâm đệ nhất thiên hạ", nghĩa là phong cảnh ở đây đứng đầu cả nước.
+5|三亿 年 前 ， 这里 是 一 片 大海 。 海底 的 石灰岩 升 出 水面 ， 被 雨水 慢慢 {溶解/包装/点燃} ， 才 有 了 今天 的 样子 。|Ba trăm triệu năm trước nơi đây là biển lớn. Đá vôi dưới đáy biển nhô lên mặt nước, bị nước mưa hòa tan dần mới có dáng vẻ ngày nay.
+6|韩愈 以 “ 江 作 青罗带 ， 山 如 碧玉簪 ” {描摹/反驳/篡改} 此地 ， 他 本人 却 从未 到 过 桂林 。 可见 真正 的 美景 ， 连 传闻 都 足以 动人 。|Hàn Dũ dùng câu "Sông làm dải lụa xanh, núi như trâm ngọc biếc" để tả nơi này, mà bản thân ông chưa từng đến Quế Lâm. Đủ thấy cảnh đẹp thật sự thì chỉ nghe đồn cũng đã lay động lòng người.
+#1470,300,280|渔夫 的 灯
+a|前面 有 很 高 的 草 ， 草 里面 有 灯 。|Phía trước có bụi cỏ rất cao, trong cỏ có đèn.
+b|草 里 有 一 个 小小 的 亮光 ， 是 谁 忘 在 这里 的 ？|Trong cỏ có đốm sáng nhỏ, ai để quên ở đây vậy?
+c|江枫 渔火 ， 那 一点 微光 是 夜 的 眼睛 。|Cây phong bên sông, ánh lửa thuyền chài, đốm sáng nhỏ là con mắt của đêm.
+1|这 是 谁 的 ？ 是 {爷爷/水果/北京} 的 。|Cái này của ai? Của ông.
+2|晚上 水 上面 很 黑 ， 没有 灯 {不/很/就} 能 走 。|Buổi tối trên mặt nước rất tối, không có đèn thì không đi được.
+3|打鱼 的 人 天 黑 了 才 {出门/结婚/迟到} ， 天 亮 了 才 回家 睡觉 。|Người đánh cá trời tối mới ra khỏi nhà, trời sáng mới về ngủ.
+4|他 说 ： “ 我 十 岁 就 {开始/停止/反对} 打鱼 ， 今年 八十 了 。 江 是 我 的 老 朋友 。 ”|Ông nói: "Tôi mười tuổi đã bắt đầu đánh cá, năm nay tám mươi rồi. Con sông là bạn già của tôi."
+5|老人 的 孩子 都 去 城里 打工 了 ， 劝 他 搬 过去 住 ， 他 却 {舍不得/来得及/巴不得} 这 条 江 和 这 盏 灯 。|Con cái cụ đều lên thành phố làm thuê, khuyên cụ dọn đến ở, cụ lại không nỡ xa con sông và ngọn đèn này.
+6|城市 的 {霓虹/贫瘠/寂静} 彻夜 不熄 ， 却 未必 照得亮 归途 。 江上 这 盏 孤灯 虽 微弱 ， 却 让 晚归 的 人 知道 ： 岸 就 在 那里 。|Đèn neon thành phố sáng suốt đêm nhưng chưa chắc soi được đường về. Ngọn đèn lẻ trên sông tuy yếu ớt lại cho người về muộn biết: bờ ở ngay đó.
+#2600,180,400|二十 块 钱
+a|钱 上面 有 这个 山 。 再 往 前面 走 ！|Trên tiền có ngọn núi này. Đi tiếp về phía trước!
+b|这里 的 风景 ， 每 个 中国人 的 钱包 里 都 有 。|Phong cảnh ở đây, trong ví người Trung Quốc nào cũng có.
+c|不 必 翻 地图 ， 掏出 一 张 纸币 对照 便 知 。|Chẳng cần giở bản đồ, lấy một tờ tiền ra so là biết.
+1|这 是 二十 {块/个/本} 钱 。 你 看 ， 这里 有 山 。|Đây là hai mươi tệ. Bạn xem, ở đây có núi.
+2|你 看 这 张 钱 ， 上面 的 山 就 在 我们 {前面/昨天/名字} ！|Bạn xem tờ tiền này, ngọn núi trên đó ngay trước mặt chúng ta!
+3|很多 人 拿 着 二十 块 钱 在 这里 {照相/上网/刷牙} ， 看看 是不是 一样 。|Nhiều người cầm tờ hai mươi tệ chụp ảnh ở đây, xem có giống không.
+4|二十 元 人民币 背面 的 风景 就 是 漓江 。 {仔细/偶尔/突然} 看 ， 水上 还 有 一 条 打鱼 的 小船 。|Phong cảnh mặt sau tờ 20 nhân dân tệ chính là sông Li. Nhìn kỹ, trên nước còn có con thuyền đánh cá nhỏ.
+5|人民币 的 背面 印 着 各地 的 {名胜/菜单/广告} ： 一百 元 是 人民大会堂 ， 五十 元 是 布达拉宫 ， 一 元 是 西湖 。|Mặt sau nhân dân tệ in danh thắng các nơi: 100 tệ là Đại lễ đường Nhân dân, 50 tệ là cung Potala, 1 tệ là Tây Hồ.
+6|移动 支付 日益 {普及/衰退/冷门} ， 现金 渐渐 淡出 生活 ， 许多 年轻人 钱包 里 早已 没有 这 张 “ 风景 ” 了 。 也许 某天 ， 它 会 成为 真正 的 纪念品 。|Thanh toán di động ngày càng phổ biến, tiền mặt dần rút khỏi đời sống, trong ví nhiều người trẻ từ lâu không còn tờ "phong cảnh" này. Có lẽ một ngày nào đó nó sẽ thành kỷ vật thật sự.
+@ruong|粒粒:皆:辛:苦|lìlì jiē xīnkǔ|Từng hạt đều là vất vả|Thơ Lý Thân, trẻ em Trung Quốc nào cũng thuộc.
+#1080,190,420|梯田
+a|它 是 绿色 的 ， 很 大 ， 从 下面 到 上面 都 是 。|Nó màu xanh, rất lớn, từ dưới lên trên đều là nó.
+b|好像 有 人 给 大山 做 了 很多 楼梯 。|Như có người làm rất nhiều cầu thang cho ngọn núi.
+c|人 在 山上 写下 一 行行 绿色 的 诗 ， 写 了 几百年 。|Con người viết lên núi từng hàng thơ xanh, viết suốt mấy trăm năm.
+1|山上 {有/是/在} 很多 米 。 我们 吃 米饭 。|Trên núi có rất nhiều gạo. Chúng ta ăn cơm.
+2|山 很 高 ， 他们 每天 走 {上去/回答/起床} 工作 。|Núi rất cao, ngày nào họ cũng đi lên làm việc.
+3|春天 田 里 有 水 ， 像 {镜子/帽子/盘子} ； 秋天 米 熟 了 ， 山 是 黄色 的 。|Mùa xuân ruộng có nước, như tấm gương; mùa thu lúa chín, núi màu vàng.
+4|因为 山 很 {陡/平/窄} ， 机器 上不去 ， 所以 六百 多 年 来 都 是 人 和 牛 在 工作 。|Vì núi rất dốc, máy không lên được nên hơn 600 năm nay đều là người và trâu làm việc.
+5|最 小 的 一 块 田 只 能 种 几 行 水稻 ， 当地人 开玩笑 说 “ 青蛙 一 {跳/哭/睡} 就 过 三 块 田 ” 。|Thửa ruộng nhỏ nhất chỉ cấy được mấy hàng lúa, người địa phương đùa "ếch nhảy một cái qua ba thửa ruộng".
+6|山顶 的 森林 {涵养/吞没/污染} 水源 ， 泉水 顺势 流经 村寨 ， 再 逐级 灌溉 梯田 。 看似 寻常 的 农田 ， 实为 一 套 精妙 的 生态 系统 。|Rừng trên đỉnh giữ nguồn nước, suối thuận thế chảy qua bản làng rồi tưới ruộng từng bậc. Ruộng trông bình thường nhưng thật ra là một hệ sinh thái tinh vi.
+#200,220,300|木楼
+a|这个 房子 是 木头 做 的 ， 在 左边 。|Ngôi nhà này làm bằng gỗ, ở bên trái.
+b|人 住 楼上 ， 牛 和 鸡 住 楼下 。|Người ở tầng trên, trâu và gà ở tầng dưới.
+c|不 用 一 枚 铁钉 ， 却 能 在 陡坡 上 站稳 百年 。|Không dùng một cái đinh sắt mà đứng vững trên dốc cả trăm năm.
+1|这 是 {我 家/我 吃/我 喝} 。 你 坐 ， 喝 茶 吧 。|Đây là nhà tôi. Mời ngồi, uống trà nhé.
+2|他们 家 在 二 楼 ， {下面/以前/一起} 住 的 是 牛 。|Nhà họ ở tầng hai, ở bên dưới là trâu.
+3|这里 常常 下雨 ， 地上 很 湿 ， 所以 人 {住/换/找} 在 楼上 比较 舒服 。|Ở đây hay mưa, mặt đất rất ẩm nên người ở tầng trên thoải mái hơn.
+4|客人 来 了 ， 主人 会 请 他们 喝 油茶 。 如果 你 不 想 再 喝 ， 就 把 筷子 {放/扔/抬} 在 碗 上 ， 否则 主人 会 一直 给 你 倒 。|Khách đến, chủ nhà mời uống trà dầu. Nếu không muốn uống nữa thì đặt đũa lên bát, nếu không chủ nhà cứ rót mãi.
+5|这 种 房子 叫 “ 吊脚楼 ” ， 一 半 在 山坡 上 ， 一 半 由 柱子 {支撑/拆除/装饰} 着 ， 既 通风 又 防 蛇虫 。|Loại nhà này gọi là "nhà sàn chân treo", một nửa trên sườn núi, một nửa do cột chống đỡ, vừa thoáng vừa tránh rắn rết côn trùng.
+6|旅游业 {兴起/萧条/垄断} 之后 ， 不少 木楼 改成 了 民宿 。 如何 在 增加 收入 的 同时 不 丢掉 原有 的 生活 方式 ， 是 村民 们 正 在 摸索 的 课题 。|Sau khi du lịch phát triển, không ít nhà gỗ đổi thành homestay. Làm sao vừa tăng thu nhập vừa không đánh mất lối sống vốn có là đề bài dân làng đang mò mẫm.
+#1900,250,280|米
+a|往 右边 走 ， 那里 有 很多 黄色 的 吃 的 东西 。|Đi sang phải, ở đó có nhiều đồ ăn màu vàng.
+b|它 从 绿色 变成 黄色 ， 再 变成 你 碗 里 的 白色 。|Nó từ xanh thành vàng rồi thành màu trắng trong bát của bạn.
+c|一 粒 入碗 ， 背后 是 春夏秋 三 季 的 汗水 。|Một hạt vào bát, sau lưng là mồ hôi ba mùa xuân hạ thu.
+1|你 吃 米饭 {吗/呢/吧} ？ 我 吃 。|Bạn có ăn cơm không? Tôi ăn.
+2|妈妈 说 ， 米饭 要 {吃完/看见/做错} ， 因为 很 贵 。|Mẹ nói cơm phải ăn hết vì rất quý.
+3|小孩子 都 学过 一 句 话 ： “ 谁 {知道/参加/结束} 盘中餐 ， 粒粒 皆 辛苦 。 ”|Trẻ con đều học một câu: "Ai biết cơm trong đĩa, từng hạt đều vất vả."
+4|中国 南方人 {爱/怕/劝} 吃 米饭 ， 北方人 更 习惯 吃 面条 和 饺子 ， 这 跟 天气 有 关系 。|Người miền Nam Trung Quốc thích ăn cơm, người miền Bắc quen ăn mì và sủi cảo hơn, việc này liên quan đến thời tiết.
+5|科学家 袁隆平 用 一生 研究 杂交 水稻 ， 大大 {提高/下降/忽视} 了 产量 ， 让 更 多 的 人 能 吃饱 饭 。|Nhà khoa học Viên Long Bình dành cả đời nghiên cứu lúa lai, nâng cao sản lượng rất nhiều, giúp thêm nhiều người được ăn no.
+6|袁隆平 曾 说 自己 有 一 个 “ 禾下 乘凉 梦 ” ： 稻子 长 得 比 高粱 还 高 ， 他 坐 在 下面 {乘凉/避难/募捐} 。 梦 虽 浪漫 ， 走 的 却 是 最 泥泞 的 田埂 。|Viên Long Bình từng nói mình có "giấc mơ hóng mát dưới bông lúa": lúa mọc cao hơn cả cao lương, ông ngồi dưới hóng mát. Giấc mơ tuy lãng mạn nhưng con đường đi lại là bờ ruộng lầy lội nhất.
+#690,262,280|长发 村
+a|路 旁边 有 一 个 牌子 ， 上面 有 字 。|Cạnh đường có tấm biển, trên có chữ.
+b|牌子 上 写 着 路 ， 也 写 着 一 个 关于 头发 的 秘密 。|Trên biển ghi đường đi, cũng ghi một bí mật về mái tóc.
+c|这 村子 的 女子 ， 把 一生 的 光阴 都 留 在 了 发间 。|Phụ nữ làng này giữ cả thời gian một đời trong mái tóc.
+1|她 的 头发 很 {长/冷/忙} 。 她 很 漂亮 。|Tóc cô ấy rất dài. Cô ấy rất đẹp.
+2|她们 的 头发 {比/从/往} 我 的 长 ， 有 一 米 多 。|Tóc của họ dài hơn của tôi, hơn một mét.
+3|这个 村子 的 女人 十八 岁 的 时候 剪 一 次 头发 ， 以后 就 不 {再/又/刚} 剪 了 。|Phụ nữ làng này mười tám tuổi cắt tóc một lần, về sau không cắt nữa.
+4|她们 用 洗 米 的 水 洗 头发 ， 所以 到 了 八十 岁 头发 {仍然/故意/互相} 很 黑 。|Họ gội đầu bằng nước vo gạo nên đến tám mươi tuổi tóc vẫn rất đen.
+5|从 发型 就 能 看出 一 个 女人 是否 已经 结婚 ： 未婚 的 用 头巾 把 头发 {包/拔/染} 起来 ， 不 让 别人 看见 。|Nhìn kiểu tóc là biết phụ nữ đã kết hôn chưa: người chưa chồng dùng khăn quấn tóc lại, không cho người khác thấy.
+6|剪下 的 青丝 并不 丢弃 ， 而是 {珍藏/变卖/焚毁} 起来 ， 出嫁 后 与 新发 一同 盘 在 头上 。 发丝 之间 ， 是 红瑶 女子 对 岁月 与 生命 的 敬重 。|Tóc cắt xuống không vứt mà cất giữ, sau khi lấy chồng búi cùng tóc mới trên đầu. Giữa những sợi tóc là lòng kính trọng năm tháng và sự sống của phụ nữ Dao Đỏ.

@@ -1,0 +1,246 @@
+@yong|秦王:扫六合:虎视:何雄哉|Qínwáng sǎo liùhé, hǔ shì hé xióng zāi|Vua Tần quét sạch sáu cõi, mắt nhìn như hổ, oai hùng biết bao|Thơ Lý Bạch viết về Tần Thủy Hoàng.
+#560,220,340|兵马俑
+a|很多 人 站 在 那里 ， 可是 他们 都 不 说话 。|Rất nhiều người đứng ở đó, nhưng họ đều không nói gì.
+b|他们 站 了 两千 多 年 ， 从来 没 坐下 休息 过 。|Họ đứng hơn hai nghìn năm, chưa từng ngồi nghỉ.
+c|一 支 沉默 的 军队 ， 至今 仍 在 等待 皇帝 的 命令 。|Một đội quân im lặng, đến nay vẫn đợi lệnh hoàng đế.
+1|他们 不 是 {人/茶/书} 。 他们 不 说话 。|Họ không phải người. Họ không nói.
+2|这里 有 八千 多 个 兵马俑 ， 他们 比 我 {高/快/贵} 。|Ở đây có hơn 8000 tượng binh mã, họ cao hơn tôi.
+3|每 个 兵马俑 的 {脸/声音/房间} 都 不 一样 ： 有 的 年轻 ， 有 的 老 ， 有 的 好像 在 笑 。|Mặt mỗi tượng đều khác nhau: có người trẻ, có người già, có người như đang cười.
+4|兵马俑 {本来/偶尔/千万} 是 有 颜色 的 ， 有 红 的 、 绿 的 、 紫 的 。 可是 从 地下 挖 出来 以后 ， 颜色 几 分钟 就 没 了 。|Tượng binh mã vốn có màu: đỏ, xanh, tím. Nhưng sau khi đào lên, chỉ vài phút là màu biến mất.
+5|考古 学家 认为 ， 制作 兵马俑 时 使用 了 模具 ， 但 脸部 是 {逐个/随便/统一} 雕刻 的 ， 所以 几千 张 脸 没有 完全 相同 的 。|Các nhà khảo cổ cho rằng khi làm tượng có dùng khuôn, nhưng khuôn mặt được khắc từng cái một nên mấy nghìn gương mặt không cái nào giống hệt.
+6|陶俑 身上 的 彩绘 一旦 接触 干燥 空气 ， 便 会 迅速 卷曲 {剥落/绽放/蔓延} 。 正 因 保护 技术 尚 不 成熟 ， 秦始皇 的 主墓室 至今 仍 未 发掘 。|Lớp màu trên tượng gốm hễ gặp không khí khô là nhanh chóng cong lên bong ra. Chính vì kỹ thuật bảo vệ chưa đủ chín, mộ chính của Tần Thủy Hoàng đến nay vẫn chưa khai quật.
+#1500,240,300|战马
+a|它 有 四 条 腿 ， 跑 得 很 快 。|Nó có bốn chân, chạy rất nhanh.
+b|它 是 士兵 的 好 朋友 ， 耳朵 站 着 ， 好像 在 听 什么 。|Nó là bạn tốt của người lính, tai dựng lên như đang nghe gì đó.
+c|鞍鞯 齐备 ， 只 等 一 声 号角 ， 便 要 奔赴 沙场 。|Yên cương đã đủ, chỉ chờ một tiếng tù và là lao ra chiến trường.
+1|这 是 {马/狗/鱼} 。 它 很 大 ， 很 漂亮 。|Đây là ngựa. Nó rất to, rất đẹp.
+2|马 跑 得 {比/从/离} 人 快 。 以前 人们 骑 马 去 很 远 的 地方 。|Ngựa chạy nhanh hơn người. Ngày trước người ta cưỡi ngựa đi nơi rất xa.
+3|古代 的 士兵 要 {照顾/打扫/参加} 自己 的 马 ， 给 它 吃 饭 、 洗澡 。|Lính thời xưa phải chăm ngựa của mình, cho ăn, tắm rửa.
+4|看 马 的 身体 就 知道 ， 那时 的 人 {对/把/被} 马 非常 了解 ： 腿 短 一点儿 ， 头 大 一点儿 ， 跟 真 的 一样 。|Nhìn thân ngựa là biết người thời đó rất hiểu ngựa: chân hơi ngắn, đầu hơi to, y như thật.
+5|秦国 原来 就 是 靠 养 马 {起家/退休/请假} 的 。 有 了 优秀 的 战马 ， 军队 的 行动 才 比 别 的 国家 迅速 。|Nước Tần vốn lập nghiệp nhờ nuôi ngựa. Có chiến mã tốt, quân đội mới hành động nhanh hơn các nước khác.
+6|秦 人 的 祖先 因 善于 养马 而 受 周王 {赏识/冷落/敲诈} ， 获 封 土地 。 从 边陲 牧马人 到 一统 天下 ， 马蹄声 贯穿 了 整个 秦国 史 。|Tổ tiên người Tần nhờ giỏi nuôi ngựa mà được vua Chu coi trọng, phong cho đất đai. Từ kẻ chăn ngựa vùng biên đến thống nhất thiên hạ, tiếng vó ngựa xuyên suốt lịch sử nước Tần.
+#1800,220,280|铜车马
+a|它 在 马 的 后面 ， 人 可以 坐 在 里面 。|Nó ở sau con ngựa, người có thể ngồi bên trong.
+b|两千 年 前 的 “ 汽车 ” ， 没有 马 就 不 能 走 。|"Ô tô" của hai nghìn năm trước, không có ngựa thì không đi được.
+c|伞盖 之下 ， 曾 有 一 位 帝王 巡视 他 的 天下 。|Dưới chiếc lọng, từng có một vị đế vương đi tuần thiên hạ của mình.
+1|这 是 他 的 车 。 他 {坐/吃/写} 车 去 北京 。|Đây là xe của ông ấy. Ông ấy đi xe đến Bắc Kinh.
+2|这个 车 没有 {门/马/名字} ， 你 看 ， 外面 可以 看见 里面 。|Xe này không có cửa, bạn xem, từ ngoài nhìn thấy bên trong.
+3|皇帝 坐 车 去 很多 地方 {检查/准备/练习} 工作 。 路上 要 走 几 个 月 。|Hoàng đế ngồi xe đi nhiều nơi kiểm tra công việc. Trên đường mất mấy tháng.
+4|秦始皇 让 全国 的 车 都 {一样/一直/一共} 宽 ， 这样 ， 车 在 哪儿 的 路 上 都 能 走 。|Tần Thủy Hoàng cho xe cả nước rộng như nhau, như vậy xe chạy được trên đường ở mọi nơi.
+5|秦始皇 不但 统一 了 车 的 宽度 ， 还 统一 了 文字 、 货币 和 {长度/性别/天气} 单位 。 “ 车同轨 ， 书同文 ” 说 的 就 是 这 件 事 。|Tần Thủy Hoàng không chỉ thống nhất bề rộng xe mà còn thống nhất chữ viết, tiền tệ và đơn vị đo chiều dài. "Xe cùng cỡ trục, sách cùng một chữ" chính là nói việc này.
+6|1980 年 出土 的 铜车马 由 三千 多 个 零部件 组装 而 成 ， 伞盖 最 薄 处 仅 一 毫米 左右 ， 其 工艺 之 {精湛/拙劣/普及} 令 现代 工匠 叹为观止 。|Xe ngựa đồng khai quật năm 1980 lắp từ hơn ba nghìn chi tiết, chỗ mỏng nhất của lọng chỉ khoảng 1 mm, tay nghề tinh xảo khiến thợ hiện đại cũng phải thán phục.
+#120,280,240|水井 的 秘密
+a|桌子 上 有 几 本 书 ， 打开 看看 吧 。|Trên bàn có mấy quyển sách, mở ra xem đi.
+b|想 知道 谁 第一 个 发现 了 兵马俑 ， 要 去 读 一 读 。|Muốn biết ai phát hiện tượng binh mã đầu tiên thì phải đi đọc thử.
+c|白纸黑字 ， 记录 着 1974 年 那个 意外 的 春天 。|Giấy trắng mực đen ghi lại mùa xuân bất ngờ năm 1974.
+1|这 本 {书/水果/衣服} 很 好看 ， 我 喜欢 看 。|Quyển sách này rất hay, tôi thích đọc.
+2|1974 年 ， 有 几 个 人 在 这里 找 {水/钱/路} ， 找到 了 兵马俑 ！|Năm 1974, có mấy người tìm nước ở đây, lại tìm thấy tượng binh mã!
+3|那 年 很 长 时间 没 下雨 ， 几 个 农民 想 {挖/画/换} 一 口 井 ， 没 想到 看见 了 一 个 人 的 头 。|Năm đó lâu ngày không mưa, mấy người nông dân muốn đào một cái giếng, không ngờ lại thấy một cái đầu người.
+4|农民们 刚 开始 很 {害怕/骄傲/礼貌} ， 以为 是 不 好 的 东西 。 后来 专家 来 了 ， 才 知道 这 是 秦始皇 的 军队 。|Lúc đầu nông dân rất sợ, tưởng là thứ không lành. Sau chuyên gia đến mới biết đó là quân đội của Tần Thủy Hoàng.
+5|如果 当时 那 口 井 往 旁边 {移动/降低/缩短} 几 米 ， 兵马俑 也许 到 今天 还 睡 在 地下 。 历史 有时 就 藏在 偶然 里 。|Nếu lúc ấy cái giếng dịch sang bên vài mét, có lẽ đến nay tượng binh mã vẫn ngủ dưới đất. Lịch sử đôi khi ẩn trong sự ngẫu nhiên.
+6|一 次 {寻常/隆重/恶意} 的 打井 ， 竟 掀开 了 二十 世纪 最 重大 的 考古 发现 之一 。 史书 对 这 支 地下 军团 只字未提 ， 若非 偶然 ， 后人 恐怕 永远 无从 知晓 。|Một lần đào giếng bình thường lại mở ra một trong những phát hiện khảo cổ lớn nhất thế kỷ 20. Sử sách không nhắc một chữ về đội quân dưới lòng đất này, nếu không nhờ ngẫu nhiên, e rằng hậu thế mãi mãi chẳng thể biết.
+@cho|众里:寻他:千:百度|zhòng lǐ xún tā qiān bǎi dù|Giữa đám đông tìm người ấy trăm nghìn lần|Từ của Tân Khí Tật tả đêm hội đèn lồng.
+#665,150,240|灯笼
+a|它 是 红色 的 ， 晚上 很 亮 。|Nó màu đỏ, buổi tối rất sáng.
+b|它 肚子 里 有 一 个 小 太阳 ， 天 黑 了 才 醒 。|Trong bụng nó có một mặt trời nhỏ, trời tối mới thức.
+c|薄纱 裹 着 烛火 ， 替 夜归 的 人 照亮 一 条 街 。|Lụa mỏng bọc ánh nến, soi sáng cả con phố cho người về đêm.
+1|{晚上/老师/苹果} 这里 有 很多 灯 。 很 漂亮 ！|Buổi tối ở đây có rất nhiều đèn. Rất đẹp!
+2|红 灯笼 在 商店 {外面/时间/手表} ， 大家 都 在 照相 。|Đèn lồng đỏ ở ngoài cửa hàng, mọi người đều đang chụp ảnh.
+3|正月 十五 是 元宵节 ， 人们 吃 汤圆 、 看 灯笼 ， 街上 比 平时 更 {热闹/安静/干净} 。|Rằm tháng Giêng là Tết Nguyên Tiêu, người ta ăn bánh trôi, ngắm đèn lồng, phố xá đông vui hơn ngày thường.
+4|西安 就是 古代 的 长安 。 那时候 晚上 一般 不 能 出门 ， 只有 元宵节 的 几 天 {例外/准时/免费} ， 所以 大家 特别 激动 。|Tây An chính là Trường An xưa. Hồi đó buổi tối thường không được ra khỏi nhà, chỉ mấy ngày Nguyên Tiêu là ngoại lệ nên ai cũng háo hức.
+5|唐代 的 元宵节 ， 长安城 连续 三 天 {取消/延长/执行} 宵禁 。 传说 有 一 座 灯楼 高达 几十 米 ， 点 着 五万 盏 灯 。|Tết Nguyên Tiêu thời Đường, thành Trường An bỏ lệnh giới nghiêm ba ngày liền. Tương truyền có tháp đèn cao mấy chục mét, thắp năm vạn ngọn đèn.
+6|火树银花 不夜天 ， 平日 深居简出 的 女子 也 得以 结伴 出游 ， 多少 {姻缘/官司/瘟疫} 由此 而生 。 难怪 有人 说 ， 元宵 才 是 中国 古代 的 情人节 。|Cây lửa hoa bạc, đêm không ngủ, những cô gái ngày thường ít ra khỏi cửa cũng được rủ nhau đi chơi, biết bao mối duyên từ đó mà thành. Chẳng trách có người nói Nguyên Tiêu mới là lễ tình nhân của Trung Hoa xưa.
+#950,265,240|肉夹馍
+a|想 吃 东西 ？ 去 粉红色 的 小 店 看看 。|Muốn ăn gì à? Đến quầy nhỏ màu hồng xem.
+b|外面 是 饼 ， 里面 是 肉 ， 外国 朋友 叫 它 “ 中国 汉堡 ” 。|Ngoài là bánh, trong là thịt, bạn nước ngoài gọi nó là "hamburger Trung Quốc".
+c|名字 说 肉 夹 着 馍 ， 其实 分明 是 馍 夹 着 肉 。|Tên nói thịt kẹp bánh, thực ra rõ ràng là bánh kẹp thịt.
+1|这个 很 {好吃/高兴/冷} ！ 你 吃 一 个 吧 。|Cái này rất ngon! Bạn ăn một cái đi.
+2|老板 ， 我 要 {两/二/第一} 个 肉夹馍 。 多少 钱 ？|Ông chủ, cho tôi hai cái bánh kẹp thịt. Bao nhiêu tiền?
+3|西安 人 {除了/为了/关于} 肉夹馍 ， 还 喜欢 吃 面条 。 有 的 面条 跟 腰带 一样 宽 ！|Người Tây An ngoài bánh kẹp thịt còn thích ăn mì. Có loại mì rộng như thắt lưng!
+4|肉夹馍 的 肉 要 煮 好几 个 小时 ， 味道 才 香 。 一 口 咬 下去 ， 饼 是 脆 的 ， 肉 {却/就/才} 很 软 。|Thịt của món này phải nấu mấy tiếng mới thơm. Cắn một miếng, bánh thì giòn mà thịt lại rất mềm.
+5|为什么 不 叫 “ 馍夹肉 ” 呢 ？ 有 一 种 {说法/措施/手续} 是 ， 古代 的 说法 “ 肉 夹 于 馍 ” 省 掉 了 中间 的 字 。|Sao không gọi là "bánh kẹp thịt"? Có một cách nói là câu cổ "thịt được kẹp trong bánh" đã lược bớt chữ ở giữa.
+6|老 店 的 卤汤 据说 代代相传 ， 从未 熄火 ， 滋味 {醇厚/淡薄/刺耳} 而 不 腻 。 一 枚 小小 的 馍 ， 夹 的 是 关中 人 的 豪爽 与 实在 。|Nồi nước kho của tiệm lâu đời nghe nói truyền đời nối đời, chưa từng tắt lửa, vị đậm đà mà không ngấy. Trong chiếc bánh nhỏ xíu kẹp cả sự hào sảng và thật thà của người Quan Trung.
+#380,95,300|钟鼓楼
+a|后面 有 一 个 很 高 的 楼 ， 窗户 是 黄色 的 。|Phía sau có một tòa lầu rất cao, cửa sổ màu vàng.
+b|以前 没有 手表 ， 全 城 的 人 都 听 它 的 声音 起床 、 睡觉 。|Ngày xưa không có đồng hồ, cả thành nghe tiếng của nó mà dậy, mà ngủ.
+c|晨钟 暮鼓 ， 它 曾 替 整 座 城 掌管 时间 。|Chuông sớm trống chiều, nó từng cầm giữ thời gian cho cả tòa thành.
+1|现在 {几/谁/哪} 点 ？ 现在 九 点 。|Bây giờ mấy giờ? Bây giờ 9 giờ.
+2|这个 楼 很 高 。 从 上面 看 ， {下面/昨天/孩子} 的 人 很 小 。|Tòa lầu này rất cao. Từ trên nhìn, người bên dưới rất bé.
+3|古代 早上 敲 钟 ， 开 城门 ； 晚上 打 鼓 ， {关/借/还} 城门 。 回来 晚 了 就 不 能 进 城 。|Thời xưa sáng đánh chuông mở cổng thành; tối đánh trống đóng cổng. Về muộn là không vào được thành.
+4|西安 的 钟楼 {正好/千万/永远} 在 城市 的 中间 ， 东 、 西 、 南 、 北 四 条 大街 从 这里 开始 。|Lầu chuông Tây An đúng ngay giữa thành phố, bốn đường lớn Đông, Tây, Nam, Bắc bắt đầu từ đây.
+5|这 座 钟楼 原来 不 在 这里 。 1582 年 ， 人们 把 它 {整体/临时/秘密} 搬 到 了 现在 的 位置 ， 离 原来 的 地方 有 一千 米 。|Lầu chuông này vốn không ở đây. Năm 1582 người ta dời nguyên cả tòa đến vị trí hiện nay, cách chỗ cũ một nghìn mét.
+6|没有 起重机 的 年代 ， 工匠 将 木构 楼体 拆解 后 {重新/勉强/擅自} 拼装 ， 据载 除 基座 外 几乎 没有 更换 构件 ， 堪称 建筑 史 上 的 奇迹 。|Thời không có cần cẩu, thợ tháo rời khung gỗ rồi lắp ghép lại, theo ghi chép ngoài phần nền hầu như không thay cấu kiện nào, có thể gọi là kỳ tích trong lịch sử kiến trúc.
+#2140,120,340|灯谜
+a|你 往 右边 走 ， 看 最 后面 的 红色 牌子 。|Bạn đi sang phải, xem tấm biển đỏ ở cuối cùng.
+b|纸条 上 有 问题 ， 猜 对 了 有 礼物 。|Trên mảnh giấy có câu hỏi, đoán đúng có quà.
+c|答案 藏在 字 里 ， 聪明人 一 笑 便 知 。|Đáp án giấu trong chữ, người thông minh cười là biết.
+1|这 是 什么 {字/水/人} ？ 我 不 认识 。|Đây là chữ gì? Tôi không biết.
+2|你 问 ， 我 回答 。 {对/累/近} 了 就 给 你 一 个 礼物 ！|Bạn hỏi, tôi trả lời. Đúng thì tặng bạn một món quà!
+3|灯笼 下面 有 一 张 纸 ， 上面 写 着 ： “ 一 口 咬 掉 牛 的 尾巴 。 ” 这 是 {哪/几/多} 个 字 ？ 是 “ 告 ” ！|Dưới đèn lồng có mảnh giấy viết: "Một miếng cắn mất đuôi con bò." Là chữ nào? Là chữ "cáo" 告!
+4|猜 灯谜 要 {仔细/随便/马虎} 想 。 比如 “ 一加一 ” 不 是 “ 二 ” ， 而是 “ 王 ” 字 ： 上面 一 横 ， 下面 一 横 ， 中间 是 “ 十 ” 。|Đoán câu đố đèn phải nghĩ kỹ. Ví dụ "một cộng một" không phải "hai" mà là chữ "Vương" 王: trên một nét ngang, dưới một nét ngang, giữa là dấu cộng.
+5|灯谜 {利用/回避/违反} 汉字 的 形状 和 意思 来 玩 游戏 。 “ 人 在 草木 中 ” 是 什么 字 ？ 草 在 上 ， 木 在 下 ， 人 在 中间 ， 当然 是 “ 茶 ” 。|Câu đố đèn lợi dụng hình và nghĩa của chữ Hán để chơi. "Người ở giữa cỏ cây" là chữ gì? Cỏ ở trên, cây ở dưới, người ở giữa, dĩ nhiên là chữ "trà" 茶.
+6|灯谜 始于 南宋 ， 文人 将 诗谜 贴 在 花灯 上 供 路人 {揣摩/瓜分/销毁} 。 它 寓教于乐 ， 把 汉字 拆合 的 智慧 藏 进 只言片语 ， 至今 仍 令 人 拍案叫绝 。|Câu đố đèn bắt đầu từ thời Nam Tống, văn nhân dán câu đố thơ lên hoa đăng cho người qua đường suy ngẫm. Nó dạy mà như chơi, giấu trí tuệ chiết tự chữ Hán vào vài lời ngắn ngủi, đến nay vẫn khiến người ta vỗ bàn khen tuyệt.
+@sa|大漠:孤烟直:长河:落日圆|dàmò gūyān zhí, chánghé luòrì yuán|Sa mạc khói đơn thẳng, sông dài mặt trời lặn tròn|Thơ Vương Duy viết trên đường ra biên ải.
+#330,270,300|骆驼队 的 水
+a|白色 房子 的 右边 有 水 ， 喝 一点儿 吧 。|Bên phải ngôi nhà trắng có nước, uống một chút đi.
+b|在 沙漠 里 ， 它 比 金子 还 贵 。|Trong sa mạc nó còn quý hơn vàng.
+c|无色 无味 ， 却 是 这 片 黄色 世界 里 最 珍贵 的 宝物 。|Không màu không vị mà là báu vật quý nhất trong thế giới màu vàng này.
+1|这里 很 热 。 我 想 喝 {水/书/钱} 。|Ở đây rất nóng. Tôi muốn uống nước.
+2|这里 很 少 {下雨/吃饭/说话} ， 大家 都 要 带 水 。|Ở đây rất ít mưa, ai cũng phải mang nước.
+3|骆驼 可以 很多 天 不 {喝水/睡觉/走路} ， 所以 人们 叫 它 “ 沙漠 里 的 船 ” 。|Lạc đà có thể nhiều ngày không uống nước nên người ta gọi nó là "con thuyền trong sa mạc".
+4|很多 人 以为 骆驼 的 背 上 {装/租/弹} 的 是 水 ， 其实 是 脂肪 。 没有 东西 吃 的 时候 ， 它 就 用 这些 脂肪 。|Nhiều người tưởng trên lưng lạc đà chứa nước, thật ra là mỡ. Khi không có gì ăn, nó dùng chỗ mỡ này.
+5|古代 商队 {依靠/讽刺/躲避} 骆驼 穿过 沙漠 。 骆驼 能 闻到 远处 的 水源 ， 还 能 提前 感觉 到 沙尘暴 ， 是 商人 的 “ 活 地图 ” 。|Đoàn buôn thời xưa dựa vào lạc đà để băng sa mạc. Lạc đà ngửi được nguồn nước ở xa, còn cảm nhận trước bão cát, là "bản đồ sống" của thương nhân.
+6|驼铃 声声 ， 既 为 防止 走散 ， 也 为 {驱散/收购/编造} 旅途 的 寂寞 。 丝绸 、 香料 与 信仰 ， 便 在 这 单调 的 节奏 里 ， 一 步 一 步 走 遍 了 欧亚 大陆 。|Tiếng chuông lạc đà vừa để khỏi lạc nhau vừa để xua nỗi cô quạnh đường xa. Tơ lụa, hương liệu và tín ngưỡng, trong nhịp điệu đơn điệu ấy, từng bước từng bước đi khắp lục địa Á Âu.
+#700,120,300|沙子 的 歌
+a|太阳 下面 有 很 高 的 黄色 的 山 。|Dưới mặt trời có những ngọn núi vàng rất cao.
+b|这 座 山 会 “ 唱歌 ” ， 可是 山上 没有 树 也 没有 鸟 。|Ngọn núi này biết "hát", nhưng trên núi không có cây cũng không có chim.
+c|人 从 坡顶 滑下 ， 脚下 便 传来 雷鸣 般 的 声响 。|Người trượt từ đỉnh dốc xuống, dưới chân liền vang tiếng như sấm.
+1|你 {听/买/喝} ！ 这 是 什么 ？|Nghe này! Đây là gì?
+2|这个 山 会 唱歌 ！ 大家 都 {笑/病/卖} 了 。|Ngọn núi này biết hát! Mọi người đều cười.
+3|风 {刮/搬/骑} 起来 的 时候 ， 沙子 会 发出 声音 ， 所以 这里 叫 “ 鸣沙山 ” 。|Khi gió thổi, cát phát ra tiếng nên nơi này gọi là "núi cát hót".
+4|白天 很多 人 从 山上 走 下来 ， 山 会 变 矮 一点儿 。 {奇怪/难过/可惜} 的 是 ， 第二天 早上 沙子 又 回到 了 上面 。|Ban ngày nhiều người đi từ trên núi xuống, núi thấp đi một chút. Điều lạ là sáng hôm sau cát lại trở về phía trên.
+5|科学家 说 ， 声音 是 沙粒 互相 {摩擦/吸收/抄写} 产生 的 。 但是 当地人 更 喜欢 另 一 个 答案 ： 沙子 下面 睡 着 一 支 古代 的 军队 。|Nhà khoa học nói âm thanh do các hạt cát cọ xát nhau tạo ra. Nhưng người địa phương thích câu trả lời khác hơn: dưới cát có một đội quân thời cổ đang ngủ.
+6|传说 两军 正 在 {厮杀/谈判/联欢} ， 狂风 骤起 ， 黄沙 将 所有 人马 掩埋 。 此后 每 当 沙鸣 ， 便 似 鼓角 齐响 。 科学 解释 了 声音 ， 传说 却 解释 了 人们 的 敬畏 。|Tương truyền hai quân đang chém giết thì cuồng phong nổi lên, cát vàng chôn vùi toàn bộ người ngựa. Từ đó mỗi khi cát hót lại như trống trận tù và cùng vang. Khoa học giải thích âm thanh, truyền thuyết lại giải thích lòng kính sợ của con người.
+#1780,325,380|月牙泉
+a|前面 有 水 ， 水 的 旁边 有 两 棵 树 。|Phía trước có nước, bên nước có hai cái cây.
+b|天上 有 一 个 月亮 ， 沙漠 里 也 有 一 个 。|Trên trời có một mặt trăng, trong sa mạc cũng có một.
+c|黄沙 环抱 之中 ， 一 弯 碧水 千年 不 枯 。|Giữa vòng ôm của cát vàng, một vành nước biếc nghìn năm không cạn.
+1|这里 有 水 ！ 水 很 {漂亮/热/贵} 。|Ở đây có nước! Nước rất đẹp.
+2|它 的 名字 叫 月牙泉 ， 因为 它 {像/给/让} 月亮 。|Tên nó là suối Trăng Khuyết vì nó giống mặt trăng.
+3|旁边 都 是 沙子 ， 可是 沙子 没有 把 水 {盖/送/借} 住 ， 大家 都 觉得 很 奇怪 。|Xung quanh toàn là cát nhưng cát không lấp mất nước, ai cũng thấy lạ.
+4|因为 这里 的 风 是 往 山上 吹 的 ， 所以 沙子 不 会 {掉/醒/挂} 进 水里 。 大自然 真 聪明 ！|Vì gió ở đây thổi ngược lên núi nên cát không rơi xuống nước. Thiên nhiên thật thông minh!
+5|二十 世纪 后期 ， 由于 地下水 {减少/增加/污染} ， 月牙泉 差点儿 消失 。 后来 人们 想 了 很多 办法 补水 ， 才 保住 了 它 。|Cuối thế kỷ 20, do nước ngầm giảm, suối Trăng Khuyết suýt biến mất. Về sau người ta tìm nhiều cách bù nước mới giữ được nó.
+6|沙 与 泉 本 是 天敌 ， 在 这里 却 {相依/互相 欺骗/各自 搬迁} 了 上千年 。 近几十年 水位 骤降 ， 一度 濒临 干涸 ， 它 提醒 人们 ： 奇迹 也 需要 呵护 。|Cát và suối vốn là kẻ thù trời sinh, ở đây lại nương tựa nhau cả nghìn năm. Mấy chục năm gần đây mực nước tụt mạnh, có lúc sắp cạn, nhắc con người rằng: kỳ tích cũng cần được chở che.
+#1960,190,260|楼阁
+a|水 的 旁边 有 一 个 红色 的 小 楼 。|Bên cạnh nước có một tòa lầu nhỏ màu đỏ.
+b|旅行 的 人 累 了 ， 看见 它 就 知道 可以 休息 了 。|Người đi đường mệt, thấy nó là biết có thể nghỉ.
+c|飞檐 倒映 泉中 ， 为 大漠 添 了 一 抹 江南 的 温柔 。|Mái cong soi bóng xuống suối, thêm cho sa mạc một nét dịu dàng Giang Nam.
+1|我 很 {累/大/少} 。 我们 坐 一 坐 吧 。|Tôi rất mệt. Chúng ta ngồi một lát nhé.
+2|晚上 可以 在 楼上 看 星星 。 这里 的 星星 {真/别/每} 多 ！|Buổi tối có thể ngắm sao trên lầu. Sao ở đây nhiều thật!
+3|以前 从 中国 到 西方 {一定/突然/马上} 要 经过 敦煌 ， 所以 这里 有 很多 国家 的 人 。|Ngày trước từ Trung Quốc sang phương Tây nhất định phải qua Đôn Hoàng nên ở đây có người của nhiều nước.
+4|敦煌 是 丝绸之路 上 的 重要 城市 。 商人们 在 这里 休息 、 换 骆驼 ， 然后 {继续/停止/怀疑} 走 向 沙漠 。|Đôn Hoàng là thành phố quan trọng trên Con đường tơ lụa. Thương nhân nghỉ ở đây, đổi lạc đà rồi tiếp tục đi vào sa mạc.
+5|丝绸之路 上 运输 的 不 光 是 丝绸 ， 还 有 纸 、 茶 、 葡萄 和 音乐 。 不同 的 文化 在 这里 {交流/隔离/消化} ， 创造 出 独特 的 艺术 。|Trên Con đường tơ lụa không chỉ vận chuyển tơ lụa mà còn có giấy, trà, nho và âm nhạc. Các nền văn hóa giao lưu ở đây, tạo ra nghệ thuật độc đáo.
+6|西出 阳关 ， 便 是 茫茫 {戈壁/稻田/海港} ， 生死 难料 。 “ 劝 君 更 尽 一 杯 酒 ， 西出 阳关 无 故人 ” ， 一 杯 薄酒 里 ， 盛 着 多少 旅人 的 惆怅 。|Ra khỏi Dương Quan về phía tây là sa mạc đá mênh mông, sống chết khó lường. "Khuyên anh hãy cạn thêm chén rượu, tây ra Dương Quan chẳng còn cố nhân", trong chén rượu nhạt chứa biết bao ngậm ngùi của lữ khách.
+@hang|春风:不度:玉门:关|chūnfēng bú dù Yùmén Guān|Gió xuân không qua ải Ngọc Môn|Thơ Vương Chi Hoán, ải Ngọc Môn ở gần Đôn Hoàng.
+#330,190,240|九色鹿
+a|第一 张 画儿 里 有 一 个 动物 ， 它 有 角 。|Trong bức tranh đầu tiên có một con vật, nó có sừng.
+b|它 身上 有 九 种 颜色 ， 心 比 颜色 更 美 。|Trên mình nó có chín màu, trái tim còn đẹp hơn màu sắc.
+c|它 救 了 落水 的 人 ， 那 人 却 为了 金钱 出卖 了 它 。|Nó cứu người chết đuối, kẻ ấy lại vì tiền mà bán đứng nó.
+1|它 不 是 {马/茶/书} ， 它 是 鹿 。 它 很 漂亮 。|Nó không phải ngựa, nó là hươu. Nó rất đẹp.
+2|一 个 人 在 水里 ， 不 会 {游泳/唱歌/跳舞} 。 鹿 帮助 了 他 。|Một người ở dưới nước, không biết bơi. Con hươu đã giúp anh ta.
+3|鹿 说 ： “ 请 不要 {告诉/带/换} 别人 我 住 在 哪儿 。 ” 那个 人 说 ： “ 好 ， 我 一定 不 说 。 ”|Hươu nói: "Xin đừng nói cho người khác biết tôi ở đâu." Người ấy nói: "Được, tôi nhất định không nói."
+4|后来 国王 说 ， 谁 找到 九色鹿 就 给 谁 很多 钱 。 那个 人 忘 了 自己 的 话 ， {带/劝/陪} 着 国王 去 抓 鹿 。|Về sau nhà vua nói ai tìm được hươu chín màu sẽ cho rất nhiều tiền. Người ấy quên lời mình, dẫn vua đi bắt hươu.
+5|九色鹿 没有 逃跑 ， 而 是 把 事情 的 {经过/包裹/价格} 告诉 了 国王 。 国王 非常 感动 ， 下令 谁 也 不许 伤害 它 。|Hươu chín màu không bỏ chạy mà kể đầu đuôi sự việc cho vua. Vua rất cảm động, ra lệnh không ai được làm hại nó.
+6|壁画 以 长卷 形式 铺陈 情节 ， 两端 起笔 ， 高潮 {汇聚/遗漏/埋没} 于 中央 ： 鹿 昂首 直面 君王 ， 毫无 惧色 。 忘恩负义 者 终究 自食其果 。|Bích họa trải tình tiết theo dạng tranh cuộn dài, mở từ hai đầu, cao trào hội tụ ở giữa: hươu ngẩng đầu đối diện nhà vua, không chút sợ hãi. Kẻ vong ân bội nghĩa cuối cùng tự gánh hậu quả.
+#2010,190,240|飞天
+a|最后 一 张 画儿 里 的 人 会 飞 。|Người trong bức tranh cuối cùng biết bay.
+b|她 没有 翅膀 ， 可是 能 在 天上 跳舞 。|Cô ấy không có cánh nhưng múa được trên trời.
+c|不 借 羽翼 ， 只 凭 几 条 飘带 ， 便 满壁 风动 。|Chẳng nhờ đôi cánh, chỉ mấy dải lụa bay mà cả bức vách nổi gió.
+1|她 {在/有/很} 天上 。 她 真 漂亮 ！|Cô ấy ở trên trời. Cô ấy đẹp thật!
+2|她 一边 飞 ， 一边 {跳舞/起床/上班} 。|Cô ấy vừa bay vừa múa.
+3|这些 会 飞 的 人 叫 “ 飞天 ” 。 她们 的 衣服 很 长 ， 好像 有 {风/雪/云} 在 吹 。|Những người biết bay này gọi là "phi thiên". Váy áo họ rất dài, như có gió đang thổi.
+4|敦煌 有 几千 个 飞天 ， 有 的 拿 着 花 ， 有 的 {弹/打/踢} 着 琴 ， 没有 两 个 是 一样 的 。|Đôn Hoàng có mấy nghìn phi thiên, người cầm hoa, người gảy đàn, không có hai người nào giống nhau.
+5|早期 的 飞天 看 起来 比较 {沉重/透明/陌生} ， 到 了 唐代 ， 画家 只 用 几 条 飘动 的 丝带 ， 就 让 她们 轻轻 飞 了 起来 。|Phi thiên thời đầu trông khá nặng nề, đến đời Đường họa sĩ chỉ dùng mấy dải lụa bay là khiến họ nhẹ nhàng bay lên.
+6|飞天 源于 印度 ， 途经 西域 ， 最终 在 敦煌 与 中原 的 审美 {融会贯通/背道而驰/不相上下} 。 她 是 异域 的 神 ， 却 有 着 盛唐 女子 的 丰腴 与 自信 。|Phi thiên bắt nguồn từ Ấn Độ, qua Tây Vực, cuối cùng ở Đôn Hoàng hòa quyện với thẩm mỹ Trung Nguyên. Nàng là thần của xứ lạ mà có vẻ đầy đặn và tự tin của phụ nữ Thịnh Đường.
+#1290,190,240|商人 的 茶
+a|两 个 人 坐 着 喝 茶 ， 在 中间 的 画儿 里 。|Hai người ngồi uống trà, trong bức tranh ở giữa.
+b|一 个 人 从 东边 来 ， 一 个 人 从 西边 来 ， 桌子 上 有 两 个 杯子 。|Một người từ phía đông tới, một người từ phía tây tới, trên bàn có hai cái chén.
+c|语言 不通 ， 却 能 对坐 共饮 ， 生意 就 在 笑容 里 谈成 了 。|Ngôn ngữ bất đồng mà vẫn ngồi uống cùng nhau, việc buôn thành trong nụ cười.
+1|他们 {喝/看/听} 茶 。 他们 是 朋友 。|Họ uống trà. Họ là bạn.
+2|他 不 会 说 汉语 ， {可是/因为/所以} 他 喜欢 喝 中国 茶 。|Anh ấy không biết nói tiếng Trung nhưng thích uống trà Trung Quốc.
+3|他们 {用/向/被} 茶 换 马 ， 用 布 换 水果 。 那时候 买 东西 不 一定 要 用 钱 。|Họ dùng trà đổi ngựa, dùng vải đổi hoa quả. Hồi đó mua đồ không nhất thiết phải dùng tiền.
+4|画儿 里 不 光 有 神 ， 还 有 普通 人 的 {生活/性格/签证} ： 做 饭 、 看 病 、 结婚 、 做 生意 。|Trong tranh không chỉ có thần mà còn có đời sống người thường: nấu ăn, khám bệnh, cưới xin, buôn bán.
+5|正 因为 这些 {细节/罚款/缺点} ， 敦煌 壁画 被 称为 “ 墙上 的 图书馆 ” ： 古人 穿 什么 、 吃 什么 ， 都 能 在 上面 找到 。|Chính nhờ những chi tiết này, bích họa Đôn Hoàng được gọi là "thư viện trên tường": người xưa mặc gì, ăn gì đều tìm thấy trên đó.
+6|史书 多 {记载/删除/怀念} 帝王将相 ， 壁画 却 留住 了 市井 烟火 。 商旅 遇盗 、 农夫 耕田 ， 一 笔 一 画 ， 都 是 正史 之外 的 珍贵 旁证 。|Sử sách phần nhiều ghi chép vua quan tướng lĩnh, bích họa lại giữ được khói bếp đời thường. Lái buôn gặp cướp, nông phu cày ruộng, từng nét bút đều là chứng cứ phụ quý giá ngoài chính sử.
+#920,200,160|火把
+a|这里 没有 灯 ， 人们 用 火 看 画儿 。|Ở đây không có đèn, người ta dùng lửa để xem tranh.
+b|没有 它 ， 山洞 里 什么 也 看不见 。|Không có nó thì trong hang chẳng nhìn thấy gì.
+c|画师 举 着 它 ， 在 黑暗 里 画出 了 光明 。|Họa sĩ giơ nó lên, vẽ ra ánh sáng trong bóng tối.
+1|这里 很 黑 ， 我 {不/没/很} 能 看见 。|Ở đây rất tối, tôi không nhìn thấy.
+2|请 不要 照相 ， 画儿 会 {坏/快/对} 的 。|Xin đừng chụp ảnh, tranh sẽ hỏng đấy.
+3|一千 多 年 前 ， 画家 {在/把/比} 很 黑 的 山洞 里 工作 ， 一 张 大 画儿 要 画 几 年 。|Hơn nghìn năm trước, họa sĩ làm việc trong hang rất tối, một bức tranh lớn phải vẽ mấy năm.
+4|莫高窟 有 七百 多 个 山洞 。 为了 {保护/拒绝/打扰} 壁画 ， 每天 只 让 一部分 游客 进去 参观 。|Hang Mạc Cao có hơn bảy trăm hang. Để bảo vệ bích họa, mỗi ngày chỉ cho một phần du khách vào tham quan.
+5|人 呼吸 时 产生 的 热气 会 让 壁画 {褪色/生长/结冰} 。 所以 专家 把 洞窟 做成 数字 影像 ， 让 全 世界 都 能 在 网上 欣赏 。|Hơi nóng khi người thở khiến bích họa phai màu. Vì vậy chuyên gia làm hang động thành hình ảnh số để cả thế giới ngắm trên mạng.
+6|1900 年 ， 道士 王圆箓 清理 积沙 时 {无意/蓄意/奉命} 间 打开 了 藏经洞 ， 数万 卷 文书 重见天日 ， 随后 却 大量 流失 海外 。 一 门 名为 “ 敦煌学 ” 的 学问 由此 诞生 。|Năm 1900, đạo sĩ Vương Viên Lục khi dọn cát vô tình mở ra Tàng Kinh Động, mấy vạn cuốn văn thư thấy lại ánh mặt trời, nhưng sau đó thất thoát nhiều ra nước ngoài. Ngành "Đôn Hoàng học" ra đời từ đó.
+@gau|胸:有:成:竹|xiōng yǒu chéng zhú|Trong lòng đã có sẵn cây trúc|Thành ngữ chỉ người tính kỹ trước khi làm, nên rất tự tin.
+#1150,250,280|竹子
+a|它 是 绿色 的 ， 很 高 ， 熊猫 最 爱 吃 。|Nó màu xanh, rất cao, gấu trúc thích ăn nhất.
+b|它 不 是 树 ， 可是 比 很多 树 长 得 快 。|Nó không phải cây gỗ nhưng lớn nhanh hơn nhiều cây.
+c|虚心 而 有节 ， 四季 常青 ， 文人 引 为 知己 。|Rỗng lòng mà có đốt, bốn mùa xanh tươi, văn nhân coi là tri kỷ.
+1|熊猫 {爱/会/是} 吃 竹子 ， 不 爱 吃 米饭 。|Gấu trúc thích ăn trúc, không thích ăn cơm.
+2|熊猫 一 天 要 {吃/穿/写} 十几 个 小时 ， 它 很 忙 ！|Một ngày gấu trúc phải ăn mười mấy tiếng, nó bận lắm!
+3|竹子 长 得 {特别/一共/其实} 快 ， 有 的 一 天 就 能 长 一 米 。|Trúc mọc đặc biệt nhanh, có loại một ngày mọc được một mét.
+4|熊猫 本来 是 吃 肉 的 动物 ， 后来 {改变/估计/收拾} 了 习惯 ， 现在 吃 的 东西 百分之九十九 是 竹子 。|Gấu trúc vốn là loài ăn thịt, sau đổi thói quen, nay 99% thức ăn là trúc.
+5|竹子 的 {营养/面积/风险} 很 低 ， 熊猫 又 不 太 能 消化 ， 所以 只好 不停 地 吃 ， 吃 完 就 睡 ， 尽量 节省 力气 。|Dinh dưỡng của trúc rất thấp, gấu trúc lại khó tiêu hóa nên đành ăn không ngừng, ăn xong là ngủ, cố tiết kiệm sức.
+6|竹子 开花 后 便 会 成片 {枯死/丰收/繁殖} 。 上世纪 八十年代 ， 大批 箭竹 开花 ， 野生 熊猫 一度 陷入 饥荒 ， 也 由此 唤起 了 全 社会 的 保护 意识 。|Trúc nở hoa xong sẽ chết khô cả vạt. Thập niên 80 thế kỷ trước, trúc tên nở hoa hàng loạt, gấu trúc hoang dã có lúc rơi vào nạn đói, cũng từ đó đánh thức ý thức bảo vệ của toàn xã hội.
+#1720,180,280|树 上 的 熊猫
+a|它 在 房子 右边 的 树上 睡觉 。|Nó ngủ trên cái cây bên phải ngôi nhà.
+b|它 看 起来 很 胖 ， 可是 爬树 是 第一 名 。|Nó trông rất béo nhưng leo cây thì đứng nhất.
+c|枝头 那 团 黑白 ， 正 做 着 与 世 无争 的 梦 。|Cục đen trắng trên cành đang mơ giấc mơ chẳng tranh giành với đời.
+1|熊猫 在 {睡觉/工作/学习} 。 我们 不 说话 。|Gấu trúc đang ngủ. Chúng ta đừng nói.
+2|小 熊猫 {生/买/卖} 下来 的 时候 很 小 ， 像 一 个 手机 。|Gấu trúc con lúc sinh ra rất nhỏ, như cái điện thoại.
+3|熊猫 小时候 喜欢 {爬/洗/关} 树 ， 因为 在 树上 比较 安全 。|Gấu trúc hồi nhỏ thích trèo cây vì trên cây khá an toàn.
+4|熊猫 妈妈 有时候 一 次 生 两 个 孩子 ， 但是 只 能 照顾 一 个 。 工作人员 就 悄悄 {交换/批评/表扬} 它们 ， 让 妈妈 两 个 都 照顾 。|Gấu mẹ đôi khi sinh đôi nhưng chỉ chăm được một con. Nhân viên lặng lẽ tráo hai con cho nhau để mẹ chăm cả hai.
+5|刚 出生 的 熊猫 只 有 一百 多 克 ， 大约 是 妈妈 体重 的 千分之一 。 它 粉红色 的 身体 要 过 几 周 才 会 {长出/丢失/擦掉} 黑色 的 毛 。|Gấu trúc mới sinh chỉ hơn trăm gram, khoảng một phần nghìn cân nặng của mẹ. Cơ thể hồng hào của nó phải vài tuần mới mọc lông đen.
+6|关于 熊猫 黑白 分明 的 毛色 ， 学界 {众说纷纭/异口同声/守口如瓶} ： 有人 认为 白色 便于 在 雪地 隐身 ， 黑色 则 利于 藏身 树荫 ； 眼圈 与 耳朵 或许 用来 传递 信号 。|Về bộ lông đen trắng rõ ràng của gấu trúc, giới học thuật mỗi người một ý: có người cho rằng màu trắng tiện ẩn mình trong tuyết, màu đen lợi cho việc nấp dưới bóng cây; quầng mắt và tai có lẽ để truyền tín hiệu.
+#1926,222,260|熊猫 功夫
+a|大 石头 后面 有 声音 ， 去 看看 ！|Sau tảng đá to có tiếng động, đi xem đi!
+b|你 想 跟 它 打架 吗 ？ 它 看 起来 可爱 ， 其实 很 厉害 。|Bạn muốn đánh nhau với nó à? Trông nó dễ thương nhưng thật ra rất lợi hại.
+c|憨厚 只是 表象 ， 它 的 咬合力 足以 折断 粗竹 。|Hiền lành chỉ là bề ngoài, lực cắn của nó đủ bẻ gãy cây trúc to.
+1|{它/我/你} 不 是 猫 ， 也 不 是 狗 。 它 是 熊猫 ！|Nó không phải mèo, cũng không phải chó. Nó là gấu trúc!
+2|熊猫 的 眼睛 {很/别/都 不} 小 ， 可是 看 起来 很 大 。|Mắt gấu trúc rất nhỏ nhưng trông rất to.
+3|熊猫 走路 很 慢 ， 但是 {生气/高兴/睡着} 的 时候 跑 得 比 人 快 。|Gấu trúc đi rất chậm nhưng khi tức giận chạy nhanh hơn người.
+4|“ 熊猫 ” 以前 也 叫 “ 猫熊 ” ， {意思/味道/顺序} 是 像 猫 的 熊 。 后来 大家 习惯 了 说 “ 熊猫 ” 。|"Hùng miêu" ngày trước cũng gọi là "miêu hùng", nghĩa là con gấu giống mèo. Về sau mọi người quen nói "hùng miêu".
+5|熊猫 喜欢 {独自/集体/公开} 生活 ， 平时 靠 气味 联系 。 它们 甚至 会 倒立 着 在 树上 留下 气味 ， 好像 在 说 ： “ 我 很 高 ！ ”|Gấu trúc thích sống một mình, ngày thường liên lạc bằng mùi. Chúng thậm chí trồng chuối để lưu mùi trên cây, như muốn nói: "Tôi cao lắm!"
+6|古籍 称 之 为 “ 食铁兽 ” ， 只因 它 时常 {闯入/搬离/收养} 村舍 舔食 铁锅 上 的 盐分 。 从 令 人 畏惧 的 猛兽 到 人见人爱 的 国宝 ， 变 的 不是 熊猫 ， 而是 人心 。|Sách cổ gọi nó là "thú ăn sắt" chỉ vì nó hay xông vào nhà dân liếm muối trên nồi gang. Từ mãnh thú đáng sợ thành quốc bảo ai cũng yêu, đổi thay không phải gấu trúc mà là lòng người.
+#2320,262,260|熊猫 的 苹果
+a|箱子 里 有 水果 ， 是 给 谁 的 ？|Trong thùng có hoa quả, cho ai vậy?
+b|今天 有 谁 过 生日 ？ 礼物 在 木头 箱子 里 。|Hôm nay ai sinh nhật? Quà ở trong thùng gỗ.
+c|竹叶 之外 的 加餐 ， 是 饲养员 不 言 的 宠爱 。|Bữa thêm ngoài lá trúc là sự cưng chiều không lời của người nuôi.
+1|这个 {苹果/医生/电脑} 是 熊猫 的 。 你 不 能 吃 ！|Quả táo này của gấu trúc. Bạn không được ăn!
+2|今天 是 熊猫 的 {生日/眼睛/房间} ， 我们 给 它 做 了 一 个 冰 蛋糕 。|Hôm nay là sinh nhật gấu trúc, chúng tôi làm cho nó một cái bánh kem đá.
+3|在 这里 工作 的 人 叫 “ 奶爸 ” 。 他们 每天 给 小 熊猫 喝 牛奶 、 洗澡 ， 还 要 {陪/骑/等} 它们 玩儿 。|Người làm ở đây gọi là "bố sữa". Mỗi ngày họ cho gấu con uống sữa, tắm rửa, còn phải chơi cùng chúng.
+4|做 “ 奶爸 ” 并 不 容易 ： 小 熊猫 喜欢 抱 着 人 的 腿 不 让 走 ， 打扫 房间 变成 了 一 件 {困难/正式/无聊} 的 事 。|Làm "bố sữa" không hề dễ: gấu con thích ôm chân người không cho đi, dọn phòng thành việc khó khăn.
+5|经过 多年 的 努力 ， 野生 大熊猫 的 数量 从 一千一百 多 只 {增加/缩小/推迟} 到 了 近 一千九百 只 ， 它们 已经 不 再 是 “ 濒危 ” 动物 了 。|Sau nhiều năm nỗ lực, số gấu trúc lớn hoang dã tăng từ hơn 1100 lên gần 1900 con, chúng không còn là loài "nguy cấp" nữa.
+6|降级 并不 意味着 可以 {高枕无忧/雪上加霜/再接再厉} ： 栖息地 依旧 破碎 ， 种群 之间 难以 往来 。 如今 连通 山林 的 生态 走廊 ， 正 为 它们 铺就 一 条 “ 相亲 ” 之路 。|Hạ mức nguy cấp không có nghĩa là có thể kê cao gối ngủ: môi trường sống vẫn bị chia cắt, các quần thể khó qua lại. Nay những hành lang sinh thái nối rừng núi đang trải cho chúng một con đường "đi xem mắt".
+@lau|有:福:同:享|yǒu fú tóng xiǎng|Có phúc cùng hưởng|Ăn lẩu là cả bàn chung một nồi, đúng với câu này.
+#950,230,300|鸳鸯锅
+a|桌子 上 有 一 个 大锅 ， 一 边 红 ， 一 边 白 。|Trên bàn có một cái nồi to, một bên đỏ, một bên trắng.
+b|怕 辣 的 人 和 爱 辣 的 人 ， 终于 可以 坐 在 一起 了 。|Người sợ cay và người mê cay cuối cùng cũng ngồi chung được.
+c|一 锅 分 阴阳 ， 冰火 两重天 ， 却 围 出 一 桌 和气 。|Một nồi chia âm dương, băng lửa hai thế giới mà vây nên cả bàn hòa thuận.
+1|你 吃 红 的 ， 我 吃 {白/小/多} 的 。|Bạn ăn bên đỏ, tôi ăn bên trắng.
+2|红 的 很 {辣/甜/冷} ， 白 的 不 辣 。 你 吃 哪个 ？|Bên đỏ rất cay, bên trắng không cay. Bạn ăn bên nào?
+3|冬天 朋友们 一起 吃 火锅 ， 又 {热闹/难过/奇怪} 又 暖和 。 想 吃 什么 就 放 什么 。|Mùa đông bạn bè cùng ăn lẩu, vừa vui vừa ấm. Muốn ăn gì thì thả nấy.
+4|吃 火锅 有 一 个 {规定/座位/消息} 吗 ？ 没有 ！ 不过 毛肚 只 要 煮 十五 秒 ， 太 久 就 咬 不 动 了 。|Ăn lẩu có quy định gì không? Không! Nhưng dạ sách chỉ nhúng 15 giây, lâu quá là nhai không nổi.
+5|据说 火锅 最早 是 江边 船工 的 {发明/遗产/秘密} ： 他们 把 便宜 的 牛 内脏 放进 辣汤 里 煮 ， 既 能 吃饱 ， 又 能 赶走 湿气 。|Nghe nói lẩu ban đầu là phát minh của phu thuyền ven sông: họ thả lòng bò rẻ tiền vào nước cay nấu, vừa no bụng vừa xua ẩm lạnh.
+6|鸳鸯 本 指 形影不离 的 水鸟 ， 用来 {形容/讥笑/取代} 红白 双味 的 锅底 ， 可谓 妙笔 。 川人 的 包容 ， 便 藏在 这 道 弯弯 的 隔板 里 ： 各得其所 ， 互不 勉强 。|Uyên ương vốn chỉ loài chim nước như hình với bóng, dùng để tả nồi lẩu hai vị đỏ trắng thật là khéo. Sự bao dung của người Tứ Xuyên ẩn trong tấm vách cong cong ấy: ai cũng có phần hợp ý, chẳng ai ép ai.
+#490,130,240|辣椒
+a|它 是 红色 的 ， 小 小 的 ， 吃 了 要 喝 很多 水 。|Nó màu đỏ, nho nhỏ, ăn xong phải uống nhiều nước.
+b|它 很 小 ， 却 能 让 大人 哭 。|Nó rất nhỏ mà làm người lớn phải khóc.
+c|身形 纤小 ， 脾气 火爆 ， 四川人 却 视 之 为 命 。|Dáng nhỏ nhắn, tính nóng như lửa, vậy mà người Tứ Xuyên coi như mạng sống.
+1|你 {喜欢/认识/叫} 吃 这个 吗 ？ 我 不 喜欢 。|Bạn có thích ăn cái này không? Tôi không thích.
+2|太 辣 了 ！ 服务员 ， 我 要 {一 杯 牛奶/一 张 票/一 件 衣服} ！|Cay quá! Phục vụ ơi, cho tôi một cốc sữa!
+3|四川 的 天气 很 湿 ， 人们 觉得 吃 辣 {对/把/向} 身体 好 。|Thời tiết Tứ Xuyên rất ẩm, người ta thấy ăn cay tốt cho sức khỏe.
+4|辣 其实 不 是 味道 ， 而是 一 种 {疼/困/香} 的 感觉 。 可是 越 疼 ， 很多 人 就 越 想 吃 。|Cay thật ra không phải vị mà là một cảm giác đau. Nhưng càng đau nhiều người lại càng muốn ăn.
+5|辣椒 的 {故乡/敌人/替身} 在 美洲 ， 四百 多 年 前 才 传到 中国 。 最初 人们 只 把 它 当 花 来 欣赏 ， 没有 人 想到 要 吃 。|Quê của ớt ở châu Mỹ, hơn bốn trăm năm trước mới truyền đến Trung Quốc. Ban đầu người ta chỉ coi nó là hoa để ngắm, không ai nghĩ đến việc ăn.
+6|“ 四川人 不 怕 辣 ， 贵州人 辣 不 怕 ， 湖南人 怕 不 辣 。 ” 三 个 字 颠来倒去 ， 语义 层层 {递进/削弱/重复} ， 汉语 语序 之 妙 ， 由此 可见一斑 。|"Người Tứ Xuyên không sợ cay, người Quý Châu cay không sợ, người Hồ Nam sợ không cay." Ba chữ đảo đi đảo lại, nghĩa tăng dần từng nấc, cái hay của trật tự từ tiếng Trung thấy được phần nào ở đây.
+#1910,140,380|变脸
+a|红色 的 大 门 后面 有 人 ， 他 的 脸 会 变 。|Sau tấm rèm đỏ lớn có người, mặt anh ta biết đổi.
+b|一 转头 ， 红脸 变成 了 绿脸 ， 你 看清楚 了 吗 ？|Quay đầu một cái, mặt đỏ thành mặt xanh, bạn nhìn rõ chưa?
+c|喜怒哀乐 ， 只 在 拂袖 之间 。|Vui giận buồn thương chỉ trong một cái phất tay áo.
+1|他 的 脸 是 {红/冷/新} 色 的 。 现在 是 白色 的 ！|Mặt anh ấy màu đỏ. Bây giờ là màu trắng!
+2|他 变 得 {太/最/没} 快 了 ， 我 没 看见 ！|Anh ấy đổi nhanh quá, tôi không nhìn thấy!
+3|变脸 是 四川 的 一 种 表演 。 一 个 人 几 分钟 {能/敢/应该} 变 十几 张 脸 。|Biến diện là một loại biểu diễn của Tứ Xuyên. Một người vài phút đổi được mười mấy khuôn mặt.
+4|不同 的 颜色 代表 不同 的 {性格/职业/年龄} ： 红色 是 勇敢 诚实 ， 白色 往往 是 坏人 ， 黑色 是 正直 。|Màu khác nhau đại diện cho tính cách khác nhau: đỏ là dũng cảm trung thực, trắng thường là kẻ xấu, đen là chính trực.
+5|变脸 的 方法 长期 是 {保密/出版/重复} 的 ， 师傅 只 教 给 信任 的 徒弟 。 观众 越 看不懂 ， 就 越 着迷 。|Cách đổi mặt lâu nay được giữ kín, thầy chỉ dạy cho học trò tin cậy. Khán giả càng không hiểu càng mê.
+6|变脸 并非 单纯 的 {杂技/买卖/体罚} ， 它 原本 服务 于 川剧 剧情 ， 将 人物 内心 的 惊 、 怒 、 悔 化为 可见 的 面孔 。 瞬息万变 的 ， 其实 是 人心 。|Biến diện không đơn thuần là xiếc, nó vốn phục vụ cốt truyện Xuyên kịch, biến kinh ngạc, giận dữ, hối hận trong lòng nhân vật thành gương mặt nhìn thấy được. Thứ biến đổi trong chớp mắt thật ra là lòng người.
+#1200,130,260|花椒 罐子
+a|上面 有 五 个 小 瓶子 ， 颜色 都 不 一样 。|Bên trên có năm cái lọ nhỏ, màu đều khác nhau.
+b|里面 的 东西 不 只 会 让 你 的 嘴 疼 ， 还 会 让 你 的 嘴 “ 睡着 ” 。|Thứ bên trong không chỉ làm miệng bạn đau mà còn làm miệng bạn "ngủ".
+c|一 粒 入口 ， 唇舌 如 过 电流 ， 这 便 是 “ 麻 ” 。|Một hạt vào miệng, môi lưỡi như có dòng điện chạy qua, đó là "tê".
+1|这些 是 什么 ？ {我 不 知道/我 很 高兴/我 是 学生} 。|Những thứ này là gì? Tôi không biết.
+2|{红色/昨天/左边} 的 瓶子 里 是 辣椒 ， 黄色 的 里面 是 什么 ？|Trong lọ đỏ là ớt, trong lọ vàng là gì?
+3|四川菜 不但 辣 ， {而且/或者/如果} 麻 。 第一 次 吃 的 人 会 觉得 嘴巴 在 跳舞 。|Món Tứ Xuyên không những cay mà còn tê. Người ăn lần đầu sẽ thấy miệng mình đang nhảy múa.
+4|花椒 的 “ 麻 ” 很 {特别/严格/准确} 。 科学家 发现 ， 嘴唇 好像 每 秒 被 轻轻 敲 了 五十 次 。|Cái "tê" của hoa tiêu rất đặc biệt. Nhà khoa học phát hiện đôi môi như bị gõ nhẹ 50 lần mỗi giây.
+5|四川菜 并 不 是 只有 辣 ， 厨师 常说 “ 一 菜 一 格 ， 百 菜 百 味 ” ， {强调/否认/担心} 每 道 菜 都 有 自己 的 个性 。|Món Tứ Xuyên không chỉ có cay, đầu bếp hay nói "một món một kiểu, trăm món trăm vị", nhấn mạnh món nào cũng có cá tính riêng.
+6|早 在 辣椒 传入 之前 ， 花椒 便 已 {主宰/遗弃/污染} 了 巴蜀 的 灶台 。 古人 甚至 以 花椒 和泥 涂壁 ， 取 其 温香 多子 之 意 ， 皇后 的 居所 因此 得名 “ 椒房 ” 。|Từ trước khi ớt truyền vào, hoa tiêu đã thống trị gian bếp Ba Thục. Người xưa thậm chí trộn hoa tiêu với bùn trát tường, lấy ý ấm thơm nhiều con, chỗ ở của hoàng hậu vì thế có tên "Tiêu phòng".
